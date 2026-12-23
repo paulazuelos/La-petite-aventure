@@ -1,0 +1,6 @@
+# Textes affichés, séparés du code (ENF-06). Après un changement de
+# app_fr.arb : flutter gen-l10n
+arb-dir: lib/l10n
+template-arb-file: app_fr.arb
+output-localization-file: app_localizations.dart
+nullable-getter: false
