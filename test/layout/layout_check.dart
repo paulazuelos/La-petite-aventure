@@ -13,6 +13,7 @@ import 'package:la_petite_aventure/ui/theme/app_theme.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import '../robot.dart';
 import '../support.dart';
 
 /// Ouvre des questions de chaque nœud et de chaque palier, sur la taille
@@ -20,11 +21,25 @@ import '../support.dart';
 /// taille : les contrôles tournent en parallèle.
 ///
 /// `--dart-define=SERIES=3` contrôle plus de tirages.
-void checkLayout(String name, Size size, {double scale = 1}) {
+///
+/// Avec [part], le robot répond aussi à chaque question : un jeu dont la bonne
+/// réponse ne peut pas être donnée fait échouer le test. Le contrôle, plus
+/// long, se partage entre [parts] fichiers.
+void checkLayout(
+  String name,
+  Size size, {
+  double scale = 1,
+  int? part,
+  int parts = 1,
+}) {
   const series = int.fromEnvironment('SERIES', defaultValue: 1);
-  final nodes = [
+  final all = [
     ...testCatalogue.nodes,
     ...testCatalogue.quests.map((quest) => quest.node),
+  ];
+  final nodes = [
+    for (final (index, node) in all.indexed)
+      if (part == null || index % parts == part) node,
   ];
   setUpAll(loadFonts);
 
@@ -58,8 +73,15 @@ void checkLayout(String name, Size size, {double scale = 1}) {
             (questions.last, 2),
           ]) {
             where = '${node.code} palier $level ${question.key}';
+            var answered = false;
             await tester.pumpWidget(
               _Bench(
+                onAnswer: ({required correct, required given}) {
+                  answered = correct;
+                  if (!correct) {
+                    problems[where] ??= 'réponse refusée : $given';
+                  }
+                },
                 key: ValueKey('$where$errors$seed'),
                 states: test.states,
                 node: node,
@@ -68,7 +90,18 @@ void checkLayout(String name, Size size, {double scale = 1}) {
                 errors: errors,
               ),
             );
-            await tester.pump(const Duration(seconds: 6));
+            if (part == null || errors > 0) {
+              await tester.pump(const Duration(seconds: 6));
+              continue;
+            }
+            await tester.pump(const Duration(milliseconds: 100));
+            try {
+              await Robot(tester).solve(question);
+              if (!answered) problems[where] ??= 'pas de réponse';
+            } on Object catch (error) {
+              problems[where] ??= '$error'.split('\n').take(3).join(' ');
+            }
+            await tester.pump(const Duration(seconds: 1));
           }
         }
       }
@@ -95,6 +128,7 @@ class _Bench extends StatelessWidget {
     required this.level,
     required this.question,
     required this.errors,
+    required this.onAnswer,
   });
 
   final AppStates states;
@@ -102,6 +136,7 @@ class _Bench extends StatelessWidget {
   final int level;
   final Question question;
   final int errors;
+  final void Function({required bool correct, required String given}) onAnswer;
 
   @override
   Widget build(BuildContext context) => MultiProvider(
@@ -135,7 +170,7 @@ class _Bench extends StatelessWidget {
                     child: GameView(
                       question,
                       GameHost(
-                        submit: ({required correct, required given}) {},
+                        submit: onAnswer,
                         speak: (_) async {},
                         effect: (_) {},
                         errors: errors,
