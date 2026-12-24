@@ -20,7 +20,9 @@
     "Tu vois « an »|manteau, maman, orange, danse, pantalon, blanc|poisson, tomate, fourmi, vélo, moulin, bouche",
     "Tu vois « ch »|chat, vache, bouche, cheval, poche, niche|sac, table, cadeau, lune, salade, livre",
     "Tu vois « ou »|rouge, genou, joue, bouche, four|robe, jardin, pont, balai, sapin",
-    "Tu vois « on »|pont, avion, crayon, melon, lion|train, jouet, chaise, lundi, papa"
+    "Tu vois « on »|pont, avion, crayon, melon, lion|train, jouet, chaise, lundi, papa",
+    "Tu vois « an »|chanter, tante, banc, ruban, langue|lapin, chemise, pomme, violon, robe",
+    "Tu vois « ch »|chien, chaise, machine, ruche, chapeau|carotte, singe, lion, tapis, cube"
    ]
   },
   {
@@ -32,7 +34,9 @@
     "Tu vois « eu »|feu, bleu, jeu, fleur, cheveu, deux|loup, seau, balle, moto, chat",
     "Tu vois « au »|jaune, autruche, saut, chaud, auto, sauce|feuille, lapin, étoile, robot, rouge",
     "Tu vois « oi »|voile, bois, trois, doigt, poire|orange, bouton, reine, canard, melon",
-    "Tu vois « in »|cinq, singe, lutin, dindon, requin|bouche, éléphant, avion, tomate, bonbon"
+    "Tu vois « in »|cinq, singe, lutin, dindon, requin|bouche, éléphant, avion, tomate, bonbon",
+    "Tu vois « eu »|cheveu, neveu, peu, bleu, fleuve|roue, nuage, maison, genou, lune",
+    "Tu vois « au »|gaufre, taureau, pauvre, épaule, dauphin|girafe, bouche, voiture, melon, seul"
    ]
   },
   {
@@ -44,7 +48,9 @@
     "Tu vois « ain »|pain, main, train, bain, copain|lait, balai, lapin, maison, chien",
     "Tu vois « eau »|bateau, chapeau, gâteau, oiseau, château|robot, fleur, vélo, auto, moto",
     "Tu vois « gn »|agneau, cygne, oignon, baignoire, signe|garçon, guitare, cage, langue, magasin",
-    "Tu vois « ein »|peinture, ceinture, frein, plein, peintre|reine, neige, pain, lapin, baleine"
+    "Tu vois « ein »|peinture, ceinture, frein, plein, peintre|reine, neige, pain, lapin, baleine",
+    "Tu vois « ph »|phare, phrase, alphabet, saxophone, phoque|farine, girafe, café, gaufre, plume",
+    "Tu vois « ain »|bain, grain, poulain, terrain, demain|raisin, cinq, balai, moulin, poussin"
    ]
   }
  ]

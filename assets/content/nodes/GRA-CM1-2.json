@@ -21,7 +21,11 @@
     "adverbe:souvent,hier,lentement;adjectif:heureux,rond,vide;pronom:elles,nous,tu",
     "nom:courage,tempête,bois;verbe:grandir,suivre,peindre;adverbe:ici,bientôt,peu",
     "déterminant:ces,leur,plusieurs;pronom:ils,je,vous;adjectif:sombre,neuf,amer",
-    "nom:lenteur,joie,voyage;adjectif:lent,joyeux,lointain;adverbe:loin,joyeusement,trop"
+    "nom:lenteur,joie,voyage;adjectif:lent,joyeux,lointain;adverbe:loin,joyeusement,trop",
+    "déterminant:cette,nos,quelques;nom:richesse,saut,frontière;adjectif:riche,craintif,vaste",
+    "verbe:sauter,craindre,enrichir;nom:crainte,plongeon,victoire;pronom:il,elles,on",
+    "adverbe:prudemment,parfois,dehors;adjectif:prudent,rare,extérieur;nom:prudence,rareté,cour",
+    "verbe:choisir,fuir,vieillir;adjectif:vieux,rapide,sûr;adverbe:rapidement,jamais,partout"
    ]
   },
   {
@@ -35,7 +39,10 @@
     "nature:pronom,déterminant,adjectif;fonction:sujet,attribut du sujet,complément circonstanciel",
     "nature:nom propre,adverbe,verbe;fonction:COD,épithète,complément du nom",
     "nature:nom commun,pronom,préposition;fonction:COI,sujet,attribut du sujet",
-    "nature:déterminant,adverbe,nom;fonction:COD,complément circonstanciel,épithète"
+    "nature:déterminant,adverbe,nom;fonction:COD,complément circonstanciel,épithète",
+    "nature:préposition,adjectif,nom commun;fonction:épithète,sujet,COI",
+    "nature:verbe,pronom,nom propre;fonction:attribut du sujet,COD,complément du nom",
+    "nature:adverbe,déterminant,préposition;fonction:complément circonstanciel,sujet,COD"
    ]
   },
   {

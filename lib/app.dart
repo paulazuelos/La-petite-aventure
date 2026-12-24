@@ -6,6 +6,7 @@ import 'app_states.dart';
 import 'l10n/app_localizations.dart';
 import 'state/family/settings_state.dart';
 import 'ui/router.dart';
+import 'ui/theme/app_colors.dart';
 import 'ui/theme/app_theme.dart';
 
 class PetiteAventureApp extends StatefulWidget {
@@ -107,13 +108,25 @@ class _PetiteAventureAppState extends State<PetiteAventureApp> {
               disableAnimations:
                   media.disableAnimations || !settings[.animations],
             ),
-            child: _Orientation(child: child!),
+            child: AnnotatedRegion(
+              value: _bars,
+              child: _Orientation(child: child!),
+            ),
           );
         },
       ),
     ),
   );
 }
+
+/// Barres du téléphone aux couleurs de l'application.
+const _bars = SystemUiOverlayStyle(
+  statusBarColor: Color(0x00000000),
+  statusBarIconBrightness: Brightness.dark,
+  statusBarBrightness: Brightness.light,
+  systemNavigationBarColor: AppColors.paleSea,
+  systemNavigationBarIconBrightness: Brightness.dark,
+);
 
 /// Téléphone en portrait ; tablette en portrait et en paysage (ENF-02).
 class _Orientation extends StatefulWidget {

@@ -96,6 +96,27 @@
       "Où est Mamie ?|dans le jardin|dans la rue|au lit",
       "Que coupe Mamie ?|des fleurs|du pain|du bois"
      ]
+    },
+    {
+     "texte": "Le bateau est au port. Le marin lave le pont. Une mouette vole le pain du marin. Il rit.",
+     "questions": [
+      "Où est le bateau ?|au port|à la ferme|dans la rue",
+      "Qui vole le pain ?|une mouette|le marin|un chat"
+     ]
+    },
+    {
+     "texte": "Sami est dans la cuisine. Il fait un gâteau. Sa sœur casse les œufs. Papa allume le four.",
+     "questions": [
+      "Où est Sami ?|dans la cuisine|dans le jardin|à l’école",
+      "Qui casse les œufs ?|sa sœur|Papa|Sami"
+     ]
+    },
+    {
+     "texte": "La vache est dans le pré. Une mouche se pose sur son nez. La vache secoue la tête. La mouche part.",
+     "questions": [
+      "Où est la vache ?|dans le pré|dans la maison|sur la route",
+      "Qui part à la fin ?|la mouche|la vache|le fermier"
+     ]
     }
    ]
   },
@@ -125,6 +146,30 @@
       "Pourquoi le chat miaule-t-il ?|il veut entrer|il a mangé|il joue",
       "Qui ouvre la porte ?|Lola|Papa|le chat",
       "Où est le petit chat au début ?|dehors|dans un lit|dans un sac"
+     ]
+    },
+    {
+     "texte": "Dimanche, Lola va au lac avec Papi. Il pleut très fort. Ils courent sous un arbre. Papi sort deux pommes de sa poche. Ils attendent le soleil.",
+     "questions": [
+      "Quand vont-ils au lac ?|dimanche|lundi|ce soir",
+      "Pourquoi courent-ils sous un arbre ?|il pleut|ils jouent|ils ont peur",
+      "Que sort Papi de sa poche ?|deux pommes|un livre|une clé"
+     ]
+    },
+    {
+     "texte": "Ce soir, il y a une fête à l’école. Tom porte une cape noire. Zoé a un chapeau de sorcière. Tom marche sur sa cape et tombe. Zoé l’aide à se lever.",
+     "questions": [
+      "Où est la fête ?|à l’école|au parc|à la maison",
+      "Pourquoi Tom tombe-t-il ?|il marche sur sa cape|Zoé le pousse|il court trop vite",
+      "Qui aide Tom ?|Zoé|le maître|Papa"
+     ]
+    },
+    {
+     "texte": "Le matin, le fermier compte ses poules. Il en manque une. Il cherche dans la cour et dans le foin. La poule est là. Elle garde cinq œufs !",
+     "questions": [
+      "Quand le fermier compte-t-il ses poules ?|le matin|la nuit|à midi",
+      "Où est la poule ?|dans le foin|dans la cour|sur le toit",
+      "Pourquoi reste-t-elle là ?|elle garde ses œufs|elle est malade|elle a froid"
      ]
     }
    ]

@@ -38,6 +38,20 @@
       "Que pense le frère de cette idée ?|il n’y croit pas|il a peur|il l’admire",
       "Qu’y avait-il sur la poutre ?|deux prénoms et « adieu »|une photo|une date"
      ]
+    },
+    {
+     "texte": "Au fond des océans, là où la lumière n’arrive jamais, vivent des animaux étonnants. La baudroie des abysses porte au bout d’une tige un petit organe qui brille. Dans l’obscurité, ce point lumineux attire les poissons curieux, et la baudroie n’a plus qu’à ouvrir la gueule. Cette lumière n’a pas besoin du soleil : elle est produite par des bactéries qui vivent dans son organe. Elles y trouvent un abri et de la nourriture ; en échange, elles éclairent. On appelle symbiose cette vie en commun, utile à chacun.",
+     "questions": [
+      "À quoi sert la lumière de la baudroie ?|à attirer ses proies|à réchauffer l’eau|à lire les cartes",
+      "Qu’est-ce qu’une symbiose ?|une vie en commun utile à chacun|une lumière froide|une chasse en groupe"
+     ]
+    },
+    {
+     "texte": "Le gardien du musée connaissait chaque tableau par cœur. La nuit, il faisait sa ronde en les saluant. Un soir, il s’arrêta net devant un paysage de neige : il y avait un personnage de trop. Un petit homme en manteau gris, tout au fond, près du bois. Le gardien se frotta les yeux. Le lendemain, il interrogea la conservatrice. Elle sourit : « Nous avons nettoyé la toile hier. Il était là depuis trois siècles, sous la poussière. » Depuis, chaque nuit, le gardien le salue en premier.",
+     "questions": [
+      "Pourquoi le gardien n’avait-il jamais vu ce personnage ?|la poussière le cachait|il était mal réveillé|un peintre l’a ajouté",
+      "Pourquoi le salue-t-il en premier ?|il a attendu très longtemps|il est le plus grand|il lui fait peur"
+     ]
     }
    ]
   },
@@ -63,6 +77,22 @@
       "Où Noé le retrouve-t-il ?|dans les tulipes|sur l’établi|sous la porte",
       "Pourquoi ne gagne-t-il pas le concours ?|il a manqué de temps|son robot est laid|il est arrivé la veille"
      ]
+    },
+    {
+     "texte": "En 1903, à Paris, soixante coureurs s’élancent pour une épreuve que beaucoup jugent folle : le premier Tour de France cycliste. Un journal sportif l’a imaginé pour gagner des lecteurs. Il n’y a que six étapes, mais certaines dépassent quatre cents kilomètres ! On roule de nuit, sur des chemins de terre, avec des vélos lourds et sans vitesses. En cas de panne, il faut réparer tout seul. Après dix-neuf jours, une vingtaine de coureurs seulement arrivent au bout. Le vainqueur, Maurice Garin, est un ancien ramoneur. Le journal, lui, a gagné son pari : ses ventes ont explosé, et la course existe toujours.",
+     "questions": [
+      "Pourquoi le journal a-t-il créé cette course ?|pour avoir plus de lecteurs|pour vendre des vélos|pour aider les ramoneurs",
+      "Combien d’étapes compte ce premier Tour ?|six|dix-neuf|soixante",
+      "Que faisait-on en cas de panne ?|on réparait seul|on appelait un mécanicien|on changeait de vélo"
+     ]
+    },
+    {
+     "texte": "Lorsque Victor annonça qu’il voulait apprendre le tricot, il y eut un silence à table. Son cousin pouffa. « C’est pour les grands-mères ! » Victor continua de manger ses petits pois. Pendant tout l’hiver, il s’exerça dans le bus, dans les gradins du stade, dans la salle d’attente du dentiste. Il fit des nœuds, des trous, une écharpe qui ressemblait à un filet de pêche. Au printemps, il participa à la vente de l’école : ses bonnets à oreilles de renard partirent en dix minutes. Le soir, le cousin s’approcha, les mains dans les poches. « Il t’en reste un ? » Victor fouilla dans son sac. Il lui en avait gardé un depuis le début.",
+     "questions": [
+      "Que pense d’abord le cousin du tricot ?|que ce n’est pas pour Victor|que c’est difficile|que c’est utile",
+      "À quoi voit-on que Victor est persévérant ?|il s’exerce partout tout l’hiver|il ne parle à personne|il achète des bonnets",
+      "Que montre le dernier geste de Victor ?|il n’en veut pas à son cousin|il veut gagner de l’argent|il a oublié la vente"
+     ]
     }
    ]
   },
@@ -87,6 +117,22 @@
       "Pourquoi les hommes s’installent-ils dans des villages ?|pour surveiller leurs champs|pour chasser mieux|pour fuir le froid",
       "Quel est un inconvénient de ce changement ?|une nourriture moins variée|moins d’enfants|plus de voyages",
       "Qu’est-ce qui permit à la population d’augmenter ?|les réserves|la chasse|les poteries décorées"
+     ]
+    },
+    {
+     "texte": "Quand on regarde le ciel, on voit le passé. Cela paraît étrange, et pourtant c’est exact. La lumière va extrêmement vite : trois cent mille kilomètres par seconde. Mais les étoiles sont si éloignées qu’elle met longtemps à nous parvenir. Celle du Soleil voyage pendant un peu plus de huit minutes. Celle de l’étoile la plus proche, après le Soleil, met plus de quatre ans. Pour d’autres, il faut des siècles. Ainsi, un astre que nous observons ce soir a peut-être beaucoup changé depuis que sa lumière est partie. Les astronomes mesurent ces distances en années-lumière. Malgré son nom, l’année-lumière n’est pas une durée : c’est la distance que parcourt la lumière en un an.",
+     "questions": [
+      "Pourquoi voit-on le passé en regardant le ciel ?|la lumière met du temps à arriver|les étoiles tournent à l’envers|les télescopes sont lents",
+      "Combien de temps voyage la lumière du Soleil ?|un peu plus de huit minutes|quatre ans|une seconde",
+      "Qu’est-ce qu’une année-lumière ?|une distance|une durée|une étoile"
+     ]
+    },
+    {
+     "texte": "Le vieux luthier n’avait plus de clients. Les gens achetaient des violons fabriqués en usine, moins chers et tous pareils. Un matin, une jeune femme entra. « On m’a dit que vous mettiez un an à faire un violon. » Il hocha la tête. « Je n’ai pas un an, dit-elle. Mon concert a lieu dans un mois. » L’homme décrocha l’instrument suspendu au-dessus de sa porte, celui qu’il refusait de vendre depuis toujours. Elle joua. Dans la rue, un livreur coupa son moteur ; une fenêtre s’ouvrit, puis une autre. Le vieil homme écoutait, immobile. « Il est à vous, dit-il. Il attendait seulement qu’on lui pose la bonne question. » Le mois suivant, dix personnes faisaient la queue devant l’atelier. Il leur annonça à chacune : « Ce sera long. » Aucune ne partit.",
+     "questions": [
+      "Pourquoi le luthier n’a-t-il plus de clients ?|on achète des violons d’usine|il est malade|il est trop loin de la ville",
+      "Que montre la réaction des gens dans la rue ?|la musique est très belle|le bruit les dérange|ils attendent un livreur",
+      "Pourquoi dix personnes attendent-elles un mois plus tard ?|elles ont entendu parler du violon|elles veulent un concert gratuit|l’atelier va fermer"
      ]
     }
    ]

@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:math';
 
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
@@ -14,6 +15,15 @@ import '../shared/companion_view.dart';
 import '../shared/game_button.dart';
 import '../shared/texts.dart';
 import '../theme/app_colors.dart';
+
+/// Barres du téléphone sur fond de nuit.
+const _bars = SystemUiOverlayStyle(
+  statusBarColor: Color(0x00000000),
+  statusBarIconBrightness: Brightness.light,
+  statusBarBrightness: Brightness.dark,
+  systemNavigationBarColor: AppColors.night,
+  systemNavigationBarIconBrightness: Brightness.light,
+);
 
 /// Coucher (ECR-09) : le temps du jour est écoulé.
 class BedtimeScreen extends StatefulWidget {
@@ -64,55 +74,58 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
     final child = context.watch<AdventureState>().child!;
     final companion = child.companion ?? Companion.hulotte;
     final text = Theme.of(context).textTheme;
-    return Scaffold(
-      backgroundColor: AppColors.night,
-      body: CustomPaint(
-        painter: const DrawPainter(_sky),
-        child: SafeArea(
-          child: Center(
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 480),
-              child: Padding(
-                padding: const EdgeInsets.all(24),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  spacing: 16,
-                  children: [
-                    const Spacer(flex: 3),
-                    Center(
-                      child: CompanionView(
-                        companion: companion,
-                        mood: CompanionMood.sleep,
-                        width: 220,
+    return AnnotatedRegion(
+      value: _bars,
+      child: Scaffold(
+        backgroundColor: AppColors.night,
+        body: CustomPaint(
+          painter: const DrawPainter(_sky),
+          child: SafeArea(
+            child: Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 480),
+                child: Padding(
+                  padding: const EdgeInsets.all(24),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    spacing: 16,
+                    children: [
+                      const Spacer(flex: 3),
+                      Center(
+                        child: CompanionView(
+                          companion: companion,
+                          mood: CompanionMood.sleep,
+                          width: 220,
+                        ),
                       ),
-                    ),
-                    Text(
-                      texts.bedtimeTitle(texts.companionName(companion.name)),
-                      textAlign: TextAlign.center,
-                      style: text.headlineMedium!.copyWith(
-                        color: AppColors.nightText,
+                      Text(
+                        texts.bedtimeTitle(texts.companionName(companion.name)),
+                        textAlign: TextAlign.center,
+                        style: text.headlineMedium!.copyWith(
+                          color: AppColors.nightText,
+                        ),
                       ),
-                    ),
-                    Text(
-                      _text(context),
-                      textAlign: TextAlign.center,
-                      style: text.bodyLarge!.copyWith(
-                        color: AppColors.nightText,
+                      Text(
+                        _text(context),
+                        textAlign: TextAlign.center,
+                        style: text.bodyLarge!.copyWith(
+                          color: AppColors.nightText,
+                        ),
                       ),
-                    ),
-                    const Spacer(),
-                    GameButton.white(
-                      label: texts.bedtimeNight,
-                      onPressed: widget.onNight,
-                    ),
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: [
-                        _link(texts.albumTitle, widget.onAlbum),
-                        Flexible(child: _link(texts.bedtimeExtend, _extend)),
-                      ],
-                    ),
-                  ],
+                      const Spacer(),
+                      GameButton.white(
+                        label: texts.bedtimeNight,
+                        onPressed: widget.onNight,
+                      ),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: [
+                          _link(texts.albumTitle, widget.onAlbum),
+                          Flexible(child: _link(texts.bedtimeExtend, _extend)),
+                        ],
+                      ),
+                    ],
+                  ),
                 ),
               ),
             ),

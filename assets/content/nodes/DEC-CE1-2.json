@@ -77,6 +77,20 @@
       "Où est l’araignée au début ?|dans la baignoire|sur le mur|dans un verre",
       "Que fait Lucie ?|elle la porte dehors|elle l’écrase|elle s’enfuit"
      ]
+    },
+    {
+     "texte": "Pour le carnaval, Inès fabrique un masque de tigre. Elle découpe un carton, puis elle peint des rayures noires. Il manque les moustaches ! Elle prend six brins du balai. Le jour du défilé, tout le monde admire le tigre. Le soir, son père veut balayer la cuisine. « Tiens, dit-il, mon balai a maigri ! »",
+     "questions": [
+      "Avec quoi Inès fait-elle les moustaches ?|des brins du balai|de la laine|du papier",
+      "Quel animal son masque représente-t-il ?|un tigre|un chat|un zèbre"
+     ]
+    },
+    {
+     "texte": "Les abeilles ne parlent pas, mais elles dansent. Quand une abeille trouve de belles fleurs, elle rentre à la ruche. Là, elle danse devant ses sœurs. Sa danse montre où sont les fleurs, et si elles sont loin. Les autres abeilles la regardent bien. Puis elles s’envolent au bon endroit. Elles rapportent de quoi faire du miel.",
+     "questions": [
+      "Pourquoi l’abeille danse-t-elle ?|pour montrer où sont les fleurs|pour se réchauffer|pour chasser les guêpes",
+      "Que font les autres abeilles ensuite ?|elles s’envolent vers les fleurs|elles s’endorment|elles changent de ruche"
+     ]
     }
    ]
   },
@@ -106,6 +120,20 @@
      "questions": [
       "Pourquoi Samir est-il essoufflé ?|il est parti trop vite|il est malade|il a trop mangé",
       "À quelle place arrive-t-il ?|quinzième|premier|trentième"
+     ]
+    },
+    {
+     "texte": "Dans la classe, il y a une plante que personne n’a jamais vue fleurir. « Elle a cent ans ! » dit Enzo. « Elle est en plastique ! » dit Lou. Chaque vendredi, Karim l’arrose en secret et lui raconte sa semaine. Les autres se moquent un peu. Un lundi de mai, une odeur sucrée remplit la classe. Une grande fleur blanche s’est ouverte pendant le week-end. Ce jour-là, tous les élèves veulent parler à la plante.",
+     "questions": [
+      "Que fait Karim chaque vendredi ?|il arrose la plante|il coupe les feuilles|il vend des fleurs",
+      "Quand la fleur s’est-elle ouverte ?|pendant le week-end|un vendredi|en hiver"
+     ]
+    },
+    {
+     "texte": "La marmotte passe l’hiver sous la terre. En automne, elle mange beaucoup et devient très grosse. Elle remplit son terrier d’herbe sèche, puis elle ferme l’entrée avec de la terre. Toute la famille se serre pour garder la chaleur. La marmotte dort pendant près de six mois. Son cœur bat tout doucement. Au printemps, elle sort enfin. Elle est maigre et elle a très faim, mais le soleil est revenu.",
+     "questions": [
+      "Pourquoi mange-t-elle beaucoup en automne ?|pour tenir tout l’hiver|pour courir plus vite|pour nourrir ses voisins",
+      "Comment est la marmotte au printemps ?|maigre|très grosse|toute blanche"
      ]
     }
    ]

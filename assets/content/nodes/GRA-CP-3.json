@@ -19,7 +19,10 @@
     "nom:livre,poule,jardin,lune;verbe:sauter,lire,boire,parler",
     "nom:sapin,robe,chien,école;verbe:jouer,écrire,nager,rire",
     "nom:train,pomme,lapin,table;verbe:tomber,grandir,partir,laver",
-    "nom:bateau,fleur,nez,lit;verbe:dessiner,venir,crier,finir"
+    "nom:bateau,fleur,nez,lit;verbe:dessiner,venir,crier,finir",
+    "nom:gâteau,mouton,rue,ballon;verbe:donner,voler,cacher,entrer",
+    "nom:lampe,canard,photo,soupe;verbe:planter,couper,arriver,boire",
+    "nom:cahier,nuage,poisson,clé;verbe:marcher,compter,ranger,voir"
    ]
   },
   {
@@ -30,7 +33,10 @@
     "nom:chien,bol,main;verbe:lire,rêver,partir;déterminant:la,une,les",
     "nom:roi,jupe,pain;verbe:danser,ouvrir,tenir;déterminant:mon,ces,une",
     "nom:mur,oiseau,clé;verbe:prendre,aimer,monter;déterminant:ma,cette,des",
-    "nom:ami,forêt,bus;verbe:parler,sauter,mettre;déterminant:un,ses,les"
+    "nom:ami,forêt,bus;verbe:parler,sauter,mettre;déterminant:un,ses,les",
+    "nom:tapis,neige,lion;verbe:jouer,finir,boire;déterminant:ton,la,les",
+    "nom:vache,papier,rêve;verbe:chanter,venir,laver;déterminant:une,ce,mes",
+    "nom:tortue,école,feu;verbe:écrire,tomber,donner;déterminant:le,sa,des"
    ]
   },
   {

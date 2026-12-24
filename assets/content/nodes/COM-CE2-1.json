@@ -21,7 +21,10 @@
     "Mia sort de la voiture. Elle {marche dans le sable}, son seau à la main.|Mia est à la plage. Touche l’indice.",
     "Le chat {fait le gros dos et crache}. Un chien vient d’entrer.|Le chat a peur. Touche l’indice.",
     "Hugo descend du train. Il {traîne une grosse valise}. Sa tante l’attend.|Hugo vient pour plusieurs jours. Touche l’indice.",
-    "Les élèves entrent en classe. {Leurs joues sont rouges et leurs mains gelées}. Ils sourient.|Il fait très froid. Touche l’indice."
+    "Les élèves entrent en classe. {Leurs joues sont rouges et leurs mains gelées}. Ils sourient.|Il fait très froid. Touche l’indice.",
+    "Zoé ouvre son sac. Elle {fouille partout, puis le vide par terre}. Sa mère attend devant la porte.|Zoé ne trouve pas quelque chose. Touche l’indice.",
+    "Le bébé est dans sa chaise. {Il y a de la purée jusque dans ses cheveux}. Sa sœur rit.|Le bébé vient de manger. Touche l’indice.",
+    "Papa rentre du travail. Il {marche sur la pointe des pieds}. La maison est sombre.|Quelqu’un dort dans la maison. Touche l’indice."
    ]
   },
   {
@@ -54,6 +57,34 @@
      "questions": [
       "Où est-on ?|à l’ouverture d’une bibliothèque|dans une ferme|à un mariage",
       "Pourquoi applaudit-on ?|la bibliothèque ouvre|le maire a perdu|il fait froid"
+     ]
+    },
+    {
+     "texte": "Le sol est couvert de feuilles rousses. Adam a mis son manteau. Il ramasse des châtaignes.",
+     "questions": [
+      "En quelle saison est-on ?|en automne|en été|au printemps",
+      "Où est sans doute Adam ?|dans un bois|à la piscine|dans son lit"
+     ]
+    },
+    {
+     "texte": "Tout le monde porte un casque. Le bruit est très fort. Une grue soulève un mur entier.",
+     "questions": [
+      "Où est-on ?|sur un chantier|dans une bibliothèque|au cirque",
+      "Pourquoi portent-ils un casque ?|pour se protéger|pour faire du vélo|pour se déguiser"
+     ]
+    },
+    {
+     "texte": "Lise ouvre grand la bouche. Une lampe l’éclaire. « Pas une seule carie ! » dit la dame en blanc.",
+     "questions": [
+      "Chez qui est Lise ?|chez la dentiste|chez la coiffeuse|chez la boulangère",
+      "Comment sont les dents de Lise ?|en bonne santé|très abîmées|toutes tombées"
+     ]
+    },
+    {
+     "texte": "L’arbitre siffle. Le gardien plonge, mais trop tard. Les supporters se lèvent en criant.",
+     "questions": [
+      "Que vient-il de se passer ?|un but est marqué|le match est annulé|il commence à pleuvoir",
+      "De quel sport s’agit-il ?|du football|de la natation|du tennis"
      ]
     }
    ]
@@ -88,6 +119,34 @@
      "questions": [
       "Que va faire Lola ?|jouer une pièce|faire du sport|acheter des chaussures",
       "Comment se sent-elle ?|elle a le trac|elle s’ennuie|elle a sommeil"
+     ]
+    },
+    {
+     "texte": "Hector compte ses pièces une à une. Il regarde encore le vélo dans la vitrine. Il soupire et repart à pied.",
+     "questions": [
+      "Pourquoi Hector soupire-t-il ?|il n’a pas assez d’argent|il n’aime pas ce vélo|il s’est fait mal",
+      "Que va-t-il sans doute faire ?|continuer à économiser|casser la vitrine|acheter une voiture"
+     ]
+    },
+    {
+     "texte": "Mamie relit la lettre pour la troisième fois. Elle ouvre la chambre d’amis et met des draps propres.",
+     "questions": [
+      "Que dit sans doute la lettre ?|quelqu’un va venir|il faut déménager|la chambre est louée",
+      "Comment se sent Mamie ?|elle est contente|elle est furieuse|elle est effrayée"
+     ]
+    },
+    {
+     "texte": "Le chien de Basile gratte la porte et gémit. Basile regarde l’heure, puis il cherche ses chaussures et la laisse.",
+     "questions": [
+      "Que veut le chien ?|sortir se promener|dormir|manger un os",
+      "Que va faire Basile ?|promener son chien|gronder son chien|aller au cinéma"
+     ]
+    },
+    {
+     "texte": "Awa a préparé trois tartines. Elle en mange une et enveloppe les deux autres. Son frère dort encore, et le bus part dans dix minutes.",
+     "questions": [
+      "Pour qui est sans doute une des tartines ?|pour son frère|pour le chauffeur|pour le chat",
+      "Que risque son frère ?|de rater le bus|de tomber malade|de perdre son sac"
      ]
     }
    ]

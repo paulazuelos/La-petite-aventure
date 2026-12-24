@@ -83,6 +83,7 @@ void main() {
     expect(test.states.family.children.single.dailyMinutes, 15);
     await tester.tap(find.byTooltip('Retour'));
     await tester.pumpAndSettle();
+    expect(find.text('Pas de jeu ce jour-là.'), findsOneWidget);
     await tester.tap(find.byTooltip('Retour'));
     await tester.pumpAndSettle();
 
