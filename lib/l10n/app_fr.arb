@@ -62,6 +62,8 @@
   "@nodeState": { "placeholders": { "code": { "type": "String" } } },
   "nodePlay": "Jouer",
   "nodeExplain": "Explique-moi",
+  "nodeLevelButton": "Palier {level}",
+  "@nodeLevelButton": { "placeholders": { "level": { "type": "int" } } },
   "nodeLevel": "Palier {level} : {text}",
   "@nodeLevel": { "placeholders": { "level": { "type": "int" }, "text": { "type": "String" } } },
   "quest": "Pont : {name}",

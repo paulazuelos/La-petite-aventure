@@ -221,12 +221,13 @@ class _TraceGameState extends State<TraceGame>
     if (_reached == 0 && points.length > 8) {
       final ahead = points[min(points.length - 1, 9)];
       final angle = (ahead - first).direction;
-      final tip = first + Offset.fromDirection(angle, radius * 2);
+      final tip = first + Offset.fromDirection(angle, radius * 2.5);
       final path = Path()
         ..addPolygon([
           tip,
-          tip + Offset.fromDirection(angle + 2.6, radius * .8),
-          tip + Offset.fromDirection(angle - 2.6, radius * .8),
+          // Pointe longue et étroite : son sens se voit d'un coup d'œil.
+          tip + Offset.fromDirection(angle + 2.72, radius * 1.4),
+          tip + Offset.fromDirection(angle - 2.72, radius * 1.4),
         ], true);
       canvas.drawPath(path, fillPaint(GameColors.right));
     }

@@ -236,6 +236,7 @@ class _NodeSheetState extends State<_NodeSheet> {
       button: true,
       selected: chosen,
       enabled: enabled,
+      label: context.texts.nodeLevelButton(level),
       child: Material(
         color: chosen ? color.withValues(alpha: .14) : const Color(0xFFEDF3FA),
         shape: RoundedRectangleBorder(

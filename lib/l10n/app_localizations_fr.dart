@@ -229,6 +229,11 @@ class AppLocalizationsFr extends AppLocalizations {
   String get nodeExplain => 'Explique-moi';
 
   @override
+  String nodeLevelButton(int level) {
+    return 'Palier $level';
+  }
+
+  @override
   String nodeLevel(int level, String text) {
     return 'Palier $level : $text';
   }

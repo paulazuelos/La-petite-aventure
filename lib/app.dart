@@ -32,6 +32,7 @@ class _PetiteAventureAppState extends State<PetiteAventureApp> {
     initialLocation: widget.initialLocation,
   );
   bool _visible = true;
+  String? _path;
 
   late final _lifecycle = AppLifecycleListener(
     onHide: () {
@@ -53,7 +54,16 @@ class _PetiteAventureAppState extends State<PetiteAventureApp> {
   void initState() {
     super.initState();
     _lifecycle;
-    _router.routerDelegate.addListener(_countTime);
+    _router.routerDelegate.addListener(_onRoute);
+  }
+
+  /// La voix s'arrête ici, avant que l'écran suivant ne parle. L'arrêter à la
+  /// fermeture de l'écran quitté couperait la consigne du suivant.
+  void _onRoute() {
+    final path = _router.routerDelegate.currentConfiguration.uri.path;
+    if (path != _path) _states.sound.stop();
+    _path = path;
+    _countTime();
   }
 
   /// Le temps de jeu compte sur la carte et dans les jeux, application ouverte
@@ -67,9 +77,10 @@ class _PetiteAventureAppState extends State<PetiteAventureApp> {
   @override
   void dispose() {
     _lifecycle.dispose();
-    _router.routerDelegate.removeListener(_countTime);
+    _router.routerDelegate.removeListener(_onRoute);
     _router.dispose();
     _states.adventure.setPlaying(value: false);
+    _states.sound.stop();
     super.dispose();
   }
 

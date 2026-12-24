@@ -103,11 +103,17 @@ class FakeSpeech implements SpeechService {
   final List<String> spoken = [];
   final List<String> played = [];
 
+  /// Dernière phrase commencée et pas encore coupée.
+  String? voice;
+
   @override
   Future<bool> initialize() async => available;
 
   @override
-  Future<void> speak(String text) async => spoken.add(text);
+  Future<void> speak(String text) async {
+    voice = text;
+    spoken.add(text);
+  }
 
   @override
   Future<void> playAsset(String asset) async => played.add(asset);
@@ -116,7 +122,7 @@ class FakeSpeech implements SpeechService {
   Future<void> playEffect(String asset) async => played.add(asset);
 
   @override
-  Future<void> stop() async {}
+  Future<void> stop() async => voice = null;
 
   @override
   Future<bool> isMuted() async => muted;

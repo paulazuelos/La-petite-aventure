@@ -373,6 +373,12 @@ abstract class AppLocalizations {
   /// **'Explique-moi'**
   String get nodeExplain;
 
+  /// No description provided for @nodeLevelButton.
+  ///
+  /// In fr, this message translates to:
+  /// **'Palier {level}'**
+  String nodeLevelButton(int level);
+
   /// No description provided for @nodeLevel.
   ///
   /// In fr, this message translates to:

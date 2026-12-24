@@ -96,9 +96,15 @@ void main() {
     final node = adventure.recommendations.first.node;
     await tapText(tester, node.game);
     expect(find.byType(ExplanationScreen), findsOneWidget);
+    expect(test.speech.voice, isNotNull);
     await tapText(tester, 'Je joue');
     expect(find.byType(ExerciseScreen), findsOneWidget);
+    // La page quittée ne coupe pas la consigne de la page ouverte.
+    expect(test.speech.voice, isNotNull);
     await play(tester, adventure);
+    // Le Bravo parle après un court silence.
+    await tester.pump(const Duration(seconds: 1));
+    expect(test.speech.voice, startsWith('Bravo'));
 
     expect(find.byType(ResultScreen), findsOneWidget);
     expect(adventure.lastResult!.passed, isTrue);
