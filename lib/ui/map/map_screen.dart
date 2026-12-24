@@ -149,11 +149,19 @@ class _MapScreenState extends State<MapScreen> {
                 ),
               ),
             ),
-            _Suggestions(
-              companion: child.companion ?? Companion.hulotte,
-              recommendations: adventure.recommendations,
-              onNode: widget.onNode,
-              onCompanion: widget.onCompanion,
+            // Petit écran et texte agrandi : la carte garde sa place.
+            ConstrainedBox(
+              constraints: BoxConstraints(
+                maxHeight: MediaQuery.sizeOf(context).height * .45,
+              ),
+              child: SingleChildScrollView(
+                child: _Suggestions(
+                  companion: child.companion ?? Companion.hulotte,
+                  recommendations: adventure.recommendations,
+                  onNode: widget.onNode,
+                  onCompanion: widget.onCompanion,
+                ),
+              ),
             ),
           ],
         ),
@@ -449,7 +457,7 @@ class _Suggestions extends StatelessWidget {
                   child: InkWell(
                     onTap: onCompanion,
                     customBorder: const CircleBorder(),
-                    child: CompanionView(companion: companion, width: 58),
+                    child: CompanionView(companion: companion, width: 70),
                   ),
                 ),
                 Expanded(

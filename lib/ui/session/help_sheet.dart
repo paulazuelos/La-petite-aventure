@@ -90,7 +90,7 @@ class RuleCard extends StatelessWidget {
             ],
           ),
         ),
-        SpeakButton(line: text, size: 48),
+        SpeakButton(line: text),
       ],
     ),
   );

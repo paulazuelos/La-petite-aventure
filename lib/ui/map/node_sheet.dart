@@ -198,7 +198,7 @@ class _NodeSheetState extends State<_NodeSheet> {
                     ],
                   ),
                 ),
-                SpeakButton(line: '${node.game}. ${node.notion}.', size: 48),
+                SpeakButton(line: '${node.game}. ${node.notion}.'),
               ],
             ),
             Row(

@@ -7,15 +7,17 @@ import 'package:sqflite/sqflite.dart';
 final schemaVersion = _migrations.length;
 
 /// Ouvre la base locale, en la créant ou en la mettant à jour si besoin.
-/// [version] permet aux tests de créer une base ancienne.
+/// [version] et [shared] servent aux tests : base ancienne, bases séparées.
 Future<Database> openAppDatabase(
   DatabaseFactory factory,
   String path, {
   int? version,
+  bool shared = true,
 }) => factory.openDatabase(
   path,
   options: OpenDatabaseOptions(
     version: version ?? schemaVersion,
+    singleInstance: shared,
     onConfigure: (db) => db.execute('PRAGMA foreign_keys = ON'),
     onCreate: (db, version) => _migrate(db, 0, version),
     onUpgrade: _migrate,

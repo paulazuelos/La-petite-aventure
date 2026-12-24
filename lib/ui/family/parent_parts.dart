@@ -10,21 +10,23 @@ class ParentCard extends StatelessWidget {
   final List<Widget> children;
 
   @override
-  Widget build(BuildContext context) => Container(
-    margin: const EdgeInsets.only(bottom: 14),
-    padding: const EdgeInsets.all(16),
-    decoration: BoxDecoration(
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: 14),
+    child: Material(
       color: Colors.white,
       borderRadius: BorderRadius.circular(26),
-    ),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      spacing: 10,
-      children: [
-        if (title case final title?)
-          Text(title, style: Theme.of(context).textTheme.titleMedium),
-        ...children,
-      ],
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          spacing: 10,
+          children: [
+            if (title case final title?)
+              Text(title, style: Theme.of(context).textTheme.titleMedium),
+            ...children,
+          ],
+        ),
+      ),
     ),
   );
 }
@@ -53,7 +55,13 @@ class ParentRow extends StatelessWidget {
         children: [
           Expanded(child: Text(label)),
           if (value.isNotEmpty)
-            Text(value, style: Theme.of(context).textTheme.bodySmall),
+            Flexible(
+              child: Text(
+                value,
+                textAlign: TextAlign.end,
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ),
           if (onTap != null)
             const Icon(Icons.chevron_right_rounded, color: AppColors.softGrey),
         ],

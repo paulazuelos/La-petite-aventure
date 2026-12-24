@@ -37,12 +37,13 @@ const tom = Child(
 );
 
 /// Base SQLite en mémoire, exécutée sur le PC sans téléphone et fermée à la fin
-/// du test (sinon elle serait partagée avec le suivant).
+/// du test. Chaque appel en ouvre une nouvelle.
 Future<Database> openTestDatabase() async {
   sqfliteFfiInit();
   final database = await openAppDatabase(
     databaseFactoryFfiNoIsolate,
     inMemoryDatabasePath,
+    shared: false,
   );
   addTearDown(database.close);
   return database;
