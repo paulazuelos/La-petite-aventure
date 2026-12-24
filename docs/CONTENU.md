@@ -73,13 +73,23 @@ seul `palier`, les deux `noeuds` à valider et le `decor` gagné.
 
 ## Les voix enregistrées
 
-Sans enregistrement, le téléphone lit le texte. Pour en ajouter :
+Sans enregistrement, le téléphone lit le texte. Les sons sont produits à part,
+dans un dossier qui contient `voix-fixes.csv` (une ligne par texte, avec son
+`id`) et `opus/` (un fichier `id.ogg` par texte).
 
-1. Déposer les sons dans `assets/voice/`, et déclarer ce dossier dans
-   `pubspec.yaml`.
-2. Créer `assets/voice/index.json` : `{"Le texte dit": "assets/voice/a1.ogg"}`.
-   Le texte est celui que reçoit la voix, après `toSpoken`
-   (`lib/domain/session/speech_line.dart`).
+```powershell
+dart run tool/voices.dart textes DOSSIER   # liste les phrases des questions
+dart run tool/voices.dart ranger DOSSIER   # copie les sons dans assets/voice
+```
+
+- **`textes`** écrit `voix-questions.csv` : les phrases sans nombre que les
+  questions et le compagnon disent, et qui manquent dans `voix-fixes.csv`. À
+  relancer quand une banque change ; un même texte garde le même `id`.
+- **`ranger`** remplace les sons de `assets/voice/` et écrit `index.json`. Il
+  accepte une liste incomplète et affiche le nombre de sons absents.
+- **Nombres et calculs :** l'application les assemble, « 7 fois 8 » avec trois
+  sons (`lib/domain/session/recorded_voices.dart`).
+- **Problèmes avec des nombres tirés au hasard :** le téléphone les lit.
 
 ## Contrôler
 

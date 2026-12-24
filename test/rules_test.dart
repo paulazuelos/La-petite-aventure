@@ -10,6 +10,7 @@ import 'package:la_petite_aventure/domain/map/reward.dart';
 import 'package:la_petite_aventure/domain/review/report.dart';
 import 'package:la_petite_aventure/domain/session/day_log.dart';
 import 'package:la_petite_aventure/domain/session/play.dart';
+import 'package:la_petite_aventure/domain/session/recorded_voices.dart';
 import 'package:la_petite_aventure/domain/session/speech_line.dart';
 import 'package:la_petite_aventure/domain/tracking/tracking.dart';
 
@@ -317,8 +318,11 @@ void main() {
         ('7 × 8 = 56', '7 fois 8 égale 56'),
         ('12 ÷ 3', '12 divisé par 3'),
         ('1 320 + 5', '1320 plus 5'),
-        ('3/4', '3 quarts'),
-        ('2/7', '2 sur 7'),
+        ('3/4', 'trois quarts'),
+        ('2/7', 'deux septièmes'),
+        ('11/10', '11 dixièmes'),
+        ('5/14', '5 sur 14'),
+        ('le côté « ? » ?', 'le côté marqué d’un point d’interrogation ?'),
         ('5 cm', '5 centimètres'),
         ('3 €', '3 euros'),
         ('25 %', '25 pour cent'),
@@ -329,6 +333,57 @@ void main() {
 
     test('un énoncé fait seulement d’un trou ne dit rien', () {
       expect(parseSpeech('_ '), isEmpty);
+    });
+  });
+
+  group('voix enregistrées', () {
+    // Chaque morceau est son propre fichier : la liste se lit comme la phrase.
+    final voices = RecordedVoices({
+      for (final piece in [
+        'Écoute bien.', 'mille', 'million', 'millions', 'virgule', 'fois', //
+        'égale', 'divisé par', 'plus', 'heures', 'minutes',
+        for (var i = 0; i < 100; i++) ...['$i', '$i,'],
+        for (var i = 100; i < 1000; i += 100) ...['$i', '$i,'],
+      ])
+        piece: piece,
+    });
+
+    test('un texte enregistré est joué, un autre est laissé au téléphone', () {
+      expect(voices.find('Écoute bien.'), ['Écoute bien.']);
+      expect(voices.find('Mia a 3 pommes.'), isNull);
+      expect(RecordedVoices.none.find('7 fois 8'), isNull);
+    });
+
+    test('nombres et calculs sont assemblés, le ton tombe à la fin', () {
+      for (final (text, pieces) in [
+        ('0', '0'),
+        ('7 fois 8 égale 56', '7, fois 8, égale 56'),
+        ('12 divisé par 3 ?', '12, divisé par 3'),
+        ('300', '300'),
+        ('345', '300, 45'),
+        ('1000', 'mille'),
+        ('4072', '4, mille 72'),
+        ('300000', '300, mille'),
+        ('1000001', '1, million 1'),
+        ('245310678', '200, 45, millions 300, 10, mille 600, 78'),
+        ('3,5 plus 0,05', '3, virgule 5, plus 0, virgule 0, 5'),
+        ('8 heures 25', '8, heures 25'),
+      ]) {
+        expect(voices.find(text)?.join(' '), pieces, reason: text);
+      }
+    });
+
+    test('« vingt et une heures » n’est pas dit au masculin', () {
+      expect(voices.find('21 heures'), isNull);
+      expect(voices.find('1 minutes'), isNull);
+      expect(voices.find('11 heures'), ['11,', 'heures']);
+    });
+
+    test('un trou, une parenthèse ou un morceau absent : le téléphone', () {
+      expect(voices.find('3, , ,'), isNull);
+      expect(voices.find('(4 plus 6) fois 3'), isNull);
+      expect(voices.find('4 moins 2'), isNull);
+      expect(voices.find(''), isNull);
     });
   });
 

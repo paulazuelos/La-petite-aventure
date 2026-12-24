@@ -715,7 +715,8 @@ Question _conjugate(GenContext c) {
     key: '$verb$tense$pronoun',
     text: '$sentence\n($verb, ${tense.label})',
     say:
-        '$verb, au ${tense.label}. ${sentence.replaceFirst('_', '<pause:500>')}',
+        '$verb, ${tense == Tense.imparfait ? 'à l’' : 'au '}${tense.label}.'
+        '<pause:250>${sentence.replaceFirst('_', '<pause:500>')}',
     right: right,
     wrong: c.shuffled(wrong).take(2),
     solution: sentence.replaceFirst('_', right),

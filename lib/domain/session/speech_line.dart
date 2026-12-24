@@ -86,12 +86,19 @@ const _units = {
   's': 'secondes', 'c': 'centimes',
 };
 
+/// En lettres, comme dans les fractions enregistrées.
+const _numerators = [
+  'zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', //
+  'neuf', 'dix',
+];
+
 /// Écrit les signes en toutes lettres : la voix les saute ou les lit mal.
 String toSpoken(String text) {
   var t = text
       .replaceAll('*', '')
       .replaceAll(RegExp('[\u00A0\u202F]'), ' ')
       .replaceAll('\n', '. ')
+      .replaceAll('« ? »', 'marqué d’un point d’interrogation')
       .replaceAll(RegExp('[«»]'), '');
   // Milliers : « 1 320 » se lit d'un bloc.
   t = t.replaceAllMapped(RegExp(r'(\d) (?=\d{3}(\D|$))'), (m) => m[1]!);
@@ -101,10 +108,19 @@ String toSpoken(String text) {
       2 => 'demi',
       3 => 'tiers',
       4 => 'quart',
+      5 => 'cinquième',
+      6 => 'sixième',
+      7 => 'septième',
+      8 => 'huitième',
+      9 => 'neuvième',
+      10 => 'dixième',
+      12 => 'douzième',
+      100 => 'centième',
+      1000 => 'millième',
       _ => null,
     };
     if (part == null) return '$n sur $d';
-    return '${n == 1 ? 'un' : n} $part${n > 1 && d != 3 ? 's' : ''}';
+    return '${_numerators.elementAtOrNull(n) ?? n} $part${n > 1 && d != 3 ? 's' : ''}';
   });
   t = t.replaceAllMapped(RegExp(r'(\d)[ ]?€'), (m) => '${m[1]} euros');
   final units =
