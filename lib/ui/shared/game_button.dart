@@ -60,7 +60,8 @@ class GameButton extends StatelessWidget {
           onPressed: onPressed,
           style: FilledButton.styleFrom(
             backgroundColor: color,
-            foregroundColor: color == Colors.white
+            // Texte foncé sur le blanc et le jaune, pour rester lisible.
+            foregroundColor: color.computeLuminance() > .5
                 ? AppColors.ink
                 : Colors.white,
             minimumSize: Size(64, height),

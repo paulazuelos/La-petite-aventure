@@ -1,0 +1,372 @@
+[
+ {
+  "code": "QUE-MS-1",
+  "nom": "Le grand rangement",
+  "classe": "MS",
+  "archipel": "Langue",
+  "noeuds": [
+   "VOC-MS-1",
+   "NUM-MS-1"
+  ],
+  "decor": "camping",
+  "interaction": "Choisir",
+  "consigne": "Regarde la famille, puis compte.",
+  "regle": "Une famille, ce sont des choses qui vont ensemble : les animaux, les fruits, les jouets.",
+  "astuce": "Touche chaque objet de la famille en comptant.",
+  "palier": {
+   "description": "Le grand rangement",
+   "generateur": "choix",
+   "reglages": {},
+   "questions": [
+    "[rang:img:chat+img:pomme+img:chien+img:banane+img:lapin] Combien d’animaux ?|3|2|4",
+    "[rang:img:pomme+img:voiture+img:fraise+img:bus+img:velo] Combien de fruits ?|2|3|1",
+    "[rang:img:voiture+img:bus+img:chat+img:avion+img:train] Combien de véhicules ?|4|3|2",
+    "[rang:img:banane+img:chien+img:poire+img:cerise+img:chat] Combien de fruits ?|3|2|5",
+    "[rang:img:chapeau+img:poule+img:casquette+img:chaussure+img:vache] Combien d’habits ?|3|2|4",
+    "[rang:img:cheval+img:camion+img:mouton+img:vache+img:cochon] Combien d’animaux ?|4|5|3",
+    "[rang:img:pantalon+img:robe+img:pizza+img:fromage+img:pain] Combien de choses à manger ?|3|2|4",
+    "[rang:img:lion+img:fleur+img:tigre+img:arbre+img:sapin] Combien de plantes ?|3|2|1",
+    "[rang:img:bateau+img:raisin+img:citron+img:orange+img:ananas] Combien de fruits ?|4|3|5"
+   ]
+  }
+ },
+ {
+  "code": "QUE-GS-1",
+  "nom": "Le message secret",
+  "classe": "GS",
+  "archipel": "Lecture",
+  "noeuds": [
+   "LET-GS-1",
+   "NUM-GS-3"
+  ],
+  "decor": "playground-slide",
+  "interaction": "Choisir",
+  "consigne": "Remplace chaque nombre par sa lettre. Quel mot est caché ?",
+  "regle": "Dans un code, chaque nombre cache une lettre.",
+  "astuce": "Écris les lettres dans l’ordre des nombres.",
+  "palier": {
+   "description": "Le message secret",
+   "generateur": "choix",
+   "reglages": {},
+   "questions": [
+    "A = 1   L = 2   C = 3\n2 − 1 − 3|LAC|CAL|LAL",
+    "M = 1   I = 2   L = 3\n1 − 2 − 3|MIL|LIM|MIM",
+    "O = 1   S = 2   P = 3\n3 − 1 − 2|POS|SOP|OPS",
+    "R = 1   I = 2   Z = 3\n1 − 2 − 3|RIZ|ZIR|RIR",
+    "V = 1   E = 2   L = 3   O = 4\n1 − 2 − 3 − 4|VELO|LOVE|VOLE",
+    "L = 1   U = 2   N = 3   E = 4\n1 − 2 − 3 − 4|LUNE|NULE|LUNU",
+    "P = 1   A = 2\n1 − 2 − 1 − 2|PAPA|APAP|PAAP",
+    "M = 1   O = 2   T = 3\n1 − 2 − 3 − 2|MOTO|TOMO|MOTE",
+    "S = 1   A = 2   C = 3\n1 − 2 − 3|SAC|CAS|ASC"
+   ]
+  }
+ },
+ {
+  "code": "QUE-CP-1",
+  "nom": "Le marché de l’île",
+  "classe": "CP",
+  "archipel": "Nombres",
+  "noeuds": [
+   "DEC-CP-3",
+   "EUR-CP-1"
+  ],
+  "decor": "fountain",
+  "interaction": "Choisir",
+  "consigne": "Lis la liste, puis fais les courses.",
+  "regle": "La liste dit quoi acheter. Le prix dit combien donner.",
+  "astuce": "Relis la liste avant de choisir.",
+  "palier": {
+   "description": "Le marché de l’île",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Ma liste : 2 melons, 1 salade, 3 tomates.\nUn melon coûte 2 €. Une salade coûte 1 €. Une tomate coûte 1 €.",
+     "questions": [
+      "Combien de melons ?|2|1|3",
+      "Que faut-il acheter ?|img:salade|img:banane|img:fromage",
+      "Combien coûtent les 2 melons ?|4 €|2 €|3 €",
+      "Combien coûtent les 3 tomates ?|3 €|1 €|4 €",
+      "Combien pour la salade et une tomate ?|2 €|1 €|3 €"
+     ]
+    },
+    {
+     "texte": "Ma liste : 1 ananas, 2 poires, 1 fromage.\nUn ananas coûte 3 €. Une poire coûte 1 €. Un fromage coûte 5 €.",
+     "questions": [
+      "Quel est le plus cher ?|img:fromage|img:ananas|img:poire",
+      "Que faut-il acheter ?|img:ananas|img:carotte|img:citron",
+      "Combien coûtent les 2 poires ?|2 €|1 €|3 €",
+      "Combien pour l’ananas et le fromage ?|8 €|5 €|7 €",
+      "J’ai 5 €. Que puis-je acheter ?|l’ananas et 2 poires|le fromage et l’ananas|tout"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "QUE-CP-2",
+  "nom": "La carte au trésor",
+  "classe": "CP",
+  "archipel": "Formes et mesures",
+  "noeuds": [
+   "DEC-CP-5",
+   "GEO-CP-2"
+  ],
+  "decor": "castle",
+  "interaction": "Choisir",
+  "consigne": "Lis et suis le chemin de l’explorateur.",
+  "regle": "On suit les phrases dans l’ordre, une par une.",
+  "astuce": "Imagine que tu marches avec lui.",
+  "palier": {
+   "description": "La carte au trésor",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Tom part de la plage. Il avance jusqu’au grand arbre. Il tourne à droite et marche vers la grotte. Le coffre est derrière la grotte.",
+     "questions": [
+      "D’où part Tom ?|de la plage|de la grotte|de l’arbre",
+      "Que voit-il en premier ?|le grand arbre|la grotte|le coffre",
+      "Où tourne-t-il à droite ?|au grand arbre|à la plage|au coffre",
+      "Où est le coffre ?|derrière la grotte|devant l’arbre|sous la plage",
+      "Que trouve Tom à la fin ?|le coffre|un bateau|une maison"
+     ]
+    },
+    {
+     "texte": "Mia sort de la cabane. Elle va à gauche, vers le lac. Elle passe sur le pont. Le trésor est entre deux sapins.",
+     "questions": [
+      "D’où sort Mia ?|de la cabane|du lac|du pont",
+      "De quel côté va-t-elle ?|à gauche|à droite|tout droit",
+      "Comment passe-t-elle le lac ?|sur le pont|en bateau|à la nage",
+      "Où est le trésor ?|entre deux sapins|dans la cabane|sous le pont",
+      "Que voit-elle avant le pont ?|le lac|les sapins|le trésor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "QUE-CE1-1",
+  "nom": "Le livre des records",
+  "classe": "CE1",
+  "archipel": "Lecture",
+  "noeuds": [
+   "COM-CE1-1",
+   "NUM-CE1-3"
+  ],
+  "decor": "ferris-wheel",
+  "interaction": "Choisir",
+  "consigne": "Lis les records, puis compare.",
+  "regle": "Pour comparer deux nombres, on regarde d’abord les centaines, puis les dizaines.",
+  "astuce": "Retourne lire le nombre dans le texte.",
+  "palier": {
+   "description": "Le livre des records",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "La girafe mesure jusqu’à 550 cm. L’éléphant mesure 330 cm. L’autruche mesure 270 cm. L’ours polaire, debout, atteint 300 cm.",
+     "questions": [
+      "Quel animal est le plus grand ?|la girafe|l’éléphant|l’ours polaire",
+      "Quel animal est le plus petit ?|l’autruche|l’ours polaire|l’éléphant",
+      "Combien mesure l’éléphant ?|330 cm|300 cm|550 cm",
+      "Qui est plus grand que l’ours polaire ?|l’éléphant|l’autruche|personne",
+      "Quel est le bon ordre ?|270 < 300 < 330|300 < 270 < 330|330 < 300 < 270"
+     ]
+    },
+    {
+     "texte": "La tour Montparnasse mesure 209 m. La tour Eiffel mesure 330 m. La grande pyramide mesure 138 m. Le phare de l’île Vierge mesure 82 m.",
+     "questions": [
+      "Quel monument est le plus haut ?|la tour Eiffel|la tour Montparnasse|la pyramide",
+      "Lequel mesure moins de 100 m ?|le phare|la pyramide|la tour Montparnasse",
+      "Combien mesure la pyramide ?|138 m|183 m|209 m",
+      "Qui vient juste après la tour Eiffel ?|la tour Montparnasse|la pyramide|le phare",
+      "Quel est le bon ordre ?|82 < 138 < 209|138 < 82 < 209|209 < 138 < 82"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "QUE-CE1-2",
+  "nom": "Le journal du capitaine",
+  "classe": "CE1",
+  "archipel": "Langue",
+  "noeuds": [
+   "CON-CE1-1",
+   "TEM-CE1-2"
+  ],
+  "decor": "canoe",
+  "interaction": "Choisir",
+  "consigne": "Complète le journal de bord.",
+  "regle": "Le verbe s’accorde avec celui qui fait l’action. L’heure dit à quel moment.",
+  "astuce": "Remplace le sujet par il, elle, nous ou ils.",
+  "palier": {
+   "description": "Le journal du capitaine",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Lundi. À 8 heures, l’équipage monte à bord. À 9 heures et demie, nous quittons le port. À midi, nous mangeons du poisson. À 3 heures et quart, une baleine passe.",
+     "questions": [
+      "À quelle heure le bateau quitte-t-il le port ?|9 h 30|8 h 00|9 h 15",
+      "Que se passe-t-il à 15 h 15 ?|une baleine passe|on mange|on part",
+      "Les marins _ sur le pont.|marchent|marche|marchons",
+      "Nous _ la baleine.|regardons|regardent|regardez",
+      "Combien de temps entre 8 heures et midi ?|4 heures|3 heures|5 heures"
+     ]
+    },
+    {
+     "texte": "Mardi. À 7 heures, le vent souffle fort. À 10 heures et quart, je répare la voile. À 1 heure, l’équipage déjeune. À 6 heures et demie, nous jetons l’ancre près d’une île.",
+     "questions": [
+      "Quand le capitaine répare-t-il la voile ?|10 h 15|10 h 30|7 h 00",
+      "Que se passe-t-il à 18 h 30 ?|on jette l’ancre|on déjeune|le vent souffle",
+      "Le vent _ fort.|souffle|souffles|soufflent",
+      "Vous _ l’île au loin.|trouvez|trouve|trouvons",
+      "Combien de temps entre 7 heures et 1 heure ?|6 heures|5 heures|8 heures"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "QUE-CE2-1",
+  "nom": "L’enquête du détective",
+  "classe": "CE2",
+  "archipel": "Lecture",
+  "noeuds": [
+   "COM-CE2-1",
+   "PRB-CE2-1"
+  ],
+  "decor": "carousel-horse",
+  "interaction": "Choisir",
+  "consigne": "Lis les indices et trouve le coupable.",
+  "regle": "Un bon détective vérifie chaque indice avec les nombres du texte.",
+  "astuce": "Élimine les suspects un par un.",
+  "palier": {
+   "description": "L’enquête du détective",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Le gâteau a disparu à 16 h. Rémi est arrivé à 16 h 30. Jade est partie à 15 h 45. Oscar était dans la cuisine de 15 h 50 à 16 h 10. Il restait 12 parts ; on en retrouve 7.",
+     "questions": [
+      "Qui était dans la cuisine à 16 h ?|Oscar|Jade|Rémi",
+      "Pourquoi n’est-ce pas Rémi ?|il est arrivé après|il est parti avant|il n’aime pas le gâteau",
+      "Combien de parts manquent ?|5|7|19",
+      "Combien de minutes Oscar est-il resté ?|20 minutes|10 minutes|60 minutes",
+      "Combien de temps avant le vol Jade est-elle partie ?|15 minutes|45 minutes|30 minutes"
+     ]
+    },
+    {
+     "texte": "Le trésor du musée pesait 45 kg. Le voleur est sorti avec un sac. Le sac de Léa pèse 8 kg. Celui de Marc pèse 52 kg, dont 7 kg de vêtements. Celui de Nina pèse 45 kg, mais il contient seulement des livres.",
+     "questions": [
+      "Qui est le voleur ?|Marc|Léa|Nina",
+      "Combien pèse le sac de Marc sans ses vêtements ?|45 kg|52 kg|59 kg",
+      "Pourquoi n’est-ce pas Nina ?|son sac contient des livres|son sac est trop léger|elle n’a pas de sac",
+      "Quelle différence entre le sac de Marc et celui de Léa ?|44 kg|60 kg|45 kg",
+      "Combien pèsent les trois sacs ensemble ?|105 kg|97 kg|100 kg"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "QUE-CM1-1",
+  "nom": "La recette du phare",
+  "classe": "CM1",
+  "archipel": "Calcul",
+  "noeuds": [
+   "COM-CM1-1",
+   "PRB-CM1-2"
+  ],
+  "decor": "beach-with-umbrella",
+  "interaction": "Choisir",
+  "consigne": "Adapte la recette au nombre d’invités.",
+  "regle": "Deux fois plus d’invités, deux fois plus de chaque ingrédient.",
+  "astuce": "Cherche d’abord par combien multiplier.",
+  "palier": {
+   "description": "La recette du phare",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Crêpes du phare, pour 4 personnes : 250 g de farine, 3 œufs, 50 cL de lait, 20 g de beurre. Laisser reposer la pâte 1 heure. Le gardien attend 8 invités.",
+     "questions": [
+      "Par combien faut-il multiplier la recette ?|2|4|8",
+      "Combien de farine faut-il ?|500 g|250 g|1 000 g",
+      "Combien d’œufs faut-il ?|6|3|12",
+      "Combien de lait faut-il ?|1 L|50 cL|2 L",
+      "La pâte est prête à 14 h 20. Quand cuire ?|à 15 h 20|à 14 h 50|à 16 h 20"
+     ]
+    },
+    {
+     "texte": "Salade du phare, pour 6 personnes : 300 g de riz, 12 tomates, 2 boîtes de thon, 6 œufs. Cuire le riz 15 minutes. Ce soir, il y a seulement 3 personnes.",
+     "questions": [
+      "Que faut-il faire des quantités ?|les diviser par 2|les multiplier par 2|les diviser par 3",
+      "Combien de riz faut-il ?|150 g|300 g|100 g",
+      "Combien de tomates ?|6|12|4",
+      "Combien de boîtes de thon ?|1|2|3",
+      "Et pour 12 personnes, combien d’œufs ?|12|6|18"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "code": "QUE-CM2-1",
+  "nom": "La gazette de l’archipel",
+  "classe": "CM2",
+  "archipel": "Lecture",
+  "noeuds": [
+   "COM-CM2-1",
+   "DON-CM2-1"
+  ],
+  "decor": "house-with-garden",
+  "interaction": "Choisir",
+  "consigne": "Compare l’article aux nombres, puis juge.",
+  "regle": "Un bon article dit la même chose que les données. On vérifie chaque phrase.",
+  "astuce": "Compare chaque phrase avec les nombres.",
+  "palier": {
+   "description": "La gazette de l’archipel",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "DONNÉES. Visiteurs de l’île : janvier 200, avril 450, juillet 900, octobre 450.\nARTICLE. « L’été, l’île reçoit deux fois plus de visiteurs qu’au printemps. En hiver, elle est déserte. L’automne attire plus de monde que le printemps. »",
+     "questions": [
+      "La première phrase est-elle juste ?|oui, 900 est le double de 450|non, il y en a trois fois plus|non, il y en a moins",
+      "« En hiver, elle est déserte. »|exagéré : 200 visiteurs|juste : personne ne vient|juste : 20 visiteurs",
+      "L’automne attire-t-il plus que le printemps ?|non, autant|oui|non, moins",
+      "Combien de visiteurs dans les quatre mois ?|2 000|1 550|1 800",
+      "Quel titre respecte les données ?|L’été, le grand rendez-vous|Une île oubliée|L’hiver bat des records"
+     ]
+    },
+    {
+     "texte": "DONNÉES. Déchets ramassés sur la plage : 2023, 80 kg ; 2024, 60 kg ; 2025, 40 kg.\nARTICLE. « En deux ans, les déchets ont été divisés par deux. Ils baissent de 20 kg chaque année. En 2026, il n’y en aura plus. »",
+     "questions": [
+      "La première phrase est-elle juste ?|oui, de 80 kg à 40 kg|non, de 80 kg à 60 kg|non, ils ont doublé",
+      "« Ils baissent de 20 kg chaque année. »|juste|faux, c’est 40 kg|faux, ils montent",
+      "La dernière phrase est…|une prévision, pas un fait|un fait vérifié|une erreur de calcul",
+      "Combien de kg sur les trois ans ?|180 kg|120 kg|160 kg",
+      "Si la baisse continue ainsi, combien en 2026 ?|20 kg|0 kg|40 kg"
+     ]
+    }
+   ]
+  }
+ }
+]

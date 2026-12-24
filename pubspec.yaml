@@ -46,6 +46,14 @@ flutter:
 
   assets:
     - assets/companions/
+    - assets/content/
+    - assets/content/nodes/
+    - assets/images/
+    - assets/solids/
+    - assets/stickers/
+    - assets/decors/
+    - assets/sounds/phonemes/
+    - assets/sounds/effects/
     - assets/fonts/LICENCE-Andika.txt
     - assets/fonts/LICENCE-Fredoka.txt
 

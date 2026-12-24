@@ -30,7 +30,7 @@ Future<void> _migrate(Database db, int from, int to) async {
   await batch.commit(noResult: true);
 }
 
-const _migrations = [_version1];
+const _migrations = [_version1, _version2];
 
 /// Modèle de la section 8 de la spécification. Le contenu (nœuds, jeux, quêtes)
 /// n'est pas dans la base : il est livré avec l'application, et `node` ou
@@ -117,4 +117,21 @@ const _version1 = [
   'CREATE INDEX idx_plays_child_node ON plays(child_id, node)',
   'CREATE INDEX idx_plays_started_at ON plays(started_at)',
   'CREATE INDEX idx_rewards_child ON rewards(child_id)',
+];
+
+/// Remarques de la relecture (EF-31) : la question exacte se retrouve avec le
+/// nœud, le palier, la graine et le rang.
+const _version2 = [
+  '''
+  CREATE TABLE reports (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    created_at TEXT NOT NULL,
+    node TEXT NOT NULL,
+    level INTEGER NOT NULL,
+    seed INTEGER NOT NULL,
+    position INTEGER NOT NULL,
+    question TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    comment TEXT NOT NULL DEFAULT ''
+  )''',
 ];

@@ -1,12 +1,21 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_tts/flutter_tts.dart';
+import 'package:just_audio/just_audio.dart';
 
-/// Synthèse vocale. Abstraite pour être remplacée par un double en test.
+/// Voix et sons. Abstraits pour être remplacés par un double en test.
 abstract class SpeechService {
   /// Prépare la voix ; renvoie `false` si le français est indisponible.
   Future<bool> initialize();
+
+  /// Dit [text] et attend la fin.
   Future<void> speak(String text);
+
+  /// Joue un enregistrement livré avec l'application et attend la fin.
+  Future<void> playAsset(String asset);
+
+  /// Joue un bruitage par-dessus la voix, sans attendre.
+  Future<void> playEffect(String asset);
   Future<void> stop();
 
   /// Vrai si le volume multimédia, utilisé par la voix, est à zéro.
@@ -26,11 +35,13 @@ class DeviceSpeechService implements SpeechService {
   /// Un peu plus lent que la normale (0.5) pour bien détacher les sons.
   static const _rate = 0.4;
 
-  /// Implémenté dans `MainActivity.kt`. Sur iPhone, le canal reste à écrire
-  /// (LOT-03) : le son y est toujours considéré comme actif.
+  /// Implémenté dans `MainActivity.kt`. Sur iPhone, le canal n'est pas écrit :
+  /// le son y est toujours considéré comme actif.
   static const _volume = MethodChannel('petite_aventure/volume');
 
   final FlutterTts _tts = FlutterTts();
+  late final AudioPlayer _voice = AudioPlayer();
+  late final AudioPlayer _effects = AudioPlayer();
 
   @override
   Future<bool> initialize() async {
@@ -38,6 +49,7 @@ class DeviceSpeechService implements SpeechService {
       if (await _tts.isLanguageAvailable(_language) != true) return false;
       await _tts.setLanguage(_language);
       await _tts.setSpeechRate(_rate);
+      await _tts.awaitSpeakCompletion(true);
       return true;
     } catch (error) {
       debugPrint('Synthèse vocale indisponible : $error');
@@ -56,9 +68,26 @@ class DeviceSpeechService implements SpeechService {
   }
 
   @override
+  Future<void> playAsset(String asset) => _play(_voice, asset);
+
+  @override
+  Future<void> playEffect(String asset) => _play(_effects, asset);
+
+  Future<void> _play(AudioPlayer player, String asset) async {
+    try {
+      await player.stop();
+      await player.setAsset(asset);
+      await player.play();
+    } catch (error) {
+      debugPrint('Son illisible, $asset : $error');
+    }
+  }
+
+  @override
   Future<void> stop() async {
     try {
       await _tts.stop();
+      await _voice.stop();
     } catch (error) {
       debugPrint('Arrêt de la lecture impossible : $error');
     }

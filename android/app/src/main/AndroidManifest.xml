@@ -1,4 +1,10 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Ajoutee par just_audio pour lire des sons en ligne. L'application ne lit
+         que ses propres fichiers : elle n'a besoin d'aucune permission. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE"
+        tools:node="remove"/>
     <application
         android:label="La petite aventure"
         android:allowBackup="false"

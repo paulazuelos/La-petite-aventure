@@ -426,10 +426,10 @@ Question _pyramid(GenContext c) {
       key: '$a$b$d',
       visual: TableVisual([
         ['${a + 2 * b + d}'],
-        ['${a + b}', '①'],
-        ['$a', '②', '③'],
+        ['${a + b}', 'A'],
+        ['$a', 'B', 'C'],
       ], pyramid: true),
-      labels: const ['①', '②', '③'],
+      labels: const ['A', 'B', 'C'],
       solution: '${b + d}, $b et $d',
       answers: [b + d, b, d].map((v) => v.toDouble()).toList(),
     );
@@ -437,11 +437,11 @@ Question _pyramid(GenContext c) {
   return PadQuestion(
     key: '$a$b$d',
     visual: TableVisual([
-      ['③'],
-      ['①', '②'],
+      ['C'],
+      ['A', 'B'],
       ['$a', '$b', '$d'],
     ], pyramid: true),
-    labels: const ['①', '②', '③'],
+    labels: const ['A', 'B', 'C'],
     solution: '${a + b}, ${b + d} et ${a + 2 * b + d}',
     answers: [a + b, b + d, a + 2 * b + d].map((v) => v.toDouble()).toList(),
   );
@@ -471,7 +471,7 @@ Question _magicSquare(GenContext c) {
     2 => [(0, 0), (1, 2)],
     _ => [(0, 2), (2, 0), (1, 0), (2, 1), (1, 2)],
   };
-  const marks = ['①', '②', '③', '④', '⑤'];
+  const marks = ['A', 'B', 'C', 'D', 'E'];
   return PadQuestion(
     key: '$square$shift${holes.first}',
     text: 'Chaque ligne, colonne et diagonale fait $sum.',
