@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:sqflite/sqflite.dart';
 
@@ -27,6 +28,7 @@ class AppStates {
     required DeviceService device,
     Map<String, String> recordedVoices = const {},
     DateTime Function()? clock,
+    Random? random,
   }) : _plays = PlayRepository(database),
        _clock = clock ?? DateTime.now,
        reports = ReportRepository(database),
@@ -44,6 +46,7 @@ class AppStates {
       progressRepository: progress,
       plays: _plays,
       clock: clock,
+      random: random,
     );
     parent = ParentState(
       catalogue: catalogue,

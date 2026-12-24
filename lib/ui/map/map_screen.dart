@@ -323,7 +323,7 @@ class _Islands extends StatelessWidget {
                   alignment: Alignment.bottomCenter,
                   child: Container(
                     padding: const EdgeInsets.symmetric(
-                      horizontal: 14,
+                      horizontal: 12,
                       vertical: 6,
                     ),
                     decoration: BoxDecoration(
@@ -333,9 +333,10 @@ class _Islands extends StatelessWidget {
                     child: ExcludeSemantics(
                       child: Text(
                         archipelago.code,
+                        softWrap: false,
                         style: const TextStyle(
                           color: Colors.white,
-                          fontSize: 18,
+                          fontSize: 17,
                           fontWeight: FontWeight.w600,
                         ),
                       ),

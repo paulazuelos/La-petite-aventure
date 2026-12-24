@@ -252,12 +252,16 @@ class _WeekCard extends StatelessWidget {
                     barRods: [
                       BarChartRodData(
                         toY: minutes[i] == 0
-                            ? highest * .015
+                            ? highest * .012
                             : minutes[i].toDouble(),
                         width: 26,
-                        color: i == chosen ? _chosen : _bar,
-                        borderRadius: const BorderRadius.vertical(
-                          top: Radius.circular(8),
+                        color: minutes[i] == 0
+                            ? const Color(0xFFC9D6E4)
+                            : i == chosen
+                            ? _chosen
+                            : _bar,
+                        borderRadius: BorderRadius.vertical(
+                          top: Radius.circular(minutes[i] == 0 ? 1 : 8),
                         ),
                         backDrawRodData: BackgroundBarChartRodData(
                           show: true,

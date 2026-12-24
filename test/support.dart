@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -192,6 +193,8 @@ Future<TestApp> buildTestApp({
     speech: voice,
     device: device,
     clock: clock.call,
+    // Toujours les mêmes questions : un échec se rejoue.
+    random: Random(1),
   );
   await states.load();
   states.sound.start();

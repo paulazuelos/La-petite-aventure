@@ -102,6 +102,7 @@ class _NumberLineGameState extends State<NumberLineGame> {
               (Icons.arrow_forward_rounded, 1, context.texts.moveRight),
             ])
               GameTile(
+                onCard: true,
                 minHeight: 60,
                 minWidth: 76,
                 semanticLabel: label,

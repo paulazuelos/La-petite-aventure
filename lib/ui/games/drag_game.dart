@@ -186,7 +186,7 @@ class _DragGameState extends State<DragGame> {
               ),
             ),
           if (scene)
-            Expanded(flex: 5, child: _scene())
+            Expanded(flex: 5, child: Center(child: _scene()))
           else ...[
             Expanded(flex: 4, child: _poolView(context)),
             Expanded(flex: question.single ? 2 : 5, child: _zones(context)),

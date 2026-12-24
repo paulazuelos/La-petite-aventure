@@ -183,6 +183,7 @@ class GameTile extends StatelessWidget {
     this.padding = const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
     this.semanticLabel,
     this.radius = 18,
+    this.onCard = false,
   });
 
   static const _edge = 4.0;
@@ -196,12 +197,15 @@ class GameTile extends StatelessWidget {
   final String? semanticLabel;
   final double radius;
 
+  /// Tuile posée sur une carte blanche : elle prend un fond bleuté.
+  final bool onCard;
+
   @override
   Widget build(BuildContext context) {
     final shape = BorderRadius.circular(radius);
     final (fill, border, edge) = switch (look) {
       TileLook.normal => (
-        Colors.white,
+        onCard ? GameColors.tile : Colors.white,
         MediaQuery.highContrastOf(context) ? AppColors.ink : Colors.transparent,
         AppColors.whiteEdge,
       ),
@@ -232,18 +236,17 @@ class GameTile extends StatelessWidget {
       selected: look == TileLook.chosen || look == TileLook.right,
       child: Padding(
         padding: const EdgeInsets.only(bottom: _edge),
-        child: Material(
-          color: fill,
-          borderRadius: shape,
-          elevation: 0,
-          child: Ink(
-            decoration: BoxDecoration(
-              color: fill,
+        child: DecoratedBox(
+          // La tranche se dessine hors de la tuile.
+          decoration: BoxDecoration(
+            borderRadius: shape,
+            boxShadow: [BoxShadow(color: edge, offset: const Offset(0, _edge))],
+          ),
+          child: Material(
+            color: fill,
+            shape: RoundedRectangleBorder(
               borderRadius: shape,
-              border: Border.all(color: border, width: 3),
-              boxShadow: [
-                BoxShadow(color: edge, offset: const Offset(0, _edge)),
-              ],
+              side: BorderSide(color: border, width: 3),
             ),
             child: InkWell(
               onTap: onTap,

@@ -182,6 +182,7 @@ class _ClockGameState extends State<ClockGame> {
             (Icons.rotate_right_rounded, 1),
           ])
             GameTile(
+              onCard: true,
               minHeight: 54,
               minWidth: 58,
               semanticLabel: '$label, ${step > 0 ? '+' : '−'}',
