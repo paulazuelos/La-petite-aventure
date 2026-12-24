@@ -116,25 +116,32 @@ class AdventureState extends ChangeNotifier {
   DateTime get _todayDate => DateTime.parse(today);
 
   Future<void> select(Child value) async {
-    if (child?.id != value.id) {
-      await _flush();
-      active = null;
-      lastResult = null;
-    }
-    child = value;
     final id = value.id!;
-    progress = await _progressRepository.fetchProgress(id);
-    plays = await _plays.fetchPlays(id);
-    rewards = await _progressRepository.fetchRewards(id);
-    disabledGames = await _progressRepository.fetchDisabledGames(id);
-    await _loadDay();
+    await _flush();
+    final (newProgress, newPlays, newRewards, newDisabled, day) = await (
+      _progressRepository.fetchProgress(id),
+      _plays.fetchPlays(id),
+      _progressRepository.fetchRewards(id),
+      _progressRepository.fetchDisabledGames(id),
+      _dayOf(value),
+    ).wait;
+    // Tout change d'un coup : aucun écran ne voit un enfant à moitié chargé.
+    active = null;
+    lastResult = null;
+    child = value;
+    progress = newProgress;
+    plays = newPlays;
+    rewards = newRewards;
+    disabledGames = newDisabled;
+    _day = day;
     notifyListeners();
   }
 
-  Future<void> _loadDay() async {
-    final days = await _progressRepository.fetchDays(child!.id!);
+  /// Journée en cours d'un enfant, jamais avant son dernier jour joué.
+  Future<DayLog> _dayOf(Child value) async {
+    final days = await _progressRepository.fetchDays(value.id!);
     final day = effectiveDay(dayKey(_now), days.lastOrNull?.day);
-    _day = days.where((log) => log.day == day).firstOrNull ?? DayLog(day: day);
+    return days.where((log) => log.day == day).firstOrNull ?? DayLog(day: day);
   }
 
   MapRules get rules => MapRules(
@@ -197,20 +204,24 @@ class AdventureState extends ChangeNotifier {
 
   @visibleForTesting
   void tick() {
-    final day = _day;
-    if (day == null || child == null || reviewMode) return;
-    // Minuit : une nouvelle journée commence.
-    final now = effectiveDay(dayKey(_now), day.day);
-    if (now != day.day) {
-      unawaited(_flush());
-      _day = DayLog(day: now);
-      notifyListeners();
-      return;
-    }
+    if (_day == null || child == null || reviewMode || checkDay()) return;
+    final day = _day!;
     final before = timeIsUp;
     _day = day.copyWith(seconds: day.seconds + 1);
     if (++_unsaved >= 5) unawaited(_flush());
     if (before != timeIsUp) notifyListeners();
+  }
+
+  /// À minuit, une nouvelle journée commence. Vrai si le jour a changé.
+  bool checkDay() {
+    final day = _day;
+    if (day == null) return false;
+    final now = effectiveDay(dayKey(_now), day.day);
+    if (now == day.day) return false;
+    unawaited(_flush());
+    _day = DayLog(day: now);
+    notifyListeners();
+    return true;
   }
 
   Future<void> _flush() async {
@@ -222,12 +233,8 @@ class AdventureState extends ChangeNotifier {
   Future<void> _saveDay() => _progressRepository.saveDay(child!.id!, _day!);
 
   /// Temps restant d'un enfant qui n'est pas forcément celui qui joue.
-  Future<int> remainingFor(Child value) async {
-    final days = await _progressRepository.fetchDays(value.id!);
-    final day = effectiveDay(dayKey(_now), days.lastOrNull?.day);
-    final log = days.where((d) => d.day == day).firstOrNull;
-    return (log ?? DayLog(day: day)).remaining(value.dailyMinutes);
-  }
+  Future<int> remainingFor(Child value) async =>
+      (await _dayOf(value)).remaining(value.dailyMinutes);
 
   // --- Exercices ----------------------------------------------------------
 

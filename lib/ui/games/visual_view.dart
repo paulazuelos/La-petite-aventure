@@ -954,8 +954,9 @@ void _marbles(Canvas canvas, Size size, MarblesVisual v) {
     canvas.drawCircle(at, radius, fillPaint(shapeColors[color]));
     canvas.drawCircle(at, radius, strokePaint(1.5));
     // Une marque blanche distingue les bleues sans la couleur.
-    if (color == 1)
+    if (color == 1) {
       canvas.drawCircle(at, radius * .35, fillPaint(Colors.white));
+    }
   }
 }
 

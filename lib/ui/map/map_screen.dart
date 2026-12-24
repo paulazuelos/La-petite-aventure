@@ -26,6 +26,7 @@ class MapScreen extends StatefulWidget {
     required this.onProfiles,
     required this.onAlbum,
     required this.onNotebook,
+    required this.onCompanion,
     required this.onArchipelago,
     required this.onNode,
     required this.onQuest,
@@ -34,6 +35,9 @@ class MapScreen extends StatefulWidget {
   final VoidCallback onProfiles;
   final VoidCallback onAlbum;
   final VoidCallback onNotebook;
+
+  /// Change de compagnon (EF-09).
+  final VoidCallback onCompanion;
   final ValueChanged<Archipelago> onArchipelago;
 
   /// Joue un nœud recommandé.
@@ -149,6 +153,7 @@ class _MapScreenState extends State<MapScreen> {
               companion: child.companion ?? Companion.hulotte,
               recommendations: adventure.recommendations,
               onNode: widget.onNode,
+              onCompanion: widget.onCompanion,
             ),
           ],
         ),
@@ -413,11 +418,13 @@ class _Suggestions extends StatelessWidget {
     required this.companion,
     required this.recommendations,
     required this.onNode,
+    required this.onCompanion,
   });
 
   final Companion companion;
   final List<Recommendation> recommendations;
   final ValueChanged<GameNode> onNode;
+  final VoidCallback onCompanion;
 
   @override
   Widget build(BuildContext context) => Container(
@@ -437,7 +444,14 @@ class _Suggestions extends StatelessWidget {
             Row(
               spacing: 10,
               children: [
-                CompanionView(companion: companion, width: 58),
+                Tooltip(
+                  message: context.texts.companionChange,
+                  child: InkWell(
+                    onTap: onCompanion,
+                    customBorder: const CircleBorder(),
+                    child: CompanionView(companion: companion, width: 58),
+                  ),
+                ),
                 Expanded(
                   child: Text(
                     context.texts.mapStart,

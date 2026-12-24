@@ -28,9 +28,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get listen => 'Écouter';
 
   @override
-  String get listenAgain => 'Réécouter';
-
-  @override
   String get stopTitle => 'On arrête cet exercice ?';
 
   @override
@@ -90,9 +87,6 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get explanationTogetherTitle => 'À nous deux';
-
-  @override
-  String get explanationHint => 'Touche ce qui brille.';
 
   @override
   String resultTitle(int score, int total) {
@@ -178,11 +172,6 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
-  String mapHello(String name) {
-    return 'Bonjour $name';
-  }
-
-  @override
   String get mapStart => 'On commence par quoi ?';
 
   @override
@@ -262,6 +251,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get questDone => 'Pont réparé';
 
   @override
+  String get companionChange => 'Changer de compagnon';
+
+  @override
   String get companionTitle => 'Qui t’accompagne ?';
 
   @override
@@ -303,9 +295,6 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get bedtimeExtend => '5 minutes de plus';
-
-  @override
-  String get bedtimeExtendHint => 'Un parent entre son code.';
 
   @override
   String get albumTitle => 'Mon île';
@@ -828,9 +817,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get mutedAction => 'Remettre le son';
 
   @override
-  String get pendingMessage => 'Cet écran arrive bientôt.';
-
-  @override
   String companionName(String code) {
     String _temp0 = intl.Intl.selectLogic(code, {
       'coco': 'Coco',
@@ -856,33 +842,6 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get screenNewChild => 'Ajouter un enfant';
-
-  @override
-  String get screenCompanion => 'Choisis ton compagnon';
-
-  @override
-  String get screenMap => 'La carte';
-
-  @override
-  String get screenArchipelago => 'L’archipel';
-
-  @override
-  String get screenExplanation => 'L’explication';
-
-  @override
-  String get screenExercise => 'L’exercice';
-
-  @override
-  String get screenResult => 'Bravo !';
-
-  @override
-  String get screenBedtime => 'À demain !';
-
-  @override
-  String get screenAlbum => 'Mon album';
-
-  @override
-  String get screenNotebook => 'Mon carnet';
 
   @override
   String get screenTracking => 'Suivi';

@@ -202,7 +202,7 @@ class GameTile extends StatelessWidget {
     final (fill, border, edge) = switch (look) {
       TileLook.normal => (
         Colors.white,
-        Colors.transparent,
+        MediaQuery.highContrastOf(context) ? AppColors.ink : Colors.transparent,
         AppColors.whiteEdge,
       ),
       TileLook.chosen => (

@@ -2,22 +2,20 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import 'app_states.dart';
 import 'l10n/app_localizations.dart';
-import 'state/family/family_state.dart';
-import 'state/session/sound_state.dart';
+import 'state/family/settings_state.dart';
 import 'ui/router.dart';
 import 'ui/theme/app_theme.dart';
 
 class PetiteAventureApp extends StatefulWidget {
   const PetiteAventureApp({
     super.key,
-    required this.family,
-    required this.sound,
+    required this.states,
     this.initialLocation,
   });
 
-  final FamilyState family;
-  final SoundState sound;
+  final AppStates states;
 
   /// Premier écran, choisi seulement par les tests et les captures.
   final String? initialLocation;
@@ -27,50 +25,92 @@ class PetiteAventureApp extends StatefulWidget {
 }
 
 class _PetiteAventureAppState extends State<PetiteAventureApp> {
+  late final AppStates _states = widget.states;
   late final _router = buildRouter(
-    widget.family,
+    _states,
     initialLocation: widget.initialLocation,
   );
+  bool _visible = true;
 
   late final _lifecycle = AppLifecycleListener(
-    // Le téléphone peut passer à l'enfant : l'espace parents se referme.
-    onHide: widget.family.lock,
-    onResume: widget.sound.checkVolume,
+    onHide: () {
+      _visible = false;
+      _countTime();
+      // Le téléphone peut passer à l'enfant : l'espace parents se referme.
+      _states.family.lock();
+      _states.sound.stop();
+    },
+    onResume: () {
+      _visible = true;
+      _states.adventure.checkDay();
+      _countTime();
+      _states.sound.checkVolume();
+    },
   );
 
   @override
   void initState() {
     super.initState();
     _lifecycle;
+    _router.routerDelegate.addListener(_countTime);
   }
+
+  /// Le temps de jeu compte sur la carte et dans les jeux, application ouverte
+  /// (EF-11).
+  void _countTime() => _states.adventure.setPlaying(
+    value:
+        _visible &&
+        Routes.isPlaying(_router.routerDelegate.currentConfiguration.uri.path),
+  );
 
   @override
   void dispose() {
     _lifecycle.dispose();
+    _router.routerDelegate.removeListener(_countTime);
     _router.dispose();
+    _states.adventure.setPlaying(value: false);
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) => MultiProvider(
     providers: [
-      ChangeNotifierProvider.value(value: widget.family),
-      ChangeNotifierProvider.value(value: widget.sound),
+      ChangeNotifierProvider.value(value: _states.family),
+      ChangeNotifierProvider.value(value: _states.settings),
+      ChangeNotifierProvider.value(value: _states.sound),
+      ChangeNotifierProvider.value(value: _states.adventure),
+      ChangeNotifierProvider.value(value: _states.parent),
+      Provider.value(value: _states.reports),
     ],
-    child: MaterialApp.router(
-      onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
-      debugShowCheckedModeBanner: false,
-      locale: const Locale('fr'),
-      supportedLocales: AppLocalizations.supportedLocales,
-      // Les traductions de Material viennent de material_ui, pas de
-      // flutter_localizations : les deux paquets ne se mélangent pas.
-      localizationsDelegates: const [
-        AppLocalizations.delegate,
-        ...GlobalMaterialLocalizations.delegates,
-      ],
-      theme: buildTheme(),
-      routerConfig: _router,
-      builder: (context, child) => _Orientation(child: child!),
+    child: Consumer<SettingsState>(
+      builder: (context, settings, _) => MaterialApp.router(
+        onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
+        debugShowCheckedModeBanner: false,
+        locale: const Locale('fr'),
+        supportedLocales: AppLocalizations.supportedLocales,
+        // Les traductions de Material viennent de material_ui, pas de
+        // flutter_localizations : les deux paquets ne se mélangent pas.
+        localizationsDelegates: const [
+          AppLocalizations.delegate,
+          ...GlobalMaterialLocalizations.delegates,
+        ],
+        theme: buildTheme(
+          contrast: settings[.contrast],
+          spacing: settings[.spacing],
+        ),
+        routerConfig: _router,
+        builder: (context, child) {
+          final media = MediaQuery.of(context);
+          return MediaQuery(
+            data: media.copyWith(
+              highContrast: media.highContrast || settings[.contrast],
+              disableAnimations:
+                  media.disableAnimations || !settings[.animations],
+            ),
+            child: _Orientation(child: child!),
+          );
+        },
+      ),
     ),
   );
 }

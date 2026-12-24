@@ -5,13 +5,20 @@ import '../shared/companion_view.dart';
 import '../shared/game_button.dart';
 import '../shared/page_frame.dart';
 import '../shared/texts.dart';
+import 'settings_screen.dart' show restoreBackup;
 
-/// Première ouverture (ECR-01). La restauration d'une sauvegarde s'ajoutera
-/// avec le LOT-07.
+/// Première ouverture (ECR-01).
 class WelcomeScreen extends StatelessWidget {
-  const WelcomeScreen({super.key, required this.onCreatePin});
+  const WelcomeScreen({
+    super.key,
+    required this.onCreatePin,
+    required this.onRestored,
+  });
 
   final VoidCallback onCreatePin;
+
+  /// Une sauvegarde vient d'être restaurée : tout est à relire.
+  final Future<void> Function() onRestored;
 
   @override
   Widget build(BuildContext context) {
@@ -50,6 +57,11 @@ class WelcomeScreen extends StatelessWidget {
           const Spacer(),
           Text(texts.welcomePin, textAlign: TextAlign.center),
           GameButton(label: texts.welcomeCreatePin, onPressed: onCreatePin),
+          TextButton(
+            onPressed: () => restoreBackup(context, onRestored),
+            style: TextButton.styleFrom(minimumSize: const Size(56, 56)),
+            child: Text(texts.welcomeRestore),
+          ),
         ],
       ),
     );

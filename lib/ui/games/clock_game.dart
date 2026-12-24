@@ -108,7 +108,7 @@ class _ClockGameState extends State<ClockGame> {
         ),
         Row(
           mainAxisAlignment: MainAxisAlignment.center,
-          spacing: 20,
+          spacing: 12,
           children: [
             _arrows(
               context.texts.hourHand,
@@ -183,7 +183,7 @@ class _ClockGameState extends State<ClockGame> {
           ])
             GameTile(
               minHeight: 54,
-              minWidth: 60,
+              minWidth: 58,
               semanticLabel: '$label, ${step > 0 ? '+' : '−'}',
               onTap: _host.solved ? null : () => move(step),
               child: Icon(icon, size: 28, color: color),

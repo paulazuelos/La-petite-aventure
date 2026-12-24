@@ -350,25 +350,34 @@ class _DragGameState extends State<DragGame> {
                   ),
                 ),
               if (inside.isNotEmpty) Flexible(flex: 3, child: _content(inside)),
-              if (showLabel && data.label.isNotEmpty)
+              if ((showLabel && data.label.isNotEmpty) || _question.fill)
                 Flexible(
                   child: FittedBox(
                     fit: BoxFit.scaleDown,
-                    child: Text(
-                      expected == null
-                          ? data.label
-                          : context.texts.zoneExpected(data.label, expected),
-                      style: readingStyle.copyWith(
-                        fontSize: 22,
-                        fontWeight: FontWeight.w700,
-                      ),
+                    child: Row(
+                      spacing: 10,
+                      children: [
+                        if (showLabel && data.label.isNotEmpty)
+                          Text(
+                            expected == null
+                                ? data.label
+                                : context.texts.zoneExpected(
+                                    data.label,
+                                    expected,
+                                  ),
+                            style: readingStyle.copyWith(
+                              fontSize: 22,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                        if (_question.fill)
+                          Text(
+                            '${inside.length}',
+                            style: Theme.of(context).textTheme.titleMedium,
+                          ),
+                      ],
                     ),
                   ),
-                ),
-              if (_question.fill)
-                Text(
-                  '${inside.length}',
-                  style: Theme.of(context).textTheme.titleMedium,
                 ),
             ],
           ),
