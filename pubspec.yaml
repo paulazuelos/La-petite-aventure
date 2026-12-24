@@ -2,7 +2,7 @@ name: la_petite_aventure
 description: "Révisions de français et de mathématiques, de la petite section au CM2."
 publish_to: 'none'
 
-version: 0.1.0+1
+version: 0.2.0+2
 
 environment:
   sdk: ^3.14.3
