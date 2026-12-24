@@ -10,9 +10,12 @@ import 'pin_pad.dart';
 /// Choix du code parent, tapé deux fois. Une fois le code enregistré, c'est la
 /// navigation qui quitte cet écran.
 class PinSetupScreen extends StatefulWidget {
-  const PinSetupScreen({super.key, required this.onBack});
+  const PinSetupScreen({super.key, required this.onBack, this.onDefined});
 
   final VoidCallback onBack;
+
+  /// Remplace l'enregistrement habituel quand un code existe déjà.
+  final Future<void> Function(String pin)? onDefined;
 
   @override
   State<PinSetupScreen> createState() => _PinSetupScreenState();
@@ -30,7 +33,7 @@ class _PinSetupScreenState extends State<PinSetupScreen> {
       setState(() => _firstEntry = null);
       return context.texts.pinMismatch;
     }
-    await context.read<FamilyState>().definePin(pin);
+    await (widget.onDefined ?? context.read<FamilyState>().definePin)(pin);
     return null;
   }
 

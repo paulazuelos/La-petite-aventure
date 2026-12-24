@@ -2,13 +2,29 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 
+import '../../domain/session/speech_line.dart';
 import '../../services/session/speech_service.dart';
 
-/// Voix et volume du téléphone.
+/// Bruitages livrés avec l'application.
+enum SoundEffect {
+  right,
+  retry,
+  win,
+  drum,
+  tap;
+
+  String get asset => 'assets/sounds/effects/$name.wav';
+}
+
+/// Voix, bruitages et volume du téléphone.
 class SoundState extends ChangeNotifier {
-  SoundState(this._speech);
+  SoundState(this._speech, {this.recordedVoices = const {}});
 
   final SpeechService _speech;
+
+  /// Phrases enregistrées : texte dit et fichier. Une phrase absente est dite
+  /// par la voix du téléphone.
+  final Map<String, String> recordedVoices;
 
   /// Optimiste au départ : l'initialisation de la voix peut prendre quelques
   /// secondes et ne doit pas retarder l'affichage.
@@ -16,6 +32,11 @@ class SoundState extends ChangeNotifier {
 
   /// Le volume de la voix est à zéro : l'enfant n'entendrait rien.
   bool muted = false;
+
+  /// Réglages de la famille (EF-25).
+  bool effectsEnabled = true;
+
+  int _line = 0;
 
   void start() {
     _speech.onVolumeChanged(checkVolume);
@@ -41,10 +62,34 @@ class SoundState extends ChangeNotifier {
     await checkVolume();
   }
 
-  Future<void> speak(String text) async {
-    await _speech.speak(text);
-    await checkVolume();
+  /// Dit [line], qui peut contenir des sons isolés et des silences. Une
+  /// nouvelle phrase coupe la précédente. Se termine quand tout est dit.
+  Future<void> speak(String line) async {
+    final current = ++_line;
+    await _speech.stop();
+    unawaited(checkVolume());
+    for (final part in parseSpeech(line)) {
+      if (current != _line) return;
+      switch (part) {
+        case SpokenText(:final text):
+          final recorded = recordedVoices[text];
+          await (recorded == null
+              ? _speech.speak(text)
+              : _speech.playAsset(recorded));
+        case SoundPart(:final asset):
+          await _speech.playAsset(asset);
+        case PausePart(:final duration):
+          await Future<void>.delayed(duration);
+      }
+    }
   }
 
-  Future<void> stop() => _speech.stop();
+  Future<void> stop() {
+    _line++;
+    return _speech.stop();
+  }
+
+  void play(SoundEffect effect) {
+    if (effectsEnabled) unawaited(_speech.playEffect(effect.asset));
+  }
 }
