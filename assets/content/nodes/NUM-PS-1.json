@@ -1,0 +1,40 @@
+{
+ "code": "NUM-PS-1",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "PS",
+ "rang": 1,
+ "notion": "Dénombrer jusqu’à 3",
+ "jeu": "Combien ?",
+ "interaction": "Compter",
+ "consigne": "Touche chaque objet, puis dis combien il y en a.",
+ "regle": "On touche chaque objet une seule fois. Le dernier nombre dit combien il y en a.",
+ "astuce": "Pousse chaque objet déjà compté.",
+ "paliers": [
+  {
+   "description": "1 et 2",
+   "generateur": "compter",
+   "reglages": {
+    "min": 1,
+    "max": 2
+   }
+  },
+  {
+   "description": "De 1 à 3",
+   "generateur": "compter",
+   "reglages": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  {
+   "description": "De 1 à 3, objets en désordre",
+   "generateur": "compter",
+   "reglages": {
+    "min": 1,
+    "max": 3,
+    "desordre": true
+   }
+  }
+ ]
+}

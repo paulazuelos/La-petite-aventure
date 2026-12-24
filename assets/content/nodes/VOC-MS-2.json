@@ -1,0 +1,48 @@
+{
+ "code": "VOC-MS-2",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "MS",
+ "rang": 4,
+ "notion": "Comprendre les mots de position",
+ "jeu": "Où est le chat ?",
+ "interaction": "Glisser",
+ "consigne": "Place le chat au bon endroit.",
+ "regle": "Ces petits mots disent où se trouve quelqu’un.",
+ "astuce": "Imagine que tu es à la place du chat.",
+ "paliers": [
+  {
+   "description": "Sur, sous, dans",
+   "generateur": "position",
+   "reglages": {
+    "mots": [
+     "sur",
+     "sous",
+     "dans"
+    ]
+   }
+  },
+  {
+   "description": "Devant, derrière, à côté de",
+   "generateur": "position",
+   "reglages": {
+    "mots": [
+     "devant",
+     "derrière",
+     "à côté de"
+    ]
+   }
+  },
+  {
+   "description": "Entre, au-dessus, au-dessous",
+   "generateur": "position",
+   "reglages": {
+    "mots": [
+     "entre",
+     "au-dessus de",
+     "au-dessous de"
+    ]
+   }
+  }
+ ]
+}

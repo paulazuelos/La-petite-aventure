@@ -1,0 +1,49 @@
+{
+ "code": "FRA-CM1-3",
+ "archipel": "Nombres",
+ "branche": "Fractions et décimaux",
+ "classe": "CM1",
+ "rang": 7,
+ "notion": "Ajouter et soustraire des fractions",
+ "jeu": "Les barres de fractions",
+ "interaction": "Choisir",
+ "consigne": "Calcule la fraction.",
+ "regle": "On met les fractions au même dénominateur avant d’ajouter.",
+ "astuce": "Ne touche jamais au dénominateur quand il est déjà commun.",
+ "paliers": [
+  {
+   "description": "Même dénominateur",
+   "generateur": "fractions",
+   "reglages": {
+    "mode": "ajouter",
+    "denominateurs": [
+     5,
+     7,
+     8,
+     9
+    ],
+    "sans_dessin": true
+   }
+  },
+  {
+   "description": "L’un des dénominateurs est multiple de l’autre",
+   "generateur": "fractions",
+   "reglages": {
+    "mode": "multiple"
+   }
+  },
+  {
+   "description": "Avec un nombre entier",
+   "generateur": "fractions",
+   "reglages": {
+    "mode": "entier",
+    "denominateurs": [
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  }
+ ]
+}

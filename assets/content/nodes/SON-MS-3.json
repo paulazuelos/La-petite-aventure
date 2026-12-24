@@ -1,0 +1,37 @@
+{
+ "code": "SON-MS-3",
+ "archipel": "Lecture",
+ "branche": "Sons",
+ "classe": "MS",
+ "rang": 5,
+ "notion": "Repérer la première syllabe",
+ "jeu": "Ça commence pareil",
+ "interaction": "Choisir",
+ "consigne": "Quel mot commence pareil ?",
+ "regle": "Deux mots commencent pareil quand leur première syllabe est la même : balai, bateau.",
+ "astuce": "Dis juste le premier morceau de chaque mot.",
+ "paliers": [
+  {
+   "description": "2 images",
+   "generateur": "meme-debut",
+   "reglages": {
+    "choix": 2
+   }
+  },
+  {
+   "description": "3 images",
+   "generateur": "meme-debut",
+   "reglages": {
+    "choix": 3
+   }
+  },
+  {
+   "description": "4 images",
+   "generateur": "meme-debut",
+   "reglages": {
+    "choix": 4,
+    "piege": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "code": "NUM-MS-2",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "MS",
+ "rang": 7,
+ "notion": "Constituer une collection de 6 objets au plus",
+ "jeu": "Remplis le panier",
+ "interaction": "Glisser",
+ "consigne": "Mets le bon nombre de fruits dans le panier.",
+ "regle": "Il en faut exactement le bon nombre, ni plus ni moins.",
+ "astuce": "Recompte le panier avant de valider.",
+ "paliers": [
+  {
+   "description": "Jusqu’à 4",
+   "generateur": "panier",
+   "reglages": {
+    "min": 1,
+    "max": 4
+   }
+  },
+  {
+   "description": "Jusqu’à 6",
+   "generateur": "panier",
+   "reglages": {
+    "min": 2,
+    "max": 6
+   }
+  },
+  {
+   "description": "Autant que le dé ou les doigts",
+   "generateur": "panier",
+   "reglages": {
+    "min": 1,
+    "max": 6,
+    "modele": "doigts"
+   }
+  }
+ ]
+}

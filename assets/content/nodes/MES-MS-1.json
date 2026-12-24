@@ -1,0 +1,57 @@
+{
+ "code": "MES-MS-1",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "MS",
+ "rang": 2,
+ "notion": "Comparer des longueurs et des masses",
+ "jeu": "La balance des animaux",
+ "interaction": "Glisser",
+ "consigne": "Compare. Lequel est le plus long, ou le plus lourd ?",
+ "regle": "Le plus lourd fait descendre la balance.",
+ "astuce": "Un gros objet n’est pas toujours le plus lourd.",
+ "paliers": [
+  {
+   "description": "Longueurs, 2 objets",
+   "generateur": "choix",
+   "questions": [
+    "Lequel est le plus long ?|img:regle|img:cle",
+    "Lequel est le plus long ?|img:serpent|img:fourmi",
+    "Lequel est le plus long ?|img:train|img:velo",
+    "Lequel est le plus long ?|img:echarpe|img:chaussette",
+    "Lequel est le plus long ?|img:bus|img:chaise",
+    "Lequel est le plus long ?|img:balai|img:cuillere",
+    "Lequel est le plus long ?|img:baleine|img:crabe",
+    "Lequel est le plus long ?|img:crocodile|img:souris"
+   ]
+  },
+  {
+   "description": "Masses, 2 animaux sur la balance",
+   "generateur": "choix",
+   "questions": [
+    "Lequel est le plus lourd ?|img:elephant|img:souris",
+    "Lequel est le plus lourd ?|img:vache|img:poule",
+    "Lequel est le plus lourd ?|img:ours|img:lapin",
+    "Lequel est le plus lourd ?|img:baleine|img:poisson",
+    "Lequel est le plus lourd ?|img:cheval|img:chat",
+    "Lequel est le plus lourd ?|img:lion|img:papillon",
+    "Lequel est le plus lourd ?|img:cochon|img:abeille",
+    "Lequel est le plus lourd ?|img:girafe|img:grenouille"
+   ]
+  },
+  {
+   "description": "Longueurs et masses, 3 objets",
+   "generateur": "choix",
+   "questions": [
+    "Lequel est le plus lourd ?|img:marteau|img:ballon|img:feuille",
+    "Lequel est le plus lourd ?|img:tele|img:nuage|img:chapeau",
+    "Lequel est le plus lourd ?|img:canape|img:cerf-volant|img:nounours",
+    "Lequel est le plus léger ?|img:feuille|img:livre|img:chaise",
+    "Lequel est le plus léger ?|img:papillon|img:pomme|img:chat",
+    "Lequel est le plus long ?|img:train|img:voiture|img:moto",
+    "Lequel est le plus lourd ?|img:seau|img:gants|img:crayon",
+    "Lequel est le plus long ?|img:serpent|img:escargot|img:poussin"
+   ]
+  }
+ ]
+}

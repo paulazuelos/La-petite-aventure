@@ -1,0 +1,73 @@
+{
+ "code": "DEC-CP-4",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "CP",
+ "rang": 5,
+ "notion": "Distinguer des mots proches",
+ "jeu": "Les mots jumeaux",
+ "interaction": "Choisir",
+ "consigne": "Écoute. Quel mot est écrit juste ?",
+ "regle": "Une seule lettre change le mot : poule, boule.",
+ "astuce": "Compare les mots lettre par lettre, depuis le début.",
+ "paliers": [
+  {
+   "description": "Mots courts, 3 choix",
+   "generateur": "choix",
+   "reglages": {
+    "dicte": true
+   },
+   "questions": [
+    "[img:poule]|poule|boule|poupe",
+    "[img:vache]|vache|vase|hache",
+    "[img:lune]|lune|luge|dune",
+    "[img:robe]|robe|robot|rose",
+    "[img:lit]|lit|nid|lis",
+    "[img:moto]|moto|mot|photo",
+    "[img:loup]|loup|long|cou",
+    "[img:balle]|balle|dalle|salle",
+    "[img:pomme]|pomme|gomme|comme",
+    "[img:chat]|chat|char|chut"
+   ]
+  },
+  {
+   "description": "Mots qui se ressemblent, 4 choix",
+   "generateur": "choix",
+   "reglages": {
+    "dicte": true
+   },
+   "questions": [
+    "[img:pain]|pain|bain|main|pin",
+    "[img:mouton]|mouton|bouton|moutarde|menton",
+    "[img:cochon]|cochon|coton|cornichon|cocon",
+    "[img:ballon]|ballon|vallon|bâton|balcon",
+    "[img:bateau]|bateau|gâteau|râteau|bâton",
+    "[img:dent]|dent|vent|lent|banc",
+    "[img:canard]|canard|canal|renard|cadre",
+    "[img:souris]|souris|sourit|sourd|soupir",
+    "[img:tortue]|tortue|tordue|torture|tornade",
+    "[img:poire]|poire|foire|boire|noire",
+    "[img:fraise]|fraise|frite|phrase|frange"
+   ]
+  },
+  {
+   "description": "Sans image",
+   "generateur": "choix",
+   "reglages": {
+    "dicte": true
+   },
+   "questions": [
+    "|bain|pain|main|bien",
+    "|doigt|toit|droit|dois",
+    "|nain|main|nid|bain",
+    "|tousse|douce|pousse|trousse",
+    "|bombe|pompe|tombe|bonbon",
+    "|monter|montrer|menton|compter",
+    "|dent|tente|temps|banc",
+    "|poule|boule|foule|moule",
+    "|père|frère|mère|pierre",
+    "|tasse|casse|tache|passe"
+   ]
+  }
+ ]
+}

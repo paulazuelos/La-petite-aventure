@@ -1,0 +1,69 @@
+{
+ "code": "ACC-CE1-2",
+ "archipel": "Écriture",
+ "branche": "Accords",
+ "classe": "CE1",
+ "rang": 3,
+ "notion": "Accorder le verbe avec son sujet",
+ "jeu": "Accorde la phrase",
+ "interaction": "Choisir",
+ "consigne": "Accorde le verbe avec son sujet.",
+ "regle": "Le verbe s’accorde avec son sujet. Au pluriel, il finit souvent par -nt : ils jouent.",
+ "astuce": "Demande : qui est-ce qui joue ?",
+ "paliers": [
+  {
+   "description": "Pronom et verbe en -er",
+   "generateur": "choix",
+   "questions": [
+    "Tu _ bien.|chantes|chante|chantent",
+    "Elle _ vite.|marche|marches|marchent",
+    "Nous _ au ballon.|jouons|jouez|jouent",
+    "Ils _ la télé.|regardent|regarde|regardes",
+    "Je _ un gâteau.|mange|manges|mangent",
+    "Vous _ fort.|parlez|parlons|parlent",
+    "Il _ la porte.|ferme|fermes|ferment",
+    "Elles _ une chanson.|écoutent|écoute|écoutes",
+    "Tu _ ton sac.|portes|porte|portent",
+    "Nous _ la table.|lavons|lavez|lavent",
+    "Vous _ bien.|dansez|dansons|dansent",
+    "Je _ mon chien.|cherche|cherches|cherchent"
+   ]
+  },
+  {
+   "description": "Groupe nominal et verbe en -er",
+   "generateur": "choix",
+   "questions": [
+    "Les enfants _ dehors.|jouent|joue|joues",
+    "Le chat _ sur le lit.|saute|sautes|sautent",
+    "Mes amis _ tôt.|arrivent|arrive|arrives",
+    "La neige _.|tombe|tombes|tombent",
+    "Les oiseaux _.|chantent|chante|chantes",
+    "Papa _ la soupe.|goûte|goûtes|goûtent",
+    "Les élèves _ la main.|lèvent|lève|lèves",
+    "Le bébé _.|pleure|pleures|pleurent",
+    "Mes parents _ un film.|regardent|regarde|regardes",
+    "La fille _ un arbre.|dessine|dessines|dessinent",
+    "Les chiens _.|aboient|aboie|aboies",
+    "Le train _.|siffle|siffles|sifflent"
+   ]
+  },
+  {
+   "description": "Être et avoir compris",
+   "generateur": "choix",
+   "questions": [
+    "Mes cousins _ un chien.|ont|a|on",
+    "Le ciel _ bleu.|est|sont|es",
+    "Les murs _ blancs.|sont|est|son",
+    "Tu _ de la chance.|as|a|ont",
+    "Ma sœur _ dix ans.|a|as|ont",
+    "Vous _ en retard.|êtes|sommes|sont",
+    "Nous _ faim.|avons|avez|ont",
+    "Les fleurs _ belles.|sont|est|êtes",
+    "Je _ prêt.|suis|es|est",
+    "Le lapin _ de grandes oreilles.|a|ont|as",
+    "Tu _ grand.|es|est|suis",
+    "Mes chaussures _ sales.|sont|est|ont"
+   ]
+  }
+ ]
+}

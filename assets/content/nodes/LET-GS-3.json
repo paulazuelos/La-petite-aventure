@@ -1,0 +1,36 @@
+{
+ "code": "LET-GS-3",
+ "archipel": "Lecture",
+ "branche": "Lettres",
+ "classe": "GS",
+ "rang": 6,
+ "notion": "Associer une lettre à son bruit",
+ "jeu": "La lettre qui chante",
+ "interaction": "Choisir",
+ "consigne": "Quelle lettre fait ce bruit ?",
+ "regle": "Une lettre a un nom et un bruit. La lettre F fait « fff ».",
+ "astuce": "Pense à un mot qui commence par cette lettre.",
+ "paliers": [
+  {
+   "description": "Les voyelles",
+   "generateur": "lettre-son",
+   "reglages": {
+    "lettres": "AIOU"
+   }
+  },
+  {
+   "description": "f, v, s, z, j, puis l, r, m, n",
+   "generateur": "lettre-son",
+   "reglages": {
+    "lettres": "FVSZJLRMN"
+   }
+  },
+  {
+   "description": "Toutes les lettres",
+   "generateur": "lettre-son",
+   "reglages": {
+    "lettres": "AIOUFVSZJLRMNPBTDK"
+   }
+  }
+ ]
+}

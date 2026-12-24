@@ -1,0 +1,37 @@
+{
+ "code": "CAL-CE1-2",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CE1",
+ "rang": 9,
+ "notion": "Ajouter 9, 19 ou 29, multiplier par 10",
+ "jeu": "Calcul éclair",
+ "interaction": "Pavé",
+ "consigne": "Calcule avec l’astuce.",
+ "regle": "Ajouter 9, c’est ajouter 10 et enlever 1.",
+ "astuce": "Pour 29, ajoute 30, puis enlève 1.",
+ "paliers": [
+  {
+   "description": "Ajouter 9",
+   "generateur": "probleme",
+   "questions": [
+    "{a} + 9|a+9|a:12-190"
+   ]
+  },
+  {
+   "description": "Ajouter 19 ou 29",
+   "generateur": "probleme",
+   "questions": [
+    "{a} + 19|a+19|a:12-170",
+    "{a} + 29|a+29|a:12-160"
+   ]
+  },
+  {
+   "description": "Multiplier par 10",
+   "generateur": "probleme",
+   "questions": [
+    "{a} × 10|a*10|a:3-99"
+   ]
+  }
+ ]
+}

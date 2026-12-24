@@ -1,0 +1,34 @@
+{
+ "code": "GEO-CP-3",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CP",
+ "rang": 8,
+ "notion": "Repérer des points alignés",
+ "jeu": "Tous alignés ?",
+ "interaction": "Quadrillage",
+ "consigne": "Trouve les points alignés.",
+ "regle": "Des points sont alignés quand une même règle les touche tous.",
+ "astuce": "Imagine un fil bien tendu entre le premier et le dernier.",
+ "paliers": [
+  {
+   "description": "3 points, ligne horizontale ou verticale",
+   "generateur": "alignes",
+   "reglages": {
+    "points": 3
+   }
+  },
+  {
+   "description": "4 points, ligne penchée",
+   "generateur": "alignes",
+   "reglages": {
+    "points": 4,
+    "penche": true
+   }
+  },
+  {
+   "description": "Trouver le point qui n’est pas aligné",
+   "generateur": "intrus-aligne"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "code": "NUM-CP-2",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CP",
+ "rang": 16,
+ "notion": "Ranger des nombres jusqu’à 100",
+ "jeu": "Ranger",
+ "interaction": "Ordonner",
+ "consigne": "Range du plus petit au plus grand.",
+ "regle": "On compare d’abord les dizaines, puis les unités.",
+ "astuce": "Si les dizaines sont pareilles, regarde les unités.",
+ "paliers": [
+  {
+   "description": "3 nombres jusqu’à 59",
+   "generateur": "ranger",
+   "reglages": {
+    "min": 10,
+    "max": 59,
+    "nombre": 3
+   }
+  },
+  {
+   "description": "4 nombres jusqu’à 100",
+   "generateur": "ranger",
+   "reglages": {
+    "min": 20,
+    "max": 100,
+    "nombre": 4
+   }
+  },
+  {
+   "description": "5 nombres aux chiffres inversés, comme 37 et 73",
+   "generateur": "ranger",
+   "reglages": {
+    "nombre": 5,
+    "inverses": true
+   }
+  }
+ ]
+}

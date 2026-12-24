@@ -1,0 +1,57 @@
+{
+ "code": "VOC-CP-4",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CP",
+ "rang": 10,
+ "notion": "Choisir le mot qui convient à la personne à qui on parle",
+ "jeu": "Le bon ton",
+ "interaction": "Choisir",
+ "consigne": "Que dis-tu à cette personne ?",
+ "regle": "On ne parle pas de la même façon à un copain et à la directrice.",
+ "astuce": "Imagine la personne en face de toi.",
+ "paliers": [
+  {
+   "description": "Bonjour ou salut",
+   "generateur": "choix",
+   "questions": [
+    "à la directrice|Bonjour|Salut",
+    "à ton meilleur ami|Salut|Bonjour, monsieur",
+    "au médecin|Bonjour, docteur|Salut, toi",
+    "à la boulangère|Bonjour, madame|Coucou, toi",
+    "à ta petite cousine|Coucou !|Bonjour, madame",
+    "à un policier|Bonjour, monsieur|Salut, mon vieux",
+    "à ton frère, le soir|Bonne nuit !|Au revoir, monsieur",
+    "à la maîtresse, le soir|Au revoir, maîtresse|Allez, salut !"
+   ]
+  },
+  {
+   "description": "Choisir entre deux phrases",
+   "generateur": "choix",
+   "questions": [
+    "au boulanger|Je voudrais du pain, s’il vous plaît.|Donne-moi du pain.",
+    "au chauffeur du bus|Merci, monsieur.|Ouais, c’est ça.",
+    "à une dame, dans la rue|Pardon, madame, quelle heure est-il ?|Hé, t’as l’heure ?",
+    "à la bibliothécaire|Puis-je prendre ce livre ?|Je prends ça !",
+    "à la voisine|Bonjour, est-ce que Tom peut jouer ?|Il est où, Tom ?",
+    "au maître|Je n’ai pas compris, pouvez-vous répéter ?|Hein ? Quoi ?",
+    "à Mamie, au téléphone|Bonjour, Mamie, comment vas-tu ?|Allô, passe-moi Papi.",
+    "à la caissière|Voici l’argent, madame.|Tiens, prends."
+   ]
+  },
+  {
+   "description": "Parler à un adulte, à un ami, à un petit",
+   "generateur": "choix",
+   "questions": [
+    "à un ami|Tu viens jouer ?|Voulez-vous jouer, monsieur ?",
+    "à un bébé|Coucou, petit bout !|Bonjour, cher monsieur.",
+    "au directeur|Excusez-moi, monsieur le directeur.|Hé, tu m’écoutes ?",
+    "à ta sœur|Tu me prêtes ton stylo ?|Pourriez-vous me prêter un stylo, madame ?",
+    "à un vendeur|Bonjour, avez-vous des ballons ?|T’as des ballons ?",
+    "à un petit qui pleure|Ne t’inquiète pas, je t’aide.|Cessez donc de pleurer, monsieur.",
+    "au papa d’un ami|Merci de m’avoir invité, monsieur.|C’était bien, ciao !",
+    "à tes copains|On fait une partie ?|Accepteriez-vous une partie, messieurs ?"
+   ]
+  }
+ ]
+}

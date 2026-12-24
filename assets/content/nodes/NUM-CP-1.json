@@ -1,0 +1,40 @@
+{
+ "code": "NUM-CP-1",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CP",
+ "rang": 15,
+ "notion": "Dizaines et unités jusqu’à 100",
+ "jeu": "Numération",
+ "interaction": "Pavé",
+ "consigne": "Quel est le nombre ?",
+ "regle": "Dix unités font une dizaine. 34, c’est 3 dizaines et 4 unités.",
+ "astuce": "Le chiffre des dizaines est à gauche, celui des unités à droite.",
+ "paliers": [
+  {
+   "description": "Jusqu’à 59",
+   "generateur": "blocs",
+   "reglages": {
+    "min": 11,
+    "max": 59
+   }
+  },
+  {
+   "description": "Jusqu’à 100",
+   "generateur": "blocs",
+   "reglages": {
+    "min": 60,
+    "max": 99
+   }
+  },
+  {
+   "description": "Trouver le nombre à partir de ses dizaines",
+   "generateur": "probleme",
+   "questions": [
+    "{10*a+b} = _ dizaines et {b} unités|a|a:1-9,b:2-9|dizaines",
+    "{10*a+b} = {a} dizaines et _ unités|b|a:2-9,b:2-9|unités",
+    "{a} dizaines et {b} unités|10*a+b|a:2-9,b:2-9"
+   ]
+  }
+ ]
+}

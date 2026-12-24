@@ -1,0 +1,60 @@
+{
+ "code": "VOC-GS-2",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "GS",
+ "rang": 6,
+ "notion": "Trouver le mot qui regroupe les autres",
+ "jeu": "La valise des mots",
+ "interaction": "Glisser",
+ "consigne": "Quel mot regroupe toutes les images ?",
+ "regle": "Un mot peut en regrouper d’autres : fruit, pour pomme et poire.",
+ "astuce": "Dis : la pomme, c’est un…",
+ "paliers": [
+  {
+   "description": "3 images, 2 mots proposés",
+   "generateur": "choix",
+   "questions": [
+    "[rang:img:chien+img:vache+img:lapin]|les animaux|les fruits",
+    "[rang:img:pomme+img:poire+img:banane]|les fruits|les animaux",
+    "[rang:img:robe+img:pantalon+img:manteau]|les vêtements|les fruits",
+    "[rang:img:bus+img:train+img:velo]|les véhicules|les animaux",
+    "[rang:img:guitare+img:tambour+img:trompette]|les instruments|les jouets",
+    "[rang:img:nounours+img:puzzle+img:ballon]|les jouets|les légumes",
+    "[rang:img:carotte+img:salade+img:oignon]|les légumes|les vêtements",
+    "[rang:img:chaise+img:lit+img:canape]|les meubles|les animaux"
+   ]
+  },
+  {
+   "description": "4 images, 3 mots proposés",
+   "generateur": "choix",
+   "questions": [
+    "[rang:img:canape+img:lit+img:chaise+img:lampe]|la maison|les outils|les habits",
+    "[rang:img:lion+img:tigre+img:zebre+img:singe]|les animaux sauvages|les fruits|les jouets",
+    "[rang:img:vache+img:poule+img:cochon+img:cheval]|les animaux de la ferme|les animaux de la mer|les véhicules",
+    "[rang:img:avion+img:camion+img:moto+img:bateau]|les véhicules|les outils|les vêtements",
+    "[rang:img:nez+img:bouche+img:oeil+img:oreille]|le visage|les habits|les fruits",
+    "[rang:img:requin+img:baleine+img:crabe+img:pieuvre]|les animaux de la mer|les animaux de la ferme|les fruits",
+    "[rang:img:cartable+img:crayon+img:livre+img:regle]|l’école|la cuisine|les animaux",
+    "[rang:img:cerise+img:fraise+img:raisin+img:peche]|les fruits|les légumes|les jouets",
+    "[rang:img:soleil+img:lune+img:nuage+img:etoile]|le ciel|la mer|la maison"
+   ]
+  },
+  {
+   "description": "Trouver aussi l’image à ajouter",
+   "generateur": "choix",
+   "questions": [
+    "[rang:img:chien+img:chat] Quelle image ajouter ?|img:lapin|img:cuillere|img:chapeau",
+    "[rang:img:pomme+img:fraise] Quelle image ajouter ?|img:poire|img:velo|img:robe",
+    "[rang:img:guitare+img:tambour] Quelle image ajouter ?|img:trompette|img:chaise|img:pomme",
+    "[rang:img:robe+img:manteau] Quelle image ajouter ?|img:pantalon|img:lit|img:carotte",
+    "[rang:img:bus+img:moto] Quelle image ajouter ?|img:camion|img:banane|img:lion",
+    "[rang:img:requin+img:crabe] Quelle image ajouter ?|img:poisson|img:poule|img:balai",
+    "[rang:img:carotte+img:oignon] Quelle image ajouter ?|img:salade|img:train|img:chat",
+    "[rang:img:cartable+img:livre] Quelle image ajouter ?|img:crayon|img:vache|img:savon",
+    "[rang:img:soleil+img:nuage] Quelle image ajouter ?|img:lune|img:pantalon|img:cle",
+    "[rang:img:savon+img:baignoire] Quelle image ajouter ?|img:brosse-a-dents|img:lion|img:livre"
+   ]
+  }
+ ]
+}

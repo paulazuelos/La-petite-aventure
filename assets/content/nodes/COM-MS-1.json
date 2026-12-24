@@ -1,0 +1,52 @@
+{
+ "code": "COM-MS-1",
+ "archipel": "Lecture",
+ "branche": "Comprendre",
+ "classe": "MS",
+ "rang": 2,
+ "notion": "Remettre une histoire dans l’ordre",
+ "jeu": "Le film en désordre",
+ "interaction": "Ordonner",
+ "consigne": "Remets l’histoire dans l’ordre.",
+ "regle": "Une histoire a un début, un milieu et une fin.",
+ "astuce": "Cherche d’abord l’image du début, puis celle de la fin.",
+ "paliers": [
+  {
+   "description": "3 images à ranger",
+   "generateur": "ordre",
+   "questions": [
+    "L’œuf bouge. Le poussin sort. Il devient une poule.>img:oeuf|img:poussin|img:poule",
+    "Un nuage arrive. Il pleut. Puis vient l’arc-en-ciel.>img:nuage|img:pluie|img:arc-en-ciel",
+    "La vache donne du lait. On en fait du fromage.>img:vache|img:lait|img:fromage",
+    "Une fleur s’ouvre. L’abeille vient. Elle fait du miel.>img:fleur|img:abeille|img:miel",
+    "Léo met sa chaussette, puis sa chaussure. Il prend son vélo.>img:chaussette|img:chaussure|img:velo",
+    "Le soleil se couche. La lune se lève. Mia va au lit.>img:soleil|img:lune|img:lit",
+    "On prend des œufs. On fait un gâteau. On le mange.>img:oeuf|img:gateau|img:bouche"
+   ]
+  },
+  {
+   "description": "4 images à ranger",
+   "generateur": "ordre",
+   "questions": [
+    "La vache donne du lait. On fait du fromage. On en met sur la pizza.>img:vache|img:lait|img:fromage|img:pizza",
+    "Un nuage arrive. Il pleut. Tom ouvre son parapluie. Puis vient l’arc-en-ciel.>img:nuage|img:pluie|img:parapluie|img:arc-en-ciel",
+    "Zoé prend un bain. Elle met sa robe. Elle prend son cartable. Elle monte dans le bus.>img:baignoire|img:robe|img:cartable|img:bus",
+    "L’œuf éclot. Le poussin sort. Il devient une poule. Elle pond un œuf.>img:oeuf|img:poussin|img:poule|rang:img:poule+img:oeuf",
+    "La fleur s’ouvre. L’abeille arrive. Elle fait du miel. On le met sur du pain.>img:fleur|img:abeille|img:miel|rang:img:pain+img:miel",
+    "Le loup a faim. Il voit un lapin. Le lapin se cache derrière l’arbre. Le loup s’endort.>img:loup|img:lapin|img:arbre|img:lit"
+   ]
+  },
+  {
+   "description": "5 images à ranger",
+   "generateur": "ordre",
+   "questions": [
+    "Mia se lève. Elle se lave. Elle s’habille. Elle mange du pain. Elle prend le bus.>img:lit|img:savon|img:robe|img:pain|img:bus",
+    "On casse des œufs. On ajoute du chocolat. Le gâteau est prêt. On ouvre le cadeau. C’est un nounours !>img:oeuf|img:chocolat|img:gateau|img:cadeau|img:nounours",
+    "Le train part. Il passe la montagne. Il arrive à la mer. On voit un bateau. On mange une glace.>img:train|img:montagne|img:poisson|img:bateau|img:glace",
+    "Il neige. Léo met son manteau, puis ses gants. Il rentre. Il boit du lait chaud.>img:neige|img:manteau|img:gants|img:maison|img:lait",
+    "Le soleil se couche. La lune se lève. Le hibou sort. La souris se cache. Le coq chante.>img:soleil|img:lune|img:hibou|img:souris|img:coq",
+    "Papi prend son seau. Il cueille des pommes. Il prend le vélo. Il rentre à la maison. Il fait un gâteau.>img:seau|img:pomme|img:velo|img:maison|img:gateau"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "code": "GRA-CM2-1",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CM2",
+ "rang": 15,
+ "notion": "Distinguer attribut, COD, COI et compléments circonstanciels",
+ "jeu": "La phrase découpée",
+ "interaction": "Texte",
+ "consigne": "Quelle est la fonction du groupe souligné ?",
+ "regle": "L’attribut vient après être, sembler ou devenir et parle du sujet.",
+ "astuce": "Remplace le verbe par être : si le sens reste proche, c’est un attribut.",
+ "paliers": [
+  {
+   "description": "Attribut ou COD",
+   "generateur": "choix",
+   "reglages": {
+    "consigne": "Quelle est la fonction du groupe en couleur ?"
+   },
+   "questions": [
+    "Elle devient *médecin*.|attribut du sujet|COD",
+    "Elle consulte *un médecin*.|COD|attribut du sujet",
+    "Le ciel est *gris*.|attribut du sujet|COD",
+    "Je peins *le ciel*.|COD|attribut du sujet",
+    "Mon frère semble *fatigué*.|attribut du sujet|COD",
+    "Ce garçon est *mon cousin*.|attribut du sujet|COD",
+    "J’attends *mon cousin*.|COD|attribut du sujet",
+    "Ils restent *amis*.|attribut du sujet|COD",
+    "Ils invitent *leurs amis*.|COD|attribut du sujet",
+    "La soupe paraît *chaude*.|attribut du sujet|COD"
+   ]
+  },
+  {
+   "description": "COD ou COI",
+   "generateur": "choix",
+   "reglages": {
+    "consigne": "Quelle est la fonction du groupe en couleur ?"
+   },
+   "questions": [
+    "Il pense *à ses vacances*.|COI|COD",
+    "Il organise *ses vacances*.|COD|COI",
+    "Nous parlons *de ce film*.|COI|COD",
+    "Nous aimons *ce film*.|COD|COI",
+    "Elle rêve *de voyages*.|COI|COD",
+    "Le vent secoue *les branches*.|COD|COI",
+    "Il profite *du soleil*.|COI|COD",
+    "Tu crois *cette histoire*.|COD|COI",
+    "Je m’occupe *du jardin*.|COI|COD",
+    "On construit *un pont*.|COD|COI"
+   ]
+  },
+  {
+   "description": "Tous, avec temps, lieu et cause",
+   "generateur": "choix",
+   "reglages": {
+    "consigne": "Quelle est la fonction du groupe en couleur ?"
+   },
+   "questions": [
+    "Il tremble *de froid*.|complément circonstanciel de cause|complément circonstanciel de temps|COI",
+    "*Cette nuit*, il a gelé.|complément circonstanciel de temps|complément circonstanciel de lieu|COD",
+    "Nous campons *au bord du lac*.|complément circonstanciel de lieu|complément circonstanciel de cause|COI",
+    "Le match est annulé *à cause de la pluie*.|complément circonstanciel de cause|complément circonstanciel de lieu|COD",
+    "Mia raconte *un secret*.|COD|COI|attribut du sujet",
+    "Mia se confie *à son amie*.|COI|COD|attribut du sujet",
+    "Cet homme est *le maire*.|attribut du sujet|COD|COI",
+    "*Derrière la colline*, le soleil se couche.|complément circonstanciel de lieu|complément circonstanciel de temps|COD",
+    "Il pleure *de joie*.|complément circonstanciel de cause|COD|complément circonstanciel de lieu",
+    "Les magasins ferment *à 19 heures*.|complément circonstanciel de temps|complément circonstanciel de lieu|COI"
+   ]
+  }
+ ]
+}

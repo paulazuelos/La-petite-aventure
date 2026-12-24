@@ -1,0 +1,42 @@
+{
+ "code": "GEO-CP-1",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CP",
+ "rang": 6,
+ "notion": "Reconnaître solides et figures",
+ "jeu": "La chasse aux formes",
+ "interaction": "Choisir",
+ "consigne": "Touche la bonne figure.",
+ "regle": "Un triangle a 3 côtés et 3 sommets, un carré en a 4.",
+ "astuce": "Compte les sommets, ce sont les pointes.",
+ "paliers": [
+  {
+   "description": "Carré, rectangle, triangle, disque",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "disque",
+     "carre",
+     "triangle",
+     "rectangle"
+    ]
+   }
+  },
+  {
+   "description": "Cube, pavé, boule",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "cube",
+     "pave",
+     "boule"
+    ]
+   }
+  },
+  {
+   "description": "Cône et cylindre, nombre de côtés",
+   "generateur": "cotes"
+  }
+ ]
+}

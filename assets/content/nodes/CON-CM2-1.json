@@ -1,0 +1,93 @@
+{
+ "code": "CON-CM2-1",
+ "archipel": "Langue",
+ "branche": "Conjugaison",
+ "classe": "CM2",
+ "rang": 8,
+ "notion": "Passé simple",
+ "jeu": "La machine à conjuguer",
+ "interaction": "Choisir",
+ "consigne": "Choisis la bonne forme du verbe.",
+ "regle": "Le passé simple raconte une action passée : il chanta, ils chantèrent.",
+ "astuce": "Dans un récit, repère d’abord il ou ils : ce sont les plus fréquents.",
+ "paliers": [
+  {
+   "description": "1er groupe, il et ils",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "chanter",
+     "manger",
+     "lancer",
+     "marcher",
+     "trouver",
+     "regarder",
+     "sauter",
+     "danser",
+     "parler",
+     "tomber"
+    ],
+    "temps": [
+     "passeSimple",
+     "imparfait"
+    ],
+    "personnes": [
+     2,
+     5
+    ],
+    "groupes": true
+   }
+  },
+  {
+   "description": "2e groupe, être et avoir",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "finir",
+     "choisir",
+     "grandir",
+     "rougir",
+     "être",
+     "avoir",
+     "réussir",
+     "remplir"
+    ],
+    "temps": [
+     "passeSimple",
+     "imparfait"
+    ],
+    "personnes": [
+     2,
+     5
+    ],
+    "groupes": true
+   }
+  },
+  {
+   "description": "3e groupe",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "prendre",
+     "venir",
+     "voir",
+     "faire",
+     "dire",
+     "pouvoir",
+     "vouloir",
+     "partir"
+    ],
+    "temps": [
+     "passeSimple",
+     "imparfait",
+     "present"
+    ],
+    "personnes": [
+     2,
+     5
+    ],
+    "groupes": true
+   }
+  }
+ ]
+}

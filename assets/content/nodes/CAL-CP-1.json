@@ -1,0 +1,37 @@
+{
+ "code": "CAL-CP-1",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CP",
+ "rang": 4,
+ "notion": "Tables d’addition et compléments à 10",
+ "jeu": "Compléments",
+ "interaction": "Pavé",
+ "consigne": "Calcule.",
+ "regle": "Les amis de 10 : 1 et 9, 2 et 8, 3 et 7, 4 et 6, 5 et 5.",
+ "astuce": "Pour 8 + 5, va d’abord à 10 : 8 + 2 + 3.",
+ "paliers": [
+  {
+   "description": "Compléments à 10",
+   "generateur": "probleme",
+   "questions": [
+    "{a} + _ = 10|10-a|a:1-9",
+    "_ + {a} = 10|10-a|a:1-9"
+   ]
+  },
+  {
+   "description": "Sommes jusqu’à 10",
+   "generateur": "probleme",
+   "questions": [
+    "{a} + {b}|a+b|a:1-9,b:1-9||11-a-b"
+   ]
+  },
+  {
+   "description": "Sommes jusqu’à 20",
+   "generateur": "probleme",
+   "questions": [
+    "{a} + {b}|a+b|a:4-9,b:4-9||a+b-10"
+   ]
+  }
+ ]
+}

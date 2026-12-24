@@ -1,0 +1,56 @@
+{
+ "code": "COM-CE2-2",
+ "archipel": "Lecture",
+ "branche": "Comprendre",
+ "classe": "CE2",
+ "rang": 9,
+ "notion": "Suivre un personnage nommé de plusieurs façons",
+ "jeu": "Qui est « il » ?",
+ "interaction": "Choisir",
+ "consigne": "De qui parle-t-on ? Trouve le personnage.",
+ "regle": "Un personnage peut avoir plusieurs noms : le loup, l’animal, il, la bête.",
+ "astuce": "Suis le personnage du doigt et vérifie : est-ce toujours lui ?",
+ "paliers": [
+  {
+   "description": "Un pronom et un nom de reprise",
+   "generateur": "choix",
+   "questions": [
+    "Le loup entre. *L’animal* grogne. Qui grogne ?|le loup|le berger",
+    "Zoé entre avec Papi. *La fillette* sourit. Qui sourit ?|Zoé|Papi",
+    "Le boulanger parle à Tom. *L’artisan* lui tend une brioche. Qui tend la brioche ?|le boulanger|Tom",
+    "Un merle chante près du chat. *L’oiseau* s’envole. Qui s’envole ?|le merle|le chat",
+    "Le capitaine appelle Hugo. *Le marin* montre une île. Qui montre l’île ?|le capitaine|Hugo",
+    "La rose pousse près du mur. *La fleur* a soif. Qui a soif ?|la rose|le mur",
+    "Le docteur examine Nina. *Le médecin* sourit. Qui sourit ?|le docteur|Nina",
+    "Le lion voit le chasseur. *Le fauve* rugit. Qui rugit ?|le lion|le chasseur"
+   ]
+  },
+  {
+   "description": "Trois reprises différentes",
+   "generateur": "choix",
+   "questions": [
+    "Léo court. Le garçon accélère. *Ce champion* gagne. Qui gagne ?|Léo|son entraîneur|le public",
+    "La baleine plonge. L’animal remonte. *Ce géant des mers* souffle. Qui souffle ?|la baleine|le bateau|le marin",
+    "Le facteur sonne. L’homme attend. *Ce visiteur matinal* laisse un colis. Qui laisse un colis ?|le facteur|le voisin|le chien",
+    "Le vélo est rouillé. L’engin grince. *Cette vieille bécane* avance encore. Qu’est-ce qui avance ?|le vélo|la voiture|le train",
+    "Mamie arrive. La vieille dame s’assied. *Notre conteuse* commence. Qui commence ?|Mamie|la maîtresse|Zoé",
+    "Le chêne est tombé. L’arbre barre la route. *Ce géant* avait cent ans. Qui avait cent ans ?|le chêne|la route|le bûcheron",
+    "Picasso peint. L’artiste recule. *Ce génie* signe sa toile. Qui signe ?|Picasso|un visiteur|le gardien"
+   ]
+  },
+  {
+   "description": "Reprises mêlées de deux personnages",
+   "generateur": "choix",
+   "questions": [
+    "La reine parle à sa fille. *La souveraine* est inquiète. Qui est inquiète ?|la reine|la princesse|la servante",
+    "La reine parle à sa fille. *La jeune princesse* baisse les yeux. Qui baisse les yeux ?|sa fille|la reine|le roi",
+    "Le renard flatte le corbeau. *Le rusé* veut le fromage. Qui veut le fromage ?|le renard|le corbeau|le fermier",
+    "Le renard flatte le corbeau. *L’oiseau noir* ouvre le bec. Qui ouvre le bec ?|le corbeau|le renard|le coq",
+    "Le maître aide Tom. *L’élève* a enfin compris. Qui a compris ?|Tom|le maître|le directeur",
+    "Le chasseur suit le cerf. *La bête* saute la rivière. Qui saute ?|le cerf|le chasseur|le chien",
+    "Le vieux pêcheur regarde son fils. *Le garçon* tire le filet. Qui tire ?|le fils|le pêcheur|le poisson",
+    "Le vieux pêcheur regarde son fils. *Le vieil homme* est fier. Qui est fier ?|le pêcheur|le fils|le voisin"
+   ]
+  }
+ ]
+}

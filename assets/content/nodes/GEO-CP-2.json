@@ -1,0 +1,40 @@
+{
+ "code": "GEO-CP-2",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CP",
+ "rang": 7,
+ "notion": "Suivre et coder un déplacement",
+ "jeu": "Le robot jardinier",
+ "interaction": "Quadrillage",
+ "consigne": "Guide le robot jusqu’à la fleur.",
+ "regle": "Le robot suit les flèches dans l’ordre, une case à la fois.",
+ "astuce": "Avance ton doigt case par case avant de valider.",
+ "paliers": [
+  {
+   "description": "Suivre 3 flèches",
+   "generateur": "robot",
+   "reglages": {
+    "taille": 5,
+    "pas": 3
+   }
+  },
+  {
+   "description": "Suivre 6 flèches, avec des obstacles",
+   "generateur": "robot",
+   "reglages": {
+    "taille": 6,
+    "pas": 6,
+    "rochers": 2
+   }
+  },
+  {
+   "description": "Écrire le chemin soi-même",
+   "generateur": "programme",
+   "reglages": {
+    "taille": 6,
+    "rochers": 3
+   }
+  }
+ ]
+}

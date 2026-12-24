@@ -1,0 +1,46 @@
+{
+ "code": "CAL-CM2-1",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CM2",
+ "rang": 19,
+ "notion": "Calculer avec des décimaux, multiplier par 5 ou 50",
+ "jeu": "Calcul éclair",
+ "interaction": "Pavé",
+ "consigne": "Calcule.",
+ "regle": "Multiplier par 5, c’est multiplier par 10, puis prendre la moitié.",
+ "astuce": "Pour 0,7, l’ami qui complète à 1 est 0,3.",
+ "paliers": [
+  {
+   "description": "Ajouter des décimaux",
+   "generateur": "probleme",
+   "reglages": {
+    "decimal": true
+   },
+   "questions": [
+    "{a} + {b}|a+b|a:11-89*0.1,b:11-89*0.1",
+    "{a} − {b}|a-b|a:50-99*0.1,b:11-45*0.1"
+   ]
+  },
+  {
+   "description": "Multiplier par 5 ou par 50",
+   "generateur": "probleme",
+   "questions": [
+    "{2*a} × 5|10*a|a:11-90",
+    "{2*a} × 50|100*a|a:6-45"
+   ]
+  },
+  {
+   "description": "Compléments à l’unité et calculs mélangés",
+   "generateur": "probleme",
+   "reglages": {
+    "decimal": true
+   },
+   "questions": [
+    "Combien de {a} à {a+1-a%1} ?|1-a%1|a:101-995*0.01||a%1",
+    "{a} + {b}|a+b|a:101-499*0.01,b:11-49*0.1",
+    "{a} × 5|a*5|a:12-88*0.1"
+   ]
+  }
+ ]
+}

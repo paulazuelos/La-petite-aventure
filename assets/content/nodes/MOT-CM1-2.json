@@ -1,0 +1,78 @@
+{
+ "code": "MOT-CM1-2",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CM1",
+ "rang": 15,
+ "notion": "Choisir entre ces et ses, ou et où, la et là, ce et se",
+ "jeu": "Le bon jumeau",
+ "interaction": "Choisir",
+ "consigne": "Choisis le bon jumeau.",
+ "regle": "Ses veut dire les siens, ces sert à montrer. Où indique un lieu.",
+ "astuce": "Remplace ou par ou bien : si la phrase marche, il n’y a pas d’accent.",
+ "paliers": [
+  {
+   "description": "ou et où, la et là",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "Voici la ville _ je suis né.|où|ou",
+    "_ vas-tu ?|Où|Ou",
+    "Tu veux une pomme _ une poire ?|ou|où",
+    "Mets-toi _.|là|la",
+    "_ maison est grande.|La|Là",
+    "C’est _ que j’habite.|là|la",
+    "Fromage _ dessert ?|ou|où",
+    "Je sais _ il se cache.|où|ou",
+    "Ce jour-_, il pleuvait.|là|la",
+    "Regarde _ lune.|la|là",
+    "D’_ viens-tu ?|où|ou",
+    "Lundi _ mardi, comme tu veux.|ou|où"
+   ]
+  },
+  {
+   "description": "ce et se",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "Il _ lave.|se|ce",
+    "_ chien aboie.|Ce|Se",
+    "Elle _ promène.|se|ce",
+    "J’aime _ film.|ce|se",
+    "Les enfants _ disputent.|se|ce",
+    "Donne-moi _ crayon.|ce|se",
+    "Le soleil _ couche.|se|ce",
+    "_ soir, on dort tard.|Ce|Se",
+    "Papa _ rase.|se|ce",
+    "Que fait _ garçon ?|ce|se",
+    "Ils _ parlent souvent.|se|ce",
+    "_ matin, il neige.|Ce|Se"
+   ]
+  },
+  {
+   "description": "ces et ses, puis tous mélangés",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "Léo range _ jouets.|ses|ces",
+    "Regarde _ étoiles, là-haut !|ces|ses",
+    "Elle a perdu _ gants.|ses|ces",
+    "_ montagnes, au loin, sont enneigées.|Ces|Ses",
+    "Mia invite _ amis pour son anniversaire.|ses|ces",
+    "Tom a mis _ bottes à lui.|ses|ces",
+    "À qui sont _ clés, sur la table ?|ces|ses",
+    "Tu sais _ est la gare ?|où|ou",
+    "Il _ coiffe.|se|ce",
+    "Thé _ café ?|ou|où",
+    "Pose-le _.|là|la",
+    "_ livre est passionnant.|Ce|Se"
+   ]
+  }
+ ]
+}

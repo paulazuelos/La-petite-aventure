@@ -1,0 +1,82 @@
+{
+ "code": "MOT-CE2-3",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CE2",
+ "rang": 12,
+ "notion": "Choisir entre a et à, et et est, on et ont, son et sont",
+ "jeu": "Le bon jumeau",
+ "interaction": "Choisir",
+ "consigne": "Choisis le bon jumeau.",
+ "regle": "Ils se prononcent pareil mais n’ont pas le même sens. Est et ont sont des verbes.",
+ "astuce": "Dis avait à la place : si la phrase marche, écris a sans accent.",
+ "paliers": [
+  {
+   "description": "a ou à",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "a",
+     "à"
+    ],
+    "mot": true
+   },
+   "questions": [
+    "Il _ faim.|a|à",
+    "Nous allons _ la plage.|à|a",
+    "Léa _ un chien.|a|à",
+    "Il joue _ cache-cache.|à|a",
+    "Papa _ réparé le vélo.|a|à",
+    "Le train part _ midi.|à|a",
+    "Une tarte _ la fraise|à|a",
+    "Mon ami _ gagné la course.|a|à",
+    "Elle parle _ sa sœur.|à|a",
+    "Le chat _ des moustaches.|a|à",
+    "C’est _ toi de jouer.|à|a",
+    "Il y _ du bruit.|a|à"
+   ]
+  },
+  {
+   "description": "et ou est, on ou ont",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "Le chat _ le chien jouent.|et|est",
+    "La porte _ ouverte.|est|et",
+    "Demain, _ va au cinéma.|on|ont",
+    "Mes amis _ un chien.|ont|on",
+    "Du pain _ du beurre|et|est",
+    "Zoé _ malade.|est|et",
+    "Ils _ gagné.|ont|on",
+    "Ce soir, _ mange tard.|on|ont",
+    "Il _ grand et fort.|est|et",
+    "Les oiseaux _ des ailes.|ont|on",
+    "Mia _ Tom chantent.|et|est",
+    "Quand il pleut, _ reste ici.|on|ont"
+   ]
+  },
+  {
+   "description": "son ou sont, puis tous mélangés",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "Ils _ perdu leur ballon.|ont|on",
+    "Il met _ manteau.|son|sont",
+    "Les enfants _ dehors.|sont|son",
+    "Le chien cherche _ os.|son|sont",
+    "Les fleurs _ fanées.|sont|son",
+    "Maman _ papa dansent.|et|est",
+    "Léo _ content.|est|et",
+    "Il va _ l’école.|à|a",
+    "Mamie _ un jardin.|a|à",
+    "Mes chaussures _ sales.|sont|son",
+    "Tom range _ vélo.|son|sont",
+    "Les voisins _ une piscine.|ont|on"
+   ]
+  }
+ ]
+}

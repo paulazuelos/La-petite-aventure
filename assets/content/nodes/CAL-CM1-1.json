@@ -1,0 +1,45 @@
+{
+ "code": "CAL-CM1-1",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CM1",
+ "rang": 17,
+ "notion": "Multiplier et diviser par 10, 100 et 1 000",
+ "jeu": "× 10, × 100",
+ "interaction": "Pavé",
+ "consigne": "Calcule.",
+ "regle": "Multiplier par 10 déplace chaque chiffre d’un rang vers la gauche : 2,5 × 10 = 25.",
+ "astuce": "Range les chiffres dans le tableau de numération.",
+ "paliers": [
+  {
+   "description": "Multiplier un entier",
+   "generateur": "probleme",
+   "questions": [
+    "{a} × 10|a*10|a:12-990",
+    "{a} × 100|a*100|a:12-99",
+    "{a} × 1000|a*1000|a:3-99"
+   ]
+  },
+  {
+   "description": "Diviser par 10 ou 100",
+   "generateur": "probleme",
+   "questions": [
+    "{a*100} ÷ 100|a|a:11-99",
+    "{a*10} ÷ 10|a|a:11-990"
+   ]
+  },
+  {
+   "description": "Avec des nombres décimaux",
+   "generateur": "probleme",
+   "reglages": {
+    "decimal": true
+   },
+   "questions": [
+    "{a} × 10|a*10|a:11-99*0.1",
+    "{a} × 100|a*100|a:101-990*0.01",
+    "{a} ÷ 10|a/10|a:11-99",
+    "{a} ÷ 100|a/100|a:101-999"
+   ]
+  }
+ ]
+}

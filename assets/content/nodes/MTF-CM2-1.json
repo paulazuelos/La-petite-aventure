@@ -1,0 +1,36 @@
+{
+ "code": "MTF-CM2-1",
+ "archipel": "Nombres",
+ "branche": "Motifs et suites",
+ "classe": "CM2",
+ "rang": 9,
+ "notion": "Produire un programme de calcul, prolonger un motif",
+ "jeu": "La machine mystère",
+ "interaction": "Pavé",
+ "consigne": "Fais marcher la machine.",
+ "regle": "Un programme de calcul est une recette : on suit les étapes dans l’ordre.",
+ "astuce": "Écris les premières étapes dans un tableau pour voir la règle.",
+ "paliers": [
+  {
+   "description": "Suivre trois instructions",
+   "generateur": "probleme",
+   "questions": [
+    "Entre {a}. × {b}, − {c}, puis × 2. Que sort-il ?|(a*b-c)*2|a:4-9,b:3-6,c:2-9",
+    "Entre {a}. + {b}, × 3, puis − {c}. Que sort-il ?|(a+b)*3-c|a:4-15,b:2-9,c:2-12",
+    "Entre {2*a}. ÷ 2, × 5, puis + {c}. Que sort-il ?|a*5+c|a:4-15,c:2-9"
+   ]
+  },
+  {
+   "description": "Trouver la règle de la machine",
+   "generateur": "regle-machine"
+  },
+  {
+   "description": "Prévoir la dixième étape d’un motif",
+   "generateur": "probleme",
+   "questions": [
+    "Motif : {a}, {a+b}, {a+2*b}… Quel nombre à l’étape 10 ?|a+9*b|a:2-9,b:2-6",
+    "Motif : {a}, {a+b}, {a+2*b}… Quel nombre à l’étape 20 ?|a+19*b|a:1-9,b:2-5"
+   ]
+  }
+ ]
+}

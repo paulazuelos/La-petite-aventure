@@ -1,0 +1,48 @@
+{
+ "code": "GEO-PS-1",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "PS",
+ "rang": 1,
+ "notion": "Trier des objets selon leur forme",
+ "jeu": "La boîte à formes",
+ "interaction": "Glisser",
+ "consigne": "Range chaque forme dans sa boîte.",
+ "regle": "Un rond roule, un carré a quatre côtés, un triangle en a trois.",
+ "astuce": "Ne regarde pas la couleur, seulement la forme.",
+ "paliers": [
+  {
+   "description": "Rond et carré",
+   "generateur": "tri-formes",
+   "reglages": {
+    "formes": [
+     "disque",
+     "carre"
+    ]
+   }
+  },
+  {
+   "description": "Avec le triangle",
+   "generateur": "tri-formes",
+   "reglages": {
+    "formes": [
+     "disque",
+     "carre",
+     "triangle"
+    ]
+   }
+  },
+  {
+   "description": "Tailles et couleurs différentes",
+   "generateur": "tri-formes",
+   "reglages": {
+    "formes": [
+     "disque",
+     "carre",
+     "triangle"
+    ],
+    "tailles": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "code": "DEC-CE1-1",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "CE1",
+ "rang": 8,
+ "notion": "Lire les graphies complexes",
+ "jeu": "La pêche aux sons",
+ "interaction": "Choisir",
+ "consigne": "Pêche les mots qui ont le son demandé.",
+ "regle": "Certains groupes de lettres font un son à eux : -eil dans soleil.",
+ "astuce": "Repère le groupe de lettres, puis lis le reste du mot.",
+ "paliers": [
+  {
+   "description": "ill, ail, eil",
+   "generateur": "choix-multiple",
+   "questions": [
+    "Tu entends « eil »|soleil, réveil, abeille, oreille, bouteille|travail, fille, famille, paille, ail",
+    "Tu entends « ail »|travail, paille, médaille, bataille, éventail|soleil, bille, abeille, fille, chenille",
+    "Tu entends « ille »|fille, bille, famille, chenille, béquille|soleil, travail, abeille, paille, réveil",
+    "Tu entends « eil »|corbeille, merveille, conseil, sommeil, pareil|quille, maille, vanille, portail, coquille",
+    "Tu entends « ail »|détail, portail, écaille, caillou, maillot|billet, orteil, papillon, groseille, gentille",
+    "Tu entends « ille »|coquille, vanille, papillon, quille, gentille|médaille, orteil, conseil, bataille, bouteille"
+   ]
+  },
+  {
+   "description": "ien, oin, ion",
+   "generateur": "choix-multiple",
+   "questions": [
+    "Tu entends « ien »|chien, bien, rien, gardien, magicien|point, camion, loin, avion, coin",
+    "Tu entends « oin »|point, loin, coin, soin, foin|chien, lion, bien, avion, rien",
+    "Tu entends « ion »|camion, avion, lion, champion, question|coin, chien, moins, gardien, foin",
+    "Tu entends « ien »|musicien, combien, ancien, indien, tien|besoin, espion, témoin, addition, pointu",
+    "Tu entends « oin »|besoin, moins, pointu, témoin, coincer|lien, réunion, musicien, passion, combien",
+    "Tu entends « ion »|addition, espion, réunion, potion, passion|besoin, italien, moins, mécanicien, soin"
+   ]
+  },
+  {
+   "description": "euil, ouil, et m devant m, b, p",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true,
+    "consigne": "Complète le mot."
+   },
+   "questions": [
+    "écur_|euil|ouil|eil",
+    "faut_|euil|ail|eil",
+    "gren_e|ouill|euill|aill",
+    "j_be|am|an|en",
+    "t_bour|am|an|on",
+    "p_pier|om|on|an",
+    "f_e, qui tombe de l’arbre|euill|ouill|eill",
+    "n_e, un plat de pâtes|ouill|euill|aill",
+    "_porter, prendre avec soi|em|en|am",
+    "ch_pignon|am|an|en",
+    "t_ber, faire une chute|om|on|am",
+    "chevr_|euil|eil|ouil",
+    "une citr_|ouille|euille|eille",
+    "déc_bre, le dernier mois|em|en|an"
+   ]
+  }
+ ]
+}

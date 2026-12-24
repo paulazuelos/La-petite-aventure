@@ -1,0 +1,36 @@
+{
+ "code": "TEM-CM1-1",
+ "archipel": "Formes et mesures",
+ "branche": "Temps",
+ "classe": "CM1",
+ "rang": 7,
+ "notion": "Calculer des durées en heures et minutes",
+ "jeu": "Durées",
+ "interaction": "Horloge",
+ "consigne": "Trouve la durée ou l’heure.",
+ "regle": "60 minutes font 1 heure : 75 min, c’est 1 h 15 min.",
+ "astuce": "Fais des bonds sur une ligne du temps.",
+ "paliers": [
+  {
+   "description": "Durée dans la matinée",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "matinee"
+   }
+  },
+  {
+   "description": "Heures et minutes à ajouter",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "ajouter"
+   }
+  },
+  {
+   "description": "Horaires de train à comparer",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "trains"
+   }
+  }
+ ]
+}

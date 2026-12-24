@@ -1,0 +1,42 @@
+{
+ "code": "NUM-CE2-2",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CE2",
+ "rang": 22,
+ "notion": "Ranger des nombres jusqu’à 10 000",
+ "jeu": "Ranger",
+ "interaction": "Ordonner",
+ "consigne": "Range les nombres.",
+ "regle": "Le nombre qui a le plus de chiffres est le plus grand.",
+ "astuce": "Aligne les nombres l’un sous l’autre et compare de gauche à droite.",
+ "paliers": [
+  {
+   "description": "3 nombres",
+   "generateur": "ranger",
+   "reglages": {
+    "min": 900,
+    "max": 1500,
+    "nombre": 3
+   }
+  },
+  {
+   "description": "4 nombres, du plus grand au plus petit",
+   "generateur": "ranger",
+   "reglages": {
+    "min": 1000,
+    "max": 9999,
+    "nombre": 4,
+    "decroissant": true
+   }
+  },
+  {
+   "description": "5 nombres avec les mêmes chiffres",
+   "generateur": "ranger",
+   "reglages": {
+    "nombre": 5,
+    "memes_chiffres": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "code": "GEO-CE2-2",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CE2",
+ "rang": 13,
+ "notion": "Compléter une figure par symétrie",
+ "jeu": "Le miroir",
+ "interaction": "Quadrillage",
+ "consigne": "Complète la figure de l’autre côté du miroir.",
+ "regle": "Chaque case a sa jumelle à la même distance de l’axe.",
+ "astuce": "Compte les cases jusqu’à l’axe, puis autant de l’autre côté.",
+ "paliers": [
+  {
+   "description": "Axe vertical, 3 cases",
+   "generateur": "miroir",
+   "reglages": {
+    "axes": [
+     "v"
+    ],
+    "cases": 3
+   }
+  },
+  {
+   "description": "Axe vertical ou horizontal, 5 cases",
+   "generateur": "miroir",
+   "reglages": {
+    "axes": [
+     "v",
+     "h"
+    ],
+    "cases": 5
+   }
+  },
+  {
+   "description": "Figure éloignée de l’axe",
+   "generateur": "miroir",
+   "reglages": {
+    "axes": [
+     "v",
+     "h"
+    ],
+    "cases": 4,
+    "distance": 1
+   }
+  }
+ ]
+}

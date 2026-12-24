@@ -1,0 +1,33 @@
+{
+ "code": "FRA-CE2-2",
+ "archipel": "Nombres",
+ "branche": "Fractions et décimaux",
+ "classe": "CE2",
+ "rang": 4,
+ "notion": "Ajouter et soustraire des fractions",
+ "jeu": "La pizzeria",
+ "interaction": "Glisser",
+ "consigne": "Calcule avec les parts de pizza.",
+ "regle": "Pour ajouter, il faut des parts de même taille.",
+ "astuce": "Transforme 1/2 en 2/4 avant d’ajouter des quarts.",
+ "paliers": [
+  {
+   "description": "Même nombre en bas",
+   "generateur": "pizza-calcul"
+  },
+  {
+   "description": "Avec 1 comme résultat",
+   "generateur": "pizza-calcul",
+   "reglages": {
+    "mode": "un"
+   }
+  },
+  {
+   "description": "L’un des nombres du bas est multiple de l’autre",
+   "generateur": "pizza-calcul",
+   "reglages": {
+    "mode": "multiple"
+   }
+  }
+ ]
+}

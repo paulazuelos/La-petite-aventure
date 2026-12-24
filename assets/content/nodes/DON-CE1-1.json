@@ -1,0 +1,44 @@
+{
+ "code": "DON-CE1-1",
+ "archipel": "Formes et mesures",
+ "branche": "Données et hasard",
+ "classe": "CE1",
+ "rang": 2,
+ "notion": "Lire un diagramme en barres",
+ "jeu": "Les barres à lire",
+ "interaction": "Choisir",
+ "consigne": "Lis le graphique.",
+ "regle": "La hauteur de la barre donne le nombre.",
+ "astuce": "Pose ton doigt en haut de la barre et glisse jusqu’à l’échelle.",
+ "paliers": [
+  {
+   "description": "Lire une barre",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "lire"
+    ]
+   }
+  },
+  {
+   "description": "Comparer deux barres",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "comparer",
+     "maximum"
+    ]
+   }
+  },
+  {
+   "description": "Trouver l’écart ou le total",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "ecart",
+     "total"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "code": "NUM-GS-1",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "GS",
+ "rang": 11,
+ "notion": "Dénombrer jusqu’à 10",
+ "jeu": "Combien ?",
+ "interaction": "Compter",
+ "consigne": "Touche chaque objet, puis dis combien il y en a.",
+ "regle": "Je compte chaque objet une fois, sans en oublier.",
+ "astuce": "Fais des petits groupes de deux ou de cinq.",
+ "paliers": [
+  {
+   "description": "Jusqu’à 8, bien rangés",
+   "generateur": "compter",
+   "reglages": {
+    "min": 4,
+    "max": 8
+   }
+  },
+  {
+   "description": "Jusqu’à 10, bien rangés",
+   "generateur": "compter",
+   "reglages": {
+    "min": 5,
+    "max": 10
+   }
+  },
+  {
+   "description": "Jusqu’à 10, en désordre",
+   "generateur": "compter",
+   "reglages": {
+    "min": 5,
+    "max": 10,
+    "desordre": true,
+    "silencieux": true
+   }
+  }
+ ]
+}

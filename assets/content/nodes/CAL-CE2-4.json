@@ -1,0 +1,75 @@
+{
+ "code": "CAL-CE2-4",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CE2",
+ "rang": 16,
+ "notion": "Calculer vite : 15 résultats en 3 minutes",
+ "jeu": "Contre la montre",
+ "interaction": "Pavé",
+ "consigne": "Calcule à ton rythme, le sablier tourne.",
+ "regle": "Connaître ses tables laisse la tête libre pour les problèmes.",
+ "astuce": "Souffle entre deux calculs : aller trop vite fait perdre des points.",
+ "paliers": [
+  {
+   "description": "5 calculs en une minute, tables",
+   "generateur": "probleme",
+   "reglages": {
+    "serie": 5,
+    "chrono": 60
+   },
+   "questions": [
+    "4 × {b}|4*b|b:2-10",
+    "6 × {b}|6*b|b:2-10",
+    "7 × {b}|7*b|b:2-10",
+    "8 × {b}|8*b|b:2-10",
+    "9 × {b}|9*b|b:2-10",
+    "{b} × 4|4*b|b:2-10",
+    "{b} × 6|6*b|b:2-10",
+    "{b} × 7|7*b|b:2-10",
+    "{b} × 8|8*b|b:2-10",
+    "{b} × 9|9*b|b:2-10"
+   ]
+  },
+  {
+   "description": "5 calculs en une minute, mélangés",
+   "generateur": "probleme",
+   "reglages": {
+    "serie": 5,
+    "chrono": 60
+   },
+   "questions": [
+    "{a} + {b}|a+b|a:15-70,b:15-29",
+    "{a} − {b}|a-b|a:40-99,b:11-29",
+    "6 × {b}|6*b|b:2-10",
+    "7 × {b}|7*b|b:2-10",
+    "8 × {b}|8*b|b:2-10",
+    "{b} × 6|6*b|b:2-10",
+    "{b} × 7|7*b|b:2-10",
+    "{b} × 8|8*b|b:2-10"
+   ]
+  },
+  {
+   "description": "15 calculs en trois minutes",
+   "generateur": "probleme",
+   "reglages": {
+    "serie": 15,
+    "chrono": 180,
+    "reussite": 12
+   },
+   "questions": [
+    "{a} + {b}|a+b|a:15-70,b:15-29",
+    "{a} − {b}|a-b|a:40-99,b:11-29",
+    "{a*b} ÷ {b}|a|a:2-9,b:2-9",
+    "6 × {b}|6*b|b:2-10",
+    "7 × {b}|7*b|b:2-10",
+    "8 × {b}|8*b|b:2-10",
+    "9 × {b}|9*b|b:2-10",
+    "{b} × 6|6*b|b:2-10",
+    "{b} × 7|7*b|b:2-10",
+    "{b} × 8|8*b|b:2-10",
+    "{b} × 9|9*b|b:2-10"
+   ]
+  }
+ ]
+}

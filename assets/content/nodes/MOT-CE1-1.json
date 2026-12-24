@@ -1,0 +1,87 @@
+{
+ "code": "MOT-CE1-1",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CE1",
+ "rang": 7,
+ "notion": "Écrire les mots fréquents et leurs accents",
+ "jeu": "Dictée éclair",
+ "interaction": "Lettres mobiles",
+ "consigne": "Écoute le mot, puis écris-le.",
+ "regle": "L’accent change le son : é dans bébé, è dans mère.",
+ "astuce": "Retiens l’endroit difficile du mot, le reste s’écrit comme il s’entend.",
+ "paliers": [
+  {
+   "description": "Mots de 4 ou 5 lettres",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "jour",
+    "vert",
+    "noir",
+    "quand",
+    "trois",
+    "porte",
+    "livre",
+    "table",
+    "dents",
+    "point",
+    "neuf",
+    "cinq",
+    "huit",
+    "terre",
+    "sucre"
+   ]
+  },
+  {
+   "description": "Mots avec é, è, ê",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 3
+   },
+   "questions": [
+    "forêt",
+    "fête",
+    "école",
+    "élève",
+    "mère",
+    "rêve",
+    "tempête",
+    "première",
+    "étoile",
+    "fenêtre",
+    "rivière",
+    "arrêt",
+    "crème",
+    "zèbre",
+    "été"
+   ]
+  },
+  {
+   "description": "Mots invariables fréquents",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "toujours",
+    "souvent",
+    "demain",
+    "jamais",
+    "encore",
+    "aussi",
+    "après",
+    "avant",
+    "pendant",
+    "ensuite",
+    "maintenant",
+    "beaucoup",
+    "hier",
+    "alors",
+    "parfois"
+   ]
+  }
+ ]
+}

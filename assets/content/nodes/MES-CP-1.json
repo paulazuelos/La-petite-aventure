@@ -1,0 +1,56 @@
+{
+ "code": "MES-CP-1",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "CP",
+ "rang": 4,
+ "notion": "Mesurer en centimètres et en mètres",
+ "jeu": "La règle magique",
+ "interaction": "Droite graduée",
+ "consigne": "Mesure avec la règle.",
+ "regle": "On place le zéro de la règle au début de l’objet.",
+ "astuce": "Un doigt mesure environ 1 cm de large, un grand pas environ 1 m.",
+ "paliers": [
+  {
+   "description": "Règle posée sur zéro, jusqu’à 10 cm",
+   "generateur": "droite",
+   "reglages": {
+    "max": 10,
+    "numeros": 1,
+    "regle": true
+   }
+  },
+  {
+   "description": "Jusqu’à 20 cm",
+   "generateur": "droite",
+   "reglages": {
+    "max": 20,
+    "numeros": 5,
+    "regle": true
+   }
+  },
+  {
+   "description": "Choisir entre cm et m",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "cm",
+     "m"
+    ],
+    "consigne": "Choisis la bonne unité."
+   },
+   "questions": [
+    "La hauteur d’une porte : 2 …|m|cm",
+    "La longueur d’un crayon : 15 …|cm|m",
+    "La longueur d’un bus : 12 …|m|cm",
+    "La largeur d’un livre : 20 …|cm|m",
+    "La hauteur d’un arbre : 8 …|m|cm",
+    "La longueur d’une chaussure : 22 …|cm|m",
+    "La hauteur d’une maison : 7 …|m|cm",
+    "La longueur d’une clé : 6 …|cm|m",
+    "La longueur d’une piscine : 25 …|m|cm",
+    "La largeur d’une main : 9 …|cm|m"
+   ]
+  }
+ ]
+}

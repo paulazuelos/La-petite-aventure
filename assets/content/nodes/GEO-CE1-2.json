@@ -1,0 +1,33 @@
+{
+ "code": "GEO-CE1-2",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CE1",
+ "rang": 10,
+ "notion": "Reproduire une figure sur quadrillage",
+ "jeu": "Le dessin quadrillé",
+ "interaction": "Quadrillage",
+ "consigne": "Refais la figure sur la grille.",
+ "regle": "On repère chaque sommet en comptant les carreaux.",
+ "astuce": "Place d’abord tous les sommets, puis relie-les.",
+ "paliers": [
+  {
+   "description": "Figure à 4 sommets",
+   "generateur": "dessin"
+  },
+  {
+   "description": "Figure à 6 sommets",
+   "generateur": "dessin",
+   "reglages": {
+    "figure": "l"
+   }
+  },
+  {
+   "description": "Figure avec des traits penchés",
+   "generateur": "dessin",
+   "reglages": {
+    "figure": "penchee"
+   }
+  }
+ ]
+}

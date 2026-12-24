@@ -1,0 +1,40 @@
+{
+ "code": "CAL-MS-1",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "MS",
+ "rang": 1,
+ "notion": "Décomposer les nombres jusqu’à 6",
+ "jeu": "Cache-cache",
+ "interaction": "Choisir",
+ "consigne": "Combien de poussins sont cachés ?",
+ "regle": "4, c’est 3 et encore 1, ou 2 et 2.",
+ "astuce": "Montre le nombre avec tes doigts et cache-en une partie.",
+ "paliers": [
+  {
+   "description": "Jusqu’à 3",
+   "generateur": "cache-cache",
+   "reglages": {
+    "min": 2,
+    "max": 3,
+    "choix": 2
+   }
+  },
+  {
+   "description": "Jusqu’à 5",
+   "generateur": "cache-cache",
+   "reglages": {
+    "min": 3,
+    "max": 5
+   }
+  },
+  {
+   "description": "Jusqu’à 6",
+   "generateur": "cache-cache",
+   "reglages": {
+    "min": 4,
+    "max": 6
+   }
+  }
+ ]
+}

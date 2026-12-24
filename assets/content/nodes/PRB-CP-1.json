@@ -1,0 +1,63 @@
+{
+ "code": "PRB-CP-1",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "CP",
+ "rang": 5,
+ "notion": "Résoudre un problème d’ajout ou de retrait",
+ "jeu": "Problèmes",
+ "interaction": "Pavé",
+ "consigne": "Lis le problème, puis réponds.",
+ "regle": "Si on connaît le tout et une partie, on cherche l’autre partie.",
+ "astuce": "Dessine une barre pour le tout et coupe-la en deux.",
+ "paliers": [
+  {
+   "description": "Trouver le total",
+   "generateur": "probleme",
+   "questions": [
+    "Léo a {a} billes. Il en gagne {b}. Combien en a-t-il maintenant ?|a+b|a:3-12,b:2-8|billes",
+    "Mia a {a} images. Papi lui en donne {b}. Combien en a-t-elle ?|a+b|a:4-12,b:2-8|images",
+    "Il y a {a} pommes rouges et {b} pommes vertes. Combien de pommes en tout ?|a+b|a:3-11,b:3-9|pommes",
+    "Zoé cueille {a} fleurs jaunes et {b} fleurs bleues. Combien de fleurs en tout ?|a+b|a:3-11,b:3-9|fleurs",
+    "Un train a {a} wagons. On en accroche {b} de plus. Combien de wagons ?|a+b|a:4-12,b:2-7|wagons",
+    "Dans le pré, il y a {a} vaches et {b} moutons. Combien d’animaux ?|a+b|a:3-11,b:3-9|animaux",
+    "Tom lit {a} pages le matin et {b} pages le soir. Combien de pages ?|a+b|a:4-12,b:2-8|pages",
+    "La poule pond {a} œufs, puis encore {b}. Combien d’œufs ?|a+b|a:2-9,b:2-6|œufs",
+    "Lina a {a} feutres. Hugo en a {b}. Combien de feutres ensemble ?|a+b|a:4-12,b:3-8|feutres",
+    "{a} enfants jouent. {b} enfants arrivent. Combien d’enfants jouent ?|a+b|a:4-12,b:2-8|enfants"
+   ]
+  },
+  {
+   "description": "Trouver le reste",
+   "generateur": "probleme",
+   "questions": [
+    "Mia a {a} images. Elle en donne {b}. Combien lui en reste-t-il ?|a-b|a:8-19,b:2-7|images",
+    "Il y a {a} oiseaux. {b} s’envolent. Combien en reste-t-il ?|a-b|a:7-18,b:2-6|oiseaux",
+    "Tom a {a} bonbons. Il en mange {b}. Combien lui en reste-t-il ?|a-b|a:7-18,b:2-6|bonbons",
+    "Dans le bus, il y a {a} enfants. {b} descendent. Combien en reste-t-il ?|a-b|a:9-20,b:2-8|enfants",
+    "La boîte contient {a} œufs. Maman en prend {b}. Combien en reste-t-il ?|a-b|a:6-12,b:2-5|œufs",
+    "Léo a {a} euros. Il dépense {b} euros. Combien lui reste-t-il ?|a-b|a:9-20,b:2-8|€",
+    "Il y a {a} ballons. {b} éclatent. Combien en reste-t-il ?|a-b|a:7-16,b:2-6|ballons",
+    "Zoé a {a} perles. Elle en perd {b}. Combien lui en reste-t-il ?|a-b|a:9-20,b:2-8|perles",
+    "Le livre a {a} pages. Lina en a lu {b}. Combien en reste-t-il à lire ?|a-b|a:10-20,b:3-9|pages",
+    "Hugo a {a} cartes. Il en échange {b}. Combien en garde-t-il ?|a-b|a:9-19,b:2-8|cartes"
+   ]
+  },
+  {
+   "description": "Trouver une partie",
+   "generateur": "probleme",
+   "questions": [
+    "Il y a {a} élèves, dont {b} filles. Combien de garçons ?|a-b|a:10-20,b:3-9|garçons",
+    "Dans le vase, il y a {a} fleurs : {b} roses et des tulipes. Combien de tulipes ?|a-b|a:9-18,b:3-8|tulipes",
+    "Léo a {a} billes : {b} bleues, les autres rouges. Combien de rouges ?|a-b|a:9-19,b:3-8|billes rouges",
+    "Un sac contient {a} fruits, dont {b} poires. Les autres sont des pommes. Combien de pommes ?|a-b|a:9-18,b:3-8|pommes",
+    "Il y a {a} places. {b} sont prises. Combien sont libres ?|a-b|a:10-20,b:3-9|places",
+    "Mia a {a} crayons. {b} sont dans la trousse, les autres sur la table. Combien sur la table ?|a-b|a:9-18,b:3-8|crayons",
+    "Au zoo, il y a {a} singes. {b} dorment, les autres jouent. Combien jouent ?|a-b|a:9-18,b:3-8|singes",
+    "Tom avait des images. Il en gagne {b} et en a maintenant {a}. Combien en avait-il avant ?|a-b|a:10-20,b:2-8|images",
+    "Le gâteau a {a} bougies. {b} sont allumées. Combien sont éteintes ?|a-b|a:7-12,b:2-6|bougies",
+    "Sur {a} chaises, {b} sont rouges et les autres bleues. Combien de bleues ?|a-b|a:9-20,b:3-8|chaises"
+   ]
+  }
+ ]
+}

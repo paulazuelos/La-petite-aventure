@@ -1,0 +1,33 @@
+{
+ "code": "TEM-CE1-3",
+ "archipel": "Formes et mesures",
+ "branche": "Temps",
+ "classe": "CE1",
+ "rang": 4,
+ "notion": "Se repérer dans la semaine et dans l’année",
+ "jeu": "Calendrier",
+ "interaction": "Choisir",
+ "consigne": "Réponds avec le calendrier.",
+ "regle": "Une semaine a 7 jours, une année a 12 mois.",
+ "astuce": "Dans 7 jours, c’est le même jour de la semaine.",
+ "paliers": [
+  {
+   "description": "Hier, demain, dans 2 jours",
+   "generateur": "calendrier"
+  },
+  {
+   "description": "Dans une semaine",
+   "generateur": "calendrier",
+   "reglages": {
+    "mode": "semaine"
+   }
+  },
+  {
+   "description": "Les mois et les dates",
+   "generateur": "calendrier",
+   "reglages": {
+    "mode": "mois"
+   }
+  }
+ ]
+}

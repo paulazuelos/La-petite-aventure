@@ -1,0 +1,33 @@
+{
+ "code": "DON-CM1-2",
+ "archipel": "Formes et mesures",
+ "branche": "Données et hasard",
+ "classe": "CM1",
+ "rang": 5,
+ "notion": "Dire si un événement est certain, probable ou impossible",
+ "jeu": "Le sac de billes",
+ "interaction": "Choisir",
+ "consigne": "Est-ce certain, probable ou impossible ?",
+ "regle": "Un événement est certain s’il arrive toujours, impossible s’il n’arrive jamais.",
+ "astuce": "Compte les billes de chaque couleur.",
+ "paliers": [
+  {
+   "description": "Certain ou impossible",
+   "generateur": "sac"
+  },
+  {
+   "description": "Probable ou peu probable",
+   "generateur": "sac",
+   "reglages": {
+    "mode": "probable"
+   }
+  },
+  {
+   "description": "Comparer deux sacs",
+   "generateur": "sac",
+   "reglages": {
+    "mode": "comparer"
+   }
+  }
+ ]
+}

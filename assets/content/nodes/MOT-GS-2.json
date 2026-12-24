@@ -1,0 +1,72 @@
+{
+ "code": "MOT-GS-2",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "GS",
+ "rang": 3,
+ "notion": "Écrire un mot régulier entendu",
+ "jeu": "J’écris ce que j’entends",
+ "interaction": "Lettres mobiles",
+ "consigne": "Écoute le mot, puis écris-le.",
+ "regle": "On écrit une lettre pour chaque son : v, é, l, o, vélo.",
+ "astuce": "Dis le mot très lentement et pose une lettre à chaque son.",
+ "paliers": [
+  {
+   "description": "Mots de 2 ou 3 lettres",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 3
+   },
+   "questions": [
+    "OS",
+    "SAC",
+    "BOL",
+    "DUR",
+    "MUR",
+    "VIS",
+    "FIL",
+    "BUS",
+    "SEL",
+    "AMI"
+   ]
+  },
+  {
+   "description": "Mots de 4 lettres",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 3
+   },
+   "questions": [
+    "MOTO",
+    "LAMA",
+    "PAPA",
+    "LOTO",
+    "VIDE",
+    "JUDO",
+    "KILO",
+    "MIMI",
+    "SOFA",
+    "DODO"
+   ]
+  },
+  {
+   "description": "Mots de 5 lettres",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 3
+   },
+   "questions": [
+    "RADIO",
+    "MARDI",
+    "TAPIR",
+    "FINAL",
+    "LOCAL",
+    "TOTAL",
+    "AVRIL",
+    "VIRUS",
+    "CANAL",
+    "RIVAL"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "code": "MTF-PS-1",
+ "archipel": "Nombres",
+ "branche": "Motifs et suites",
+ "classe": "PS",
+ "rang": 1,
+ "notion": "Continuer un motif qui alterne",
+ "jeu": "Les suites de motifs",
+ "interaction": "Choisir",
+ "consigne": "Qu’est-ce qui vient après ?",
+ "regle": "Un motif se répète : rouge, bleu, rouge, bleu.",
+ "astuce": "Dis le motif tout haut comme une chanson.",
+ "paliers": [
+  {
+   "description": "Deux couleurs qui alternent",
+   "generateur": "motif",
+   "reglages": {
+    "motifs": [
+     "AB"
+    ],
+    "elements": "couleurs",
+    "choix": 2
+   }
+  },
+  {
+   "description": "Deux formes qui alternent",
+   "generateur": "motif",
+   "reglages": {
+    "motifs": [
+     "AB"
+    ],
+    "elements": "formes"
+   }
+  },
+  {
+   "description": "L’élément manquant au milieu",
+   "generateur": "motif",
+   "reglages": {
+    "motifs": [
+     "AB"
+    ],
+    "elements": "images",
+    "repetitions": 3,
+    "milieu": true
+   }
+  }
+ ]
+}

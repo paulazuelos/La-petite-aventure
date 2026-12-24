@@ -1,0 +1,37 @@
+{
+ "code": "LET-PS-1",
+ "archipel": "Lecture",
+ "branche": "Lettres",
+ "classe": "PS",
+ "rang": 1,
+ "notion": "Reconnaître quelques lettres de son prénom",
+ "jeu": "Trouve la lettre",
+ "interaction": "Choisir",
+ "consigne": "Touche la première lettre de ton prénom.",
+ "regle": "Ton prénom est fait de lettres. La première, c’est ton initiale.",
+ "astuce": "Regarde la forme : des bâtons, des ronds ou des ponts ?",
+ "paliers": [
+  {
+   "description": "Première lettre du prénom, 2 choix",
+   "generateur": "lettre-prenom",
+   "reglages": {
+    "premiere": true,
+    "choix": 2
+   }
+  },
+  {
+   "description": "Lettres du prénom, 3 choix",
+   "generateur": "lettre-prenom",
+   "reglages": {
+    "choix": 3
+   }
+  },
+  {
+   "description": "Lettres du prénom mêlées à d’autres",
+   "generateur": "lettre-prenom",
+   "reglages": {
+    "choix": 4
+   }
+  }
+ ]
+}

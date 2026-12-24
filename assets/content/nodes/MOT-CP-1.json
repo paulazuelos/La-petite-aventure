@@ -1,0 +1,76 @@
+{
+ "code": "MOT-CP-1",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CP",
+ "rang": 4,
+ "notion": "Écrire des mots réguliers entendus",
+ "jeu": "J’écris ce que j’entends",
+ "interaction": "Lettres mobiles",
+ "consigne": "Écoute le mot, puis écris-le.",
+ "regle": "On écrit le mot syllabe par syllabe.",
+ "astuce": "Découpe le mot, écris la première syllabe, puis la suivante.",
+ "paliers": [
+  {
+   "description": "Mots de 4 lettres",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "vélo",
+    "moto",
+    "papa",
+    "robe",
+    "lune",
+    "dire",
+    "puma",
+    "sofa",
+    "midi",
+    "judo",
+    "bébé",
+    "père"
+   ]
+  },
+  {
+   "description": "Mots de 2 syllabes",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "lavabo",
+    "salade",
+    "tomate",
+    "banane",
+    "domino",
+    "numéro",
+    "malade",
+    "pyjama",
+    "cabane",
+    "pirate"
+   ]
+  },
+  {
+   "description": "Mots avec ou, on, ch",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "m-ou-t-on",
+    "b-ou-t-on",
+    "ch-a-p-i-t-r-e",
+    "ch-ou",
+    "c-ou-c-ou",
+    "s-a-v-on",
+    "m-e-l-on",
+    "ch-e-v-a-l",
+    "b-ou-ch-e",
+    "v-a-ch-e",
+    "n-i-ch-e",
+    "p-ou-l-e"
+   ]
+  }
+ ]
+}

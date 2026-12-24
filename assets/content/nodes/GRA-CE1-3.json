@@ -1,0 +1,66 @@
+{
+ "code": "GRA-CE1-3",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CE1",
+ "rang": 6,
+ "notion": "Changer le type ou la forme d’une phrase",
+ "jeu": "La phrase transformée",
+ "interaction": "Ordonner",
+ "consigne": "Transforme la phrase.",
+ "regle": "Pour dire non, on encadre le verbe avec ne et pas : il ne dort pas.",
+ "astuce": "Trouve d’abord le verbe, puis place les mots autour.",
+ "paliers": [
+  {
+   "description": "Transformer en question",
+   "generateur": "phrase",
+   "reglages": {
+    "consigne": "Transforme en question."
+   },
+   "questions": [
+    "Tu viens.>Est-ce que/tu/viens ?=Viens/-tu ?+pas/ne",
+    "Il dort.>Est-ce qu’/il/dort ?=Dort/-il ?+ne/pas",
+    "Vous mangez.>Est-ce que/vous/mangez ?=Mangez/-vous ?+ne/pas",
+    "Elle chante.>Est-ce qu’/elle/chante ?=Chante/-t-elle ?+pas/ne",
+    "Nous partons.>Est-ce que/nous/partons ?=Partons/-nous ?+ne/pas",
+    "Tu as faim.>Est-ce que/tu/as/faim ?=As/-tu/faim ?+pas",
+    "Ils jouent.>Est-ce qu’/ils/jouent ?=Jouent/-ils ?+ne/pas",
+    "Tu aimes lire.>Est-ce que/tu/aimes/lire ?=Aimes/-tu/lire ?+pas"
+   ]
+  },
+  {
+   "description": "Mettre à la forme négative",
+   "generateur": "phrase",
+   "reglages": {
+    "consigne": "Mets à la forme négative."
+   },
+   "questions": [
+    "Il dort.>Il/ne/dort/pas.+est-ce/que",
+    "Je parle.>Je/ne/parle/pas.+est-ce/que",
+    "Tu chantes.>Tu/ne/chantes/pas.+que/très",
+    "Nous partons.>Nous/ne/partons/pas.+est-ce/bien",
+    "Léo joue.>Léo/ne/joue/pas.+que/oui",
+    "La poule vole.>La poule/ne/vole/pas.+que/oui",
+    "Vous courez.>Vous/ne/courez/pas.+très/que",
+    "Le chat mange.>Le chat/ne/mange/pas.+que/bien"
+   ]
+  },
+  {
+   "description": "Forme exclamative et ordre",
+   "generateur": "phrase",
+   "reglages": {
+    "consigne": "Transforme : exclamation ou ordre."
+   },
+   "questions": [
+    "Ce gâteau est bon.>Que/ce gâteau/est/bon !=Comme/ce gâteau/est/bon !+pas",
+    "La mer est belle.>Que/la mer/est/belle !=Comme/la mer/est/belle !+ne",
+    "Ce chien est gros.>Que/ce chien/est/gros !=Comme/ce chien/est/gros !+pas",
+    "Il fait froid.>Qu’/il/fait/froid !=Comme/il/fait/froid !+ne",
+    "Tu fermes la porte.>Ferme/la porte !+tu/est-ce que",
+    "Vous venez ici.>Venez/ici !+vous/est-ce que",
+    "Tu manges ta soupe.>Mange/ta soupe !+tu/que",
+    "Nous partons vite.>Partons/vite !+nous/que"
+   ]
+  }
+ ]
+}

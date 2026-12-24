@@ -1,0 +1,51 @@
+{
+ "code": "DEC-CP-2",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "CP",
+ "rang": 3,
+ "notion": "Associer lettres et sons (ou, ch, on, etc.)",
+ "jeu": "La pêche aux sons",
+ "interaction": "Choisir",
+ "consigne": "Pêche les mots où tu vois le son.",
+ "regle": "Des lettres ensemble font un seul son : o et u font « ou ».",
+ "astuce": "Cherche d’abord les lettres qui vont par deux ou par trois.",
+ "paliers": [
+  {
+   "description": "ou, on, an, ch",
+   "generateur": "choix-multiple",
+   "questions": [
+    "Tu vois « ou »|loup, mouton, poule, souris, bouton, hibou|lapin, salade, ballon, vélo, bateau, moto",
+    "Tu vois « on »|ballon, mouton, bonbon, cochon, maison, savon|poule, lapin, tortue, moto, robot, salade",
+    "Tu vois « an »|manteau, maman, orange, danse, pantalon, blanc|poisson, tomate, fourmi, vélo, moulin, bouche",
+    "Tu vois « ch »|chat, vache, bouche, cheval, poche, niche|sac, table, cadeau, lune, salade, livre",
+    "Tu vois « ou »|rouge, genou, joue, bouche, four|robe, jardin, pont, balai, sapin",
+    "Tu vois « on »|pont, avion, crayon, melon, lion|train, jouet, chaise, lundi, papa"
+   ]
+  },
+  {
+   "description": "in, oi, eu, au",
+   "generateur": "choix-multiple",
+   "questions": [
+    "Tu vois « oi »|roi, étoile, poisson, voiture, noir, toit|lion, maison, souris, chapeau, lune",
+    "Tu vois « in »|lapin, sapin, matin, jardin, moulin, poussin|ballon, tortue, mouton, camion, robe",
+    "Tu vois « eu »|feu, bleu, jeu, fleur, cheveu, deux|loup, seau, balle, moto, chat",
+    "Tu vois « au »|jaune, autruche, saut, chaud, auto, sauce|feuille, lapin, étoile, robot, rouge",
+    "Tu vois « oi »|voile, bois, trois, doigt, poire|orange, bouton, reine, canard, melon",
+    "Tu vois « in »|cinq, singe, lutin, dindon, requin|bouche, éléphant, avion, tomate, bonbon"
+   ]
+  },
+  {
+   "description": "gn, ph, ain, eau, etc.",
+   "generateur": "choix-multiple",
+   "questions": [
+    "Tu vois « gn »|montagne, araignée, champignon, peigne, ligne|magie, girafe, orange, nuage, bague",
+    "Tu vois « ph »|éléphant, téléphone, photo, dauphin, pharmacie|fourmi, poule, chapeau, plage, fraise",
+    "Tu vois « ain »|pain, main, train, bain, copain|lait, balai, lapin, maison, chien",
+    "Tu vois « eau »|bateau, chapeau, gâteau, oiseau, château|robot, fleur, vélo, auto, moto",
+    "Tu vois « gn »|agneau, cygne, oignon, baignoire, signe|garçon, guitare, cage, langue, magasin",
+    "Tu vois « ein »|peinture, ceinture, frein, plein, peintre|reine, neige, pain, lapin, baleine"
+   ]
+  }
+ ]
+}

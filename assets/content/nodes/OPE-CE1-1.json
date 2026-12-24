@@ -1,0 +1,42 @@
+{
+ "code": "OPE-CE1-1",
+ "archipel": "Calcul",
+ "branche": "Opérations posées",
+ "classe": "CE1",
+ "rang": 2,
+ "notion": "Poser une addition ou une soustraction",
+ "jeu": "L’atelier des colonnes",
+ "interaction": "Colonnes",
+ "consigne": "Pose et calcule.",
+ "regle": "On commence toujours par les unités, à droite.",
+ "astuce": "Vérifie une soustraction en ajoutant : le résultat et le petit nombre redonnent le grand.",
+ "paliers": [
+  {
+   "description": "Addition avec retenue",
+   "generateur": "addition-posee",
+   "reglages": {
+    "min": 110,
+    "max": 690,
+    "retenue": "oui"
+   }
+  },
+  {
+   "description": "Soustraction sans retenue",
+   "generateur": "soustraction-posee",
+   "reglages": {
+    "min": 300,
+    "max": 999,
+    "retenue": "non"
+   }
+  },
+  {
+   "description": "Soustraction avec retenue",
+   "generateur": "soustraction-posee",
+   "reglages": {
+    "min": 300,
+    "max": 999,
+    "retenue": "oui"
+   }
+  }
+ ]
+}

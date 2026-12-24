@@ -1,0 +1,84 @@
+{
+ "code": "MOT-CM1-1",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CM1",
+ "rang": 14,
+ "notion": "Écrire les mots fréquents et leurs dérivés",
+ "jeu": "Dictée éclair",
+ "interaction": "Lettres mobiles",
+ "consigne": "Écoute le mot, puis écris-le.",
+ "regle": "Les mots d’une famille gardent leur base : terre, terrain, enterrer.",
+ "astuce": "Trouve la base du mot, écris-la, puis ajoute le reste.",
+ "paliers": [
+  {
+   "description": "Mots fréquents",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "beaucoup",
+    "toujours",
+    "longtemps",
+    "plusieurs",
+    "quelque",
+    "travers",
+    "ailleurs",
+    "autour",
+    "ensemble",
+    "dehors",
+    "bientôt",
+    "presque",
+    "dessous",
+    "comment"
+   ]
+  },
+  {
+   "description": "Mots de la même famille",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "terre",
+    "terrain",
+    "terrasse",
+    "atterrir",
+    "chant",
+    "chanteur",
+    "chanson",
+    "enchanter",
+    "grand",
+    "grandir",
+    "grandeur",
+    "agrandir",
+    "dent",
+    "dentiste",
+    "dentifrice"
+   ]
+  },
+  {
+   "description": "Mots dérivés avec préfixe ou suffixe",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "inconnu",
+    "impossible",
+    "malheureusement",
+    "rapidement",
+    "prévoir",
+    "relire",
+    "défaire",
+    "incapable",
+    "lentement",
+    "parapluie",
+    "jardinier",
+    "chanteuse",
+    "heureusement"
+   ]
+  }
+ ]
+}

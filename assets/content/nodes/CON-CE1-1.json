@@ -1,0 +1,113 @@
+{
+ "code": "CON-CE1-1",
+ "archipel": "Langue",
+ "branche": "Conjugaison",
+ "classe": "CE1",
+ "rang": 2,
+ "notion": "Être, avoir et verbes en -er : présent et imparfait",
+ "jeu": "La machine à conjuguer",
+ "interaction": "Choisir",
+ "consigne": "Choisis la bonne forme du verbe.",
+ "regle": "Au présent : je joue, tu joues, nous jouons. À l’imparfait : je jouais.",
+ "astuce": "Dis maintenant ou avant devant la phrase pour choisir le temps.",
+ "paliers": [
+  {
+   "description": "Présent des verbes en -er",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "chanter",
+     "jouer",
+     "parler",
+     "danser",
+     "marcher",
+     "regarder",
+     "écouter",
+     "aimer",
+     "trouver",
+     "donner",
+     "porter",
+     "fermer",
+     "laver",
+     "sauter",
+     "dessiner",
+     "aider",
+     "chercher",
+     "demander",
+     "habiter",
+     "tomber",
+     "crier",
+     "travailler",
+     "rêver",
+     "nager",
+     "cuisiner",
+     "visiter",
+     "garder",
+     "montrer",
+     "inviter",
+     "dîner"
+    ],
+    "temps": [
+     "present"
+    ],
+    "groupes": true
+   }
+  },
+  {
+   "description": "Imparfait des verbes en -er",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "chanter",
+     "jouer",
+     "parler",
+     "danser",
+     "marcher",
+     "regarder",
+     "écouter",
+     "aimer",
+     "trouver",
+     "donner",
+     "porter",
+     "fermer",
+     "laver",
+     "sauter",
+     "dessiner",
+     "aider",
+     "chercher",
+     "demander",
+     "habiter",
+     "tomber",
+     "crier",
+     "travailler",
+     "rêver",
+     "nager",
+     "cuisiner",
+     "visiter",
+     "garder",
+     "montrer",
+     "inviter",
+     "dîner"
+    ],
+    "temps": [
+     "imparfait"
+    ],
+    "reperes": true
+   }
+  },
+  {
+   "description": "Être et avoir, deux temps mélangés",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "être",
+     "avoir"
+    ],
+    "temps": [
+     "present",
+     "imparfait"
+    ]
+   }
+  }
+ ]
+}

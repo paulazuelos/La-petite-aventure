@@ -1,0 +1,42 @@
+{
+ "code": "CAL-CE2-3",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CE2",
+ "rang": 15,
+ "notion": "Multiplier un nombre de 11 à 99 par un chiffre",
+ "jeu": "Le rectangle découpé",
+ "interaction": "Pavé",
+ "consigne": "Découpe le rectangle, puis calcule.",
+ "regle": "34 × 6, c’est 30 × 6 et 4 × 6 : 180 + 24 = 204.",
+ "astuce": "Commence par les dizaines, puis ajoute les unités.",
+ "paliers": [
+  {
+   "description": "11 à 19 par un chiffre",
+   "generateur": "rectangle",
+   "reglages": {
+    "min": 11,
+    "max": 19,
+    "facteur_min": 3,
+    "facteur_max": 9
+   }
+  },
+  {
+   "description": "Dizaines entières par un chiffre",
+   "generateur": "probleme",
+   "questions": [
+    "{10*a} × {b}|10*a*b|a:2-9,b:2-9"
+   ]
+  },
+  {
+   "description": "21 à 99 par un chiffre",
+   "generateur": "rectangle",
+   "reglages": {
+    "min": 21,
+    "max": 99,
+    "facteur_min": 3,
+    "facteur_max": 9
+   }
+  }
+ ]
+}

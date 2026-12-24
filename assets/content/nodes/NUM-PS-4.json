@@ -1,0 +1,48 @@
+{
+ "code": "NUM-PS-4",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "PS",
+ "rang": 4,
+ "notion": "Comparer deux quantités très différentes",
+ "jeu": "Plus ou moins",
+ "interaction": "Choisir",
+ "consigne": "Où y en a-t-il le plus ?",
+ "regle": "Il y en a plus quand il en reste après avoir fait des paires.",
+ "astuce": "Relie un objet d’un côté à un objet de l’autre.",
+ "paliers": [
+  {
+   "description": "Beaucoup ou peu",
+   "generateur": "quantites",
+   "reglages": {
+    "petit_min": 1,
+    "petit_max": 2,
+    "grand_min": 7,
+    "grand_max": 10,
+    "ecart": 5
+   }
+  },
+  {
+   "description": "1 à 3 contre 5 et plus",
+   "generateur": "quantites",
+   "reglages": {
+    "petit_min": 1,
+    "petit_max": 3,
+    "grand_min": 5,
+    "grand_max": 8,
+    "ecart": 3
+   }
+  },
+  {
+   "description": "Écart plus petit, jusqu’à 5",
+   "generateur": "quantites",
+   "reglages": {
+    "petit_min": 1,
+    "petit_max": 3,
+    "grand_min": 3,
+    "grand_max": 5,
+    "ecart": 2
+   }
+  }
+ ]
+}

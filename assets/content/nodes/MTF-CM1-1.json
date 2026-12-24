@@ -1,0 +1,42 @@
+{
+ "code": "MTF-CM1-1",
+ "archipel": "Nombres",
+ "branche": "Motifs et suites",
+ "classe": "CM1",
+ "rang": 8,
+ "notion": "Suivre un programme de calcul, trouver l’inconnue",
+ "jeu": "La machine mystère",
+ "interaction": "Pavé",
+ "consigne": "Fais marcher la machine.",
+ "regle": "La machine fait toujours les mêmes calculs, dans le même ordre.",
+ "astuce": "Pour retrouver le départ, fais les opérations inverses en partant de la fin.",
+ "paliers": [
+  {
+   "description": "Suivre deux instructions",
+   "generateur": "probleme",
+   "questions": [
+    "Entre {a}. Ajoute {b}, puis double.|(a+b)*2|a:2-12,b:2-9",
+    "Entre {a}. Double, puis ajoute {b}.|a*2+b|a:3-15,b:2-9",
+    "Entre {a}. Ajoute {b}, puis multiplie par 3.|(a+b)*3|a:2-8,b:2-6"
+   ]
+  },
+  {
+   "description": "Trouver le nombre de sortie",
+   "generateur": "probleme",
+   "questions": [
+    "Entre {a}. × {b}, puis − {c}. Que sort-il ?|a*b-c|a:4-9,b:3-6,c:2-9",
+    "Entre {a}. − {c}, puis × {b}. Que sort-il ?|(a-c)*b|a:10-15,b:3-6,c:2-7",
+    "Entre {10*a}. ÷ 2, puis + {c}. Que sort-il ?|a*5+c|a:3-15,c:2-9"
+   ]
+  },
+  {
+   "description": "Trouver le nombre de départ",
+   "generateur": "probleme",
+   "questions": [
+    "_ → + {b} → × 2 → {2*(a+b)}. Quel est le départ ?|a|a:3-15,b:2-9",
+    "_ → × {b} → + {c} → {a*b+c}. Quel est le départ ?|a|a:3-9,b:2-5,c:2-9",
+    "_ → − {b} → × 3 → {3*(a-b)}. Quel est le départ ?|a|a:8-15,b:2-7"
+   ]
+  }
+ ]
+}

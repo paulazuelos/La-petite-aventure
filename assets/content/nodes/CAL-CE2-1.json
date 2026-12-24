@@ -1,0 +1,39 @@
+{
+ "code": "CAL-CE2-1",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CE2",
+ "rang": 13,
+ "notion": "Connaître toutes les tables",
+ "jeu": "Mémory des tables",
+ "interaction": "Relier",
+ "consigne": "Retrouve les paires.",
+ "regle": "Si 7 × 8 = 56, alors dans 56 il y a 7 fois 8.",
+ "astuce": "Pour la table de 9, fais fois 10, puis enlève une fois : 9 × 6 = 60 − 6.",
+ "paliers": [
+  {
+   "description": "Tables de 2 à 5",
+   "generateur": "memory-tables",
+   "reglages": {
+    "min": 2,
+    "max": 5
+   }
+  },
+  {
+   "description": "Tables de 6 à 9",
+   "generateur": "memory-tables",
+   "reglages": {
+    "min": 6,
+    "max": 9
+   }
+  },
+  {
+   "description": "Toutes les tables, dans les deux sens",
+   "generateur": "memory-tables",
+   "reglages": {
+    "min": 2,
+    "max": 9
+   }
+  }
+ ]
+}

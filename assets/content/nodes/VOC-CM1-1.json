@@ -1,0 +1,66 @@
+{
+ "code": "VOC-CM1-1",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CM1",
+ "rang": 19,
+ "notion": "Deviner un mot grâce à sa formation",
+ "jeu": "Le labo des mots",
+ "interaction": "Glisser",
+ "consigne": "Devine le sens grâce aux morceaux du mot.",
+ "regle": "Dans transporter, trans- veut dire à travers.",
+ "astuce": "Coupe le mot en morceaux et donne un sens à chacun.",
+ "paliers": [
+  {
+   "description": "Un préfixe à reconnaître",
+   "generateur": "pieces-de-mot",
+   "questions": [
+    "prévoir, c’est…|voir avant|voir encore,mal voir",
+    "relire, c’est…|lire encore|lire avant,mal lire",
+    "survoler, c’est…|voler au-dessus|voler dessous,voler avant",
+    "déplier, c’est…|ouvrir ce qui est plié|plier encore,plier avant",
+    "un sous-sol, c’est…|un étage sous la terre|un toit,un sol neuf",
+    "préchauffer, c’est…|chauffer avant|chauffer encore,refroidir",
+    "surcharger, c’est…|charger trop|décharger,charger avant",
+    "emporter, c’est…|porter avec soi|porter encore,poser",
+    "un bimoteur a…|deux moteurs|un moteur,trois moteurs",
+    "un tricycle a…|trois roues|deux roues,quatre roues"
+   ]
+  },
+  {
+   "description": "Un préfixe et un suffixe",
+   "generateur": "pieces-de-mot",
+   "reglages": {
+    "consigne": "Remets les morceaux du mot dans l’ordre."
+   },
+   "questions": [
+    "intransportable|in+transport+able|re,eur",
+    "imbuvable|im+buv+able|dé,eur",
+    "réutilisable|ré+utilis+able|in,ment",
+    "incassable|in+cass+able|re,eur",
+    "déraisonnable|dé+raisonn+able|sur,eur",
+    "irréparable|ir+répar+able|sur,eur",
+    "immangeable|im+mange+able|re,eur",
+    "insupportable|in+support+able|dé,eur",
+    "recyclable|re+cycl+able|in,ment",
+    "indiscutable|in+discut+able|re,eur"
+   ]
+  },
+  {
+   "description": "Mot inconnu dans une phrase",
+   "generateur": "pieces-de-mot",
+   "questions": [
+    "La souris est un mammifère *nocturne*.|qui vit la nuit|qui vit dans l’eau,qui mange peu",
+    "Il a une écriture *illisible*.|qu’on ne peut pas lire|très belle,toute petite",
+    "C’est un fait *incroyable*.|qu’on a du mal à croire|très ancien,très banal",
+    "Un animal *herbivore* broute.|qui mange des plantes|qui mange de la viande,qui dort l’hiver",
+    "Une histoire *interminable*.|qui n’en finit pas|très courte,très drôle",
+    "Un vase *multicolore*.|de plusieurs couleurs|sans couleur,d’une seule couleur",
+    "Un chemin *souterrain*.|sous la terre|au bord de l’eau,très étroit",
+    "Un insecte *inoffensif*.|qui n’est pas dangereux|qui pique fort,très rapide",
+    "Une plante *carnivore*.|qui mange des insectes|qui sent bon,qui vit dans l’eau",
+    "Un sac *imperméable*.|qui ne laisse pas passer l’eau|très léger,plein de trous"
+   ]
+  }
+ ]
+}

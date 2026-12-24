@@ -1,0 +1,56 @@
+{
+ "code": "FRA-CE1-2",
+ "archipel": "Nombres",
+ "branche": "Fractions et décimaux",
+ "classe": "CE1",
+ "rang": 2,
+ "notion": "Comparer et ajouter des fractions de même dénominateur",
+ "jeu": "Les barres de fractions",
+ "interaction": "Choisir",
+ "consigne": "Compare ou ajoute les fractions.",
+ "regle": "Avec le même nombre en bas, on ajoute seulement les nombres du haut.",
+ "astuce": "Pense à des parts : 2 cinquièmes et 1 cinquième font 3 cinquièmes.",
+ "paliers": [
+  {
+   "description": "Comparer deux fractions",
+   "generateur": "fractions",
+   "reglages": {
+    "mode": "comparer",
+    "denominateurs": [
+     3,
+     4,
+     5,
+     6,
+     8
+    ]
+   }
+  },
+  {
+   "description": "Ajouter deux fractions",
+   "generateur": "fractions",
+   "reglages": {
+    "mode": "ajouter",
+    "denominateurs": [
+     4,
+     5,
+     6,
+     8
+    ]
+   }
+  },
+  {
+   "description": "Fractions jusqu’au dixième, sans dessin",
+   "generateur": "fractions",
+   "reglages": {
+    "mode": "ajouter",
+    "denominateurs": [
+     5,
+     6,
+     8,
+     10
+    ],
+    "sans_dessin": true
+   }
+  }
+ ]
+}

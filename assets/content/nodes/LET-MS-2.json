@@ -1,0 +1,37 @@
+{
+ "code": "LET-MS-2",
+ "archipel": "Lecture",
+ "branche": "Lettres",
+ "classe": "MS",
+ "rang": 3,
+ "notion": "Distinguer des lettres qui se ressemblent",
+ "jeu": "Lettres jumelles",
+ "interaction": "Choisir",
+ "consigne": "Trouve la même lettre que le modèle.",
+ "regle": "Certaines lettres se ressemblent, comme E et F. Un petit trait change tout.",
+ "astuce": "Compte les traits de chaque lettre.",
+ "paliers": [
+  {
+   "description": "3 lettres très différentes",
+   "generateur": "lettre-jumelle",
+   "reglages": {
+    "differentes": true
+   }
+  },
+  {
+   "description": "4 lettres qui se ressemblent",
+   "generateur": "lettre-jumelle",
+   "reglages": {
+    "choix": 4
+   }
+  },
+  {
+   "description": "6 lettres qui se ressemblent",
+   "generateur": "lettre-jumelle",
+   "reglages": {
+    "choix": 6,
+    "minuscules": true
+   }
+  }
+ ]
+}

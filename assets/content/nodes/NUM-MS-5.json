@@ -1,0 +1,36 @@
+{
+ "code": "NUM-MS-5",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "MS",
+ "rang": 10,
+ "notion": "Réciter les nombres jusqu’à 12",
+ "jeu": "Le chemin des nombres",
+ "interaction": "Choisir",
+ "consigne": "Quel nombre vient après ?",
+ "regle": "Après chaque nombre vient toujours le même nombre.",
+ "astuce": "Récite depuis le début, puis essaie de partir de cinq.",
+ "paliers": [
+  {
+   "description": "De 1 à 6",
+   "generateur": "suite-nombres",
+   "reglages": {
+    "max": 6
+   }
+  },
+  {
+   "description": "De 1 à 10",
+   "generateur": "suite-nombres",
+   "reglages": {
+    "max": 10
+   }
+  },
+  {
+   "description": "De 1 à 12",
+   "generateur": "suite-nombres",
+   "reglages": {
+    "max": 12
+   }
+  }
+ ]
+}

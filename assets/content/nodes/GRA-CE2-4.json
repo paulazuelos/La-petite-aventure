@@ -1,0 +1,63 @@
+{
+ "code": "GRA-CE2-4",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CE2",
+ "rang": 10,
+ "notion": "Utiliser la ponctuation et repérer les guillemets",
+ "jeu": "Le point final",
+ "interaction": "Choisir",
+ "consigne": "Place la ponctuation.",
+ "regle": "Les guillemets entourent les paroles : il dit : « Viens ! »",
+ "astuce": "Cherche qui parle, et où commencent ses paroles.",
+ "paliers": [
+  {
+   "description": ". ! ?",
+   "generateur": "choix",
+   "questions": [
+    "Comme il fait beau _|!|.|?",
+    "À quelle heure pars-tu _|?|.|!",
+    "Le marché a lieu le samedi _|.|?|!",
+    "Quel dommage _|!|?|.",
+    "Les abeilles font du miel _|.|!|?",
+    "Qui a gagné la course _|?|!|.",
+    "Attention, une voiture _|!|?|.",
+    "Je ne sais pas nager _|.|?|!",
+    "As-tu vu mon écharpe _|?|.|!",
+    "Quelle chance tu as _|!|?|."
+   ]
+  },
+  {
+   "description": "Virgule dans une liste",
+   "generateur": "choix",
+   "questions": [
+    "J’achète du pain_ du lait et des œufs.|,|.|?",
+    "Léo, Mia_ Tom et Zoé jouent.|,|.|!",
+    "Il court_ saute et danse.|,|.|?",
+    "Le matin_ je bois du lait.|,|.|!",
+    "Le ciel est noir, il va pleuvoir_|.|,|?",
+    "Dans mon sac, j’ai un livre_ une gomme et une règle.|,|.|?",
+    "Hier_ il a neigé.|,|.|?",
+    "Rouge, vert_ bleu : j’aime tout.|,|.|!",
+    "Mamie, tu viens avec nous_|?|,|.",
+    "Après l’école_ nous jouons.|,|.|!"
+   ]
+  },
+  {
+   "description": "Guillemets et deux-points",
+   "generateur": "choix",
+   "questions": [
+    "Léo dit _ « Viens ! »|:|,|.",
+    "Maman répond : _ D’accord. »|«|»|:",
+    "Il crie : « Au secours ! _|»|«|:",
+    "Voici mes jeux _ les dés, les cartes et le loto.|:|.|?",
+    "Le roi demande : _ Qui est là ? »|«|»|,",
+    "Elle murmure : « Je suis là. _|»|«|:",
+    "Tom a trois animaux _ un chat, un chien et un lapin.|:|,|!",
+    "Papi demande _ « As-tu faim ? »|:|«|.",
+    "« Bonjour_ », dit la dame.|!|:|«",
+    "Elle ajoute : _ À demain ! »|«|:|»"
+   ]
+  }
+ ]
+}

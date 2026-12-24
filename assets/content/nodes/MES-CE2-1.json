@@ -1,0 +1,44 @@
+{
+ "code": "MES-CE2-1",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "CE2",
+ "rang": 7,
+ "notion": "Convertir longueurs, masses et contenances",
+ "jeu": "Mesures",
+ "interaction": "Pavé",
+ "consigne": "Convertis.",
+ "regle": "1 L = 10 dL = 100 cL. 1 m = 10 dm = 100 cm.",
+ "astuce": "Pour passer à une unité plus petite, il en faut davantage.",
+ "paliers": [
+  {
+   "description": "m, dm, cm, mm",
+   "generateur": "probleme",
+   "questions": [
+    "{a} m {b} cm = _ cm|100*a+b|a:2-9,b:11-95|cm",
+    "{a} dm = _ cm|10*a|a:3-60|cm",
+    "{a} cm = _ mm|10*a|a:3-60|mm",
+    "{a} m = _ dm|10*a|a:3-40|dm"
+   ]
+  },
+  {
+   "description": "kg et g, avec la tonne",
+   "generateur": "probleme",
+   "questions": [
+    "{a} t = _ kg|1000*a|a:2-9|kg",
+    "{a} kg = _ g|1000*a|a:2-20|g",
+    "{a} kg {100*b} g = _ g|1000*a+100*b|a:1-9,b:1-9|g"
+   ]
+  },
+  {
+   "description": "L, dL, cL",
+   "generateur": "probleme",
+   "questions": [
+    "{a} L = _ cL|100*a|a:2-15|cL",
+    "{a} L = _ dL|10*a|a:2-30|dL",
+    "{a} dL = _ cL|10*a|a:2-30|cL",
+    "{a} L {b} cL = _ cL|100*a+b|a:1-9,b:11-95|cL"
+   ]
+  }
+ ]
+}

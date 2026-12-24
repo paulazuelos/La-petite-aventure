@@ -1,0 +1,100 @@
+{
+ "code": "DEC-CM1-1",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "CM1",
+ "rang": 11,
+ "notion": "Lire avec fluidité, repère de 110 mots par minute",
+ "jeu": "La course du lecteur",
+ "interaction": "Texte",
+ "consigne": "Lis le texte, puis réponds aux questions.",
+ "regle": "Un bon lecteur lit assez vite pour garder le fil du texte.",
+ "astuce": "Avance les yeux un peu plus loin que le mot que tu lis.",
+ "paliers": [
+  {
+   "description": "Texte de 80 mots, 2 questions",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Au début, personne ne remarqua la nouvelle. Elle s’était assise au dernier rang, près de la fenêtre, et n’avait dit que son prénom : Ilona. À la récréation, elle restait seule et dessinait dans un petit carnet rouge. Un jour, le carnet tomba. Bastien le ramassa et l’ouvrit sans réfléchir. À chaque page, il y avait un élève de la classe : Bastien courant après le ballon, Léa riant, le maître cherchant ses lunettes. « Tu nous connais tous », murmura-t-il. Ilona rougit. Le lendemain, elle ne fut plus jamais seule à la récréation.",
+     "questions": [
+      "Que contient le carnet ?|des portraits de la classe|des histoires|des devoirs",
+      "Pourquoi Ilona rougit-elle ?|son secret est découvert|elle a chaud|elle est en colère contre le maître"
+     ]
+    },
+    {
+     "texte": "Les chauves-souris ne sont pas des oiseaux : ce sont les seuls mammifères capables de voler. Elles dorment la tête en bas, accrochées par les pattes. La nuit, elles chassent dans le noir complet. Pour se diriger, elles poussent de petits cris trop aigus pour nos oreilles. Le son rebondit sur les obstacles et revient vers elles, comme un écho. Elles savent ainsi où se trouvent les murs, les branches et les insectes. Une seule chauve-souris peut avaler mille moustiques en une nuit. Elles nous rendent donc un grand service.",
+     "questions": [
+      "Comment se dirigent-elles ?|grâce à l’écho de leurs cris|grâce à leurs yeux|grâce à la lune",
+      "Pourquoi sont-elles utiles ?|elles mangent des moustiques|elles font du miel|elles chantent bien"
+     ]
+    },
+    {
+     "texte": "Le vieux puits de la ferme était interdit aux enfants. Pourtant, ce jour-là, Gabin et sa cousine Rose entendirent un gémissement monter du fond. Rose se pencha : deux yeux brillaient dans le noir. « C’est Pistache ! » cria-t-elle. Le chiot avait disparu depuis la veille. Gabin voulut descendre par la corde. Rose l’arrêta : « Et si elle casse ? » Elle courut chercher son oncle, qui apporta une échelle. Dix minutes plus tard, Pistache léchait toutes les joues. L’oncle ne gronda personne, mais il posa un gros couvercle sur le puits.",
+     "questions": [
+      "Qui était au fond du puits ?|un chiot|un enfant|un chat",
+      "Pourquoi Rose arrête-t-elle Gabin ?|la corde peut casser|il est trop lourd|elle veut descendre"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 95 mots, 2 questions",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Pendant l’hiver 1910, il plut sur Paris pendant des semaines. La Seine monta, monta encore. En janvier, l’eau envahit les rues, les caves et le métro. Les Parisiens posèrent des planches sur des tréteaux pour marcher au-dessus de l’eau. On livrait le pain en barque, et des soldats sauvaient les habitants par les fenêtres. Le fleuve atteignit plus de huit mètres au pont d’Austerlitz. Il fallut attendre la mi-mars pour que la Seine retrouve son lit. Aujourd’hui encore, des plaques sur les murs indiquent jusqu’où l’eau est montée. De grands lacs, construits en amont, aident depuis à retenir les crues.",
+     "questions": [
+      "Comment livrait-on le pain ?|en barque|à cheval|en métro",
+      "À quoi servent les lacs construits en amont ?|à retenir les crues|à se baigner|à pêcher"
+     ]
+    },
+    {
+     "texte": "« Si tu gagnes, je t’offre mon couteau », avait dit Aurèle. Titouan regarda l’arbre. C’était le plus haut du bois, et la plus basse branche était déjà au-dessus de sa tête. Les autres attendaient en silence. Titouan pensa au couteau, à son manche de corne. Il pensa aussi à Jules, tombé de cet arbre l’an dernier, et à son plâtre. Il remit ses mains dans ses poches. « Garde-le », dit-il. Quelqu’un ricana. Aurèle, lui, ne rit pas. Le soir, il frappa à la porte de Titouan et lui tendit le couteau. « Moi, je n’aurais pas osé dire non », dit-il.",
+     "questions": [
+      "Pourquoi Titouan refuse-t-il ?|il pense que c’est dangereux|il n’aime pas le couteau|il est malade",
+      "Pourquoi Aurèle lui donne-t-il le couteau ?|il admire son courage|il veut se moquer|il en a un autre"
+     ]
+    },
+    {
+     "texte": "Les fourmis coupeuses de feuilles vivent en Amérique du Sud. Leurs nids peuvent abriter des millions d’habitantes. Toute la journée, de longues files d’ouvrières transportent des morceaux de feuilles, bien plus lourds qu’elles. On croit souvent qu’elles les mangent. En réalité, elles les mâchent pour en faire une pâte, sur laquelle elles cultivent un champignon. C’est lui qui les nourrit ! Elles l’entretiennent avec soin, enlèvent les moisissures et règlent même l’humidité de leurs jardins souterrains. Ces insectes pratiquent donc l’agriculture depuis des millions d’années, bien avant les hommes.",
+     "questions": [
+      "Que mangent ces fourmis ?|un champignon|des feuilles|d’autres insectes",
+      "Que font-elles des feuilles ?|une pâte pour leur jardin|un toit|un lit pour les œufs"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 110 mots, 3 questions",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Dans l’atelier de monsieur Orsini, l’horloger, il y avait cent douze pendules, et aucune ne donnait la même heure. Les clients s’en étonnaient. « Un horloger qui n’est pas à l’heure ! » Il haussait les épaules sans répondre. Un soir, son apprentie Clara osa lui demander pourquoi. Le vieil homme désigna une pendule bleue. « Celle-ci donne l’heure de Naples, où je suis né. La grande, là-bas, l’heure du Québec, où vit ma fille. Et la petite, l’heure de Tokyo, où mon ami Kenji répare des montres. » Clara comprit. Monsieur Orsini n’était pas en retard : il pensait simplement à tout le monde à la fois. Le lendemain, elle apporta sa propre montre et la régla sur l’heure de Dakar.",
+     "questions": [
+      "Pourquoi les pendules donnent-elles des heures différentes ?|chacune donne l’heure d’un pays|elles sont cassées|il est distrait",
+      "Où vit la fille de monsieur Orsini ?|au Québec|à Naples|à Tokyo",
+      "Que peut-on deviner sur Clara ?|quelqu’un qu’elle aime vit à Dakar|elle va changer de métier|sa montre est cassée"
+     ]
+    },
+    {
+     "texte": "Autrefois, les bateaux se perdaient souvent, car les marins ne savaient pas calculer leur position d’est en ouest. Il leur fallait pour cela une horloge très précise. Or, en mer, le balancement et l’humidité déréglaient toutes les pendules. En 1714, l’Angleterre promit une énorme récompense à qui trouverait une solution. Les savants cherchaient du côté des étoiles. Mais c’est un charpentier, John Harrison, passionné d’horlogerie, qui réussit. Il y travailla plus de quarante ans et fabriqua plusieurs modèles. Le dernier tenait dans la main et ne perdait que quelques secondes par mois. On se moqua longtemps de lui, car il n’avait pas fait d’études. Son invention a pourtant sauvé d’innombrables marins.",
+     "questions": [
+      "Pourquoi les pendules se déréglaient-elles en mer ?|à cause du balancement et de l’humidité|à cause du sel et du vent chaud|parce qu’elles étaient neuves",
+      "Quel était le métier de Harrison ?|charpentier|savant|marin",
+      "Pourquoi se moquait-on de lui ?|il n’avait pas fait d’études|il avait peur de l’eau|il était trop riche"
+     ]
+    }
+   ]
+  }
+ ]
+}

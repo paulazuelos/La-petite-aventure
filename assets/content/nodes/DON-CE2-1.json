@@ -1,0 +1,45 @@
+{
+ "code": "DON-CE2-1",
+ "archipel": "Formes et mesures",
+ "branche": "Données et hasard",
+ "classe": "CE2",
+ "rang": 3,
+ "notion": "Lire un tableau et un diagramme pour résoudre un problème",
+ "jeu": "Les barres à lire",
+ "interaction": "Choisir",
+ "consigne": "Lis le tableau et le graphique.",
+ "regle": "Avant de lire, on regarde le titre et l’échelle.",
+ "astuce": "Vérifie combien vaut un carreau.",
+ "paliers": [
+  {
+   "description": "Lire un tableau",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "lire"
+    ],
+    "tableau": true
+   }
+  },
+  {
+   "description": "Lire un diagramme gradué de 5 en 5",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "lire"
+    ],
+    "graduation": 5
+   }
+  },
+  {
+   "description": "Résoudre un problème avec les deux",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "ventes-prix"
+    ],
+    "graduation": 5
+   }
+  }
+ ]
+}

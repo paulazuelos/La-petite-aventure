@@ -1,0 +1,48 @@
+{
+ "code": "GRA-CM2-3",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CM2",
+ "rang": 17,
+ "notion": "Reconnaître prépositions, conjonctions et complément du nom",
+ "jeu": "Le tri des mots",
+ "interaction": "Glisser",
+ "consigne": "Range chaque mot dans sa boîte.",
+ "regle": "Dans la porte du jardin, du jardin complète le nom porte.",
+ "astuce": "Adam part pour Anvers avec deux cents sous cache à, dans, par, pour, en, vers, avec, de, sans, sous.",
+ "paliers": [
+  {
+   "description": "Prépositions",
+   "generateur": "tri",
+   "questions": [
+    "préposition:sur,avec,sans,pour;pas une préposition:grand,manger,elle,souvent",
+    "préposition:dans,chez,sous,entre;pas une préposition:maison,vite,nous,rouge",
+    "préposition:à,de,vers,contre;pas une préposition:courir,très,mon,jardin",
+    "préposition:pendant,depuis,avant,après;pas une préposition:doux,ils,finir,porte",
+    "préposition:par,en,derrière,devant;pas une préposition:chien,jolie,dire,trop"
+   ]
+  },
+  {
+   "description": "Conjonctions",
+   "generateur": "tri",
+   "questions": [
+    "conjonction:mais,parce que,quand;préposition:avec,sous,chez",
+    "conjonction:et,lorsque,donc;préposition:pour,vers,dans",
+    "conjonction:ou,puisque,car;préposition:sans,entre,de",
+    "conjonction:ni,si,comme;préposition:à,contre,sur",
+    "conjonction:or,que,mais;préposition:depuis,par,devant"
+   ]
+  },
+  {
+   "description": "Complément du nom ou adjectif",
+   "generateur": "tri",
+   "questions": [
+    "complément du nom:la porte *du garage*,un verre *d’eau*,le vélo *de Tom*;adjectif:une porte *rouge*,un verre *vide*,un vélo *neuf*",
+    "complément du nom:une tarte *aux pommes*,le bruit *du vent*,un sac *à dos*;adjectif:une tarte *délicieuse*,un bruit *étrange*,un sac *lourd*",
+    "complément du nom:une robe *de laine*,la rue *de l’école*,une tasse *à café*;adjectif:une robe *longue*,une rue *calme*,une tasse *fêlée*",
+    "complément du nom:le toit *de la maison*,un livre *d’images*,le chant *des oiseaux*;adjectif:un toit *pointu*,un livre *ancien*,un chant *joyeux*",
+    "complément du nom:une cuillère *en bois*,le roi *du pays*,un jus *d’orange*;adjectif:une cuillère *propre*,un roi *cruel*,un jus *frais*"
+   ]
+  }
+ ]
+}

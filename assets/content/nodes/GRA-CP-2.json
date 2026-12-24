@@ -1,0 +1,75 @@
+{
+ "code": "GRA-CP-2",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CP",
+ "rang": 2,
+ "notion": "Reconnaître les types de phrases et choisir le point",
+ "jeu": "Le point final",
+ "interaction": "Choisir",
+ "consigne": "Quel point faut-il ?",
+ "regle": "Une question finit par un point d’interrogation : Où vas-tu ?",
+ "astuce": "Écoute la voix : elle monte souvent à la fin d’une question.",
+ "paliers": [
+  {
+   "description": "Point ou point d’interrogation",
+   "generateur": "choix",
+   "questions": [
+    "Où vas-tu _|?|.",
+    "Le chat dort _|.|?",
+    "Quel âge as-tu _|?|.",
+    "Je mange une pomme _|.|?",
+    "Qui a fait cela _|?|.",
+    "Il pleut ce matin _|.|?",
+    "Est-ce que tu viens _|?|.",
+    "Mon vélo est bleu _|.|?",
+    "Combien de billes as-tu _|?|.",
+    "Papa lit le journal _|.|?",
+    "Pourquoi pleures-tu _|?|.",
+    "La lune est ronde _|.|?"
+   ]
+  },
+  {
+   "description": "Avec le point d’exclamation",
+   "generateur": "choix",
+   "questions": [
+    "Quelle belle fleur _|!|.|?",
+    "Tu as quel âge _|?|.|!",
+    "Le train part à midi _|.|!|?",
+    "Au secours _|!|.|?",
+    "Comme il est grand _|!|.|?",
+    "Où est mon sac _|?|.|!",
+    "Bravo, tu as gagné _|!|?|.",
+    "Les vaches mangent de l’herbe _|.|!|?",
+    "Que veux-tu manger _|?|.|!",
+    "Aïe, ça pique _|!|?|.",
+    "Il y a dix élèves _|.|?|!"
+   ]
+  },
+  {
+   "description": "Raconter, demander ou donner un ordre",
+   "generateur": "choix",
+   "reglages": {
+    "consigne": "À quoi sert cette phrase ?",
+    "fixe": [
+     "raconter",
+     "demander",
+     "donner un ordre"
+    ]
+   },
+   "questions": [
+    "Range ta chambre.|donner un ordre|raconter|demander",
+    "Il a neigé hier.|raconter|demander|donner un ordre",
+    "As-tu faim ?|demander|raconter|donner un ordre",
+    "Viens ici !|donner un ordre|raconter|demander",
+    "Mon chat est noir.|raconter|demander|donner un ordre",
+    "Où est la gare ?|demander|raconter|donner un ordre",
+    "Mange ta soupe.|donner un ordre|raconter|demander",
+    "Nous partons demain.|raconter|demander|donner un ordre",
+    "Ferme la porte !|donner un ordre|raconter|demander",
+    "Qui veut jouer ?|demander|raconter|donner un ordre",
+    "Le lapin a sauté.|raconter|demander|donner un ordre"
+   ]
+  }
+ ]
+}

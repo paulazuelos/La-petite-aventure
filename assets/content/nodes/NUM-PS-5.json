@@ -1,0 +1,38 @@
+{
+ "code": "NUM-PS-5",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "PS",
+ "rang": 5,
+ "notion": "Réciter les nombres de 1 à 6",
+ "jeu": "Le chemin des nombres",
+ "interaction": "Choisir",
+ "consigne": "Quel nombre vient après ?",
+ "regle": "Les nombres se disent toujours dans le même ordre.",
+ "astuce": "Repars de un si tu te perds.",
+ "paliers": [
+  {
+   "description": "De 1 à 3",
+   "generateur": "suite-nombres",
+   "reglages": {
+    "max": 3,
+    "longueur": 2,
+    "choix": 2
+   }
+  },
+  {
+   "description": "De 1 à 5",
+   "generateur": "suite-nombres",
+   "reglages": {
+    "max": 5
+   }
+  },
+  {
+   "description": "De 1 à 6",
+   "generateur": "suite-nombres",
+   "reglages": {
+    "max": 6
+   }
+  }
+ ]
+}

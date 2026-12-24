@@ -1,0 +1,42 @@
+{
+ "code": "OPE-CE2-2",
+ "archipel": "Calcul",
+ "branche": "Opérations posées",
+ "classe": "CE2",
+ "rang": 4,
+ "notion": "Poser une multiplication",
+ "jeu": "L’atelier des colonnes",
+ "interaction": "Colonnes",
+ "consigne": "Pose et calcule la multiplication.",
+ "regle": "On multiplie les unités, puis les dizaines, puis les centaines.",
+ "astuce": "À la deuxième ligne, place un zéro : tu multiplies par des dizaines.",
+ "paliers": [
+  {
+   "description": "Deux chiffres par un chiffre",
+   "generateur": "multiplication-posee",
+   "reglages": {
+    "min": 21,
+    "max": 98
+   }
+  },
+  {
+   "description": "Trois chiffres par un chiffre",
+   "generateur": "multiplication-posee",
+   "reglages": {
+    "min": 112,
+    "max": 498,
+    "facteur_max": 6
+   }
+  },
+  {
+   "description": "Par un nombre à deux chiffres",
+   "generateur": "multiplication-posee",
+   "reglages": {
+    "min": 21,
+    "max": 89,
+    "facteur_min": 22,
+    "facteur_max": 68
+   }
+  }
+ ]
+}

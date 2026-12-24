@@ -1,0 +1,41 @@
+{
+ "code": "OPE-CM1-2",
+ "archipel": "Calcul",
+ "branche": "Opérations posées",
+ "classe": "CM1",
+ "rang": 6,
+ "notion": "Poser une division avec reste",
+ "jeu": "L’atelier des colonnes",
+ "interaction": "Colonnes",
+ "consigne": "Pose et calcule la division.",
+ "regle": "Le reste est toujours plus petit que le diviseur.",
+ "astuce": "Vérifie : diviseur × quotient + reste redonne le nombre partagé.",
+ "paliers": [
+  {
+   "description": "Par un chiffre, sans reste",
+   "generateur": "division-posee",
+   "reglages": {
+    "min": 42,
+    "max": 99
+   }
+  },
+  {
+   "description": "Par un chiffre, avec reste",
+   "generateur": "division-posee",
+   "reglages": {
+    "min": 42,
+    "max": 99,
+    "reste": true
+   }
+  },
+  {
+   "description": "Dividende à quatre chiffres",
+   "generateur": "division-posee",
+   "reglages": {
+    "min": 1200,
+    "max": 9400,
+    "reste": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "code": "CON-CE2-1",
+ "archipel": "Langue",
+ "branche": "Conjugaison",
+ "classe": "CE2",
+ "rang": 4,
+ "notion": "Huit verbes irréguliers : présent et imparfait",
+ "jeu": "La machine à conjuguer",
+ "interaction": "Choisir",
+ "consigne": "Choisis la bonne forme du verbe.",
+ "regle": "Ces verbes changent beaucoup : je vais, nous allons, ils vont.",
+ "astuce": "À l’imparfait, pars de nous : nous faisons, je faisais.",
+ "paliers": [
+  {
+   "description": "faire et aller",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "faire",
+     "aller"
+    ],
+    "temps": [
+     "present",
+     "imparfait"
+    ]
+   }
+  },
+  {
+   "description": "dire, venir et voir",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "dire",
+     "venir",
+     "voir"
+    ],
+    "temps": [
+     "present",
+     "imparfait"
+    ],
+    "fautes": true
+   }
+  },
+  {
+   "description": "pouvoir, vouloir et prendre",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "pouvoir",
+     "vouloir",
+     "prendre"
+    ],
+    "temps": [
+     "present",
+     "imparfait"
+    ],
+    "fautes": true
+   }
+  }
+ ]
+}

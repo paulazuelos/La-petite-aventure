@@ -1,0 +1,77 @@
+{
+ "code": "CON-CM1-2",
+ "archipel": "Langue",
+ "branche": "Conjugaison",
+ "classe": "CM1",
+ "rang": 7,
+ "notion": "Passé composé",
+ "jeu": "La machine à conjuguer",
+ "interaction": "Choisir",
+ "consigne": "Choisis la bonne forme du verbe.",
+ "regle": "Le passé composé a deux morceaux : être ou avoir au présent, puis le participe passé.",
+ "astuce": "À la forme négative, encadre l’auxiliaire : je n’ai pas mangé.",
+ "paliers": [
+  {
+   "description": "Avec avoir",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "finir",
+     "manger",
+     "prendre",
+     "voir",
+     "faire",
+     "dire",
+     "choisir",
+     "lancer",
+     "chanter",
+     "jouer"
+    ],
+    "temps": [
+     "passeCompose"
+    ],
+    "fautes": true
+   }
+  },
+  {
+   "description": "Avec être",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "partir",
+     "venir",
+     "aller",
+     "arriver",
+     "tomber",
+     "rentrer",
+     "rester",
+     "entrer",
+     "monter"
+    ],
+    "temps": [
+     "passeCompose"
+    ],
+    "fautes": true,
+    "groupes": true
+   }
+  },
+  {
+   "description": "Être ou avoir, et négation",
+   "generateur": "choix",
+   "questions": [
+    "Ils ne _ pas venus. (passé composé)|sont|ont|est",
+    "Elle n’_ pas mangé. (passé composé)|a|est|ont",
+    "Nous ne _ pas partis. (passé composé)|sommes|avons|êtes",
+    "Tu n’_ pas fini. (passé composé)|as|es|a",
+    "Je ne _ pas tombé. (passé composé)|suis|ai|es",
+    "Vous n’_ pas chanté. (passé composé)|avez|êtes|ont",
+    "Elles ne _ pas restées. (passé composé)|sont|ont|est",
+    "On n’_ pas joué. (passé composé)|a|est|ont",
+    "Il n’_ pas arrivé. (passé composé)|est|a|sont",
+    "Mes amis n’_ pas compris. (passé composé)|ont|sont|a",
+    "Tu n’_ pas allée. (passé composé)|es|as|est",
+    "Nous n’_ pas vu. (passé composé)|avons|sommes|avez"
+   ]
+  }
+ ]
+}

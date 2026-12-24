@@ -1,0 +1,38 @@
+{
+ "code": "CAL-CP-2",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CP",
+ "rang": 5,
+ "notion": "Doubles et moitiés",
+ "jeu": "Doubles et moitiés",
+ "interaction": "Pavé",
+ "consigne": "Trouve le double ou la moitié.",
+ "regle": "Le double de 6 est 12, la moitié de 12 est 6.",
+ "astuce": "Utilise les doubles voisins : 6 + 7, c’est 6 + 6 + 1.",
+ "paliers": [
+  {
+   "description": "Doubles jusqu’à 5",
+   "generateur": "probleme",
+   "questions": [
+    "Le double de {a}|2*a|a:1-5",
+    "{a} + {a}|2*a|a:1-5"
+   ]
+  },
+  {
+   "description": "Doubles jusqu’à 10",
+   "generateur": "probleme",
+   "questions": [
+    "Le double de {a}|2*a|a:5-10",
+    "{a} + {a}|2*a|a:6-10"
+   ]
+  },
+  {
+   "description": "Moitiés jusqu’à 20",
+   "generateur": "probleme",
+   "questions": [
+    "La moitié de {2*a}|a|a:1-10"
+   ]
+  }
+ ]
+}

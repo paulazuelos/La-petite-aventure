@@ -1,0 +1,40 @@
+{
+ "code": "NUM-GS-3",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "GS",
+ "rang": 13,
+ "notion": "Connaître la suite des nombres jusqu’à 30",
+ "jeu": "Le chemin des nombres",
+ "interaction": "Choisir",
+ "consigne": "Quel nombre manque ?",
+ "regle": "Après 20, on recommence : vingt et un, vingt-deux, vingt-trois.",
+ "astuce": "Pour le nombre d’avant, récite et arrête-toi juste à temps.",
+ "paliers": [
+  {
+   "description": "Jusqu’à 10",
+   "generateur": "suite-nombres",
+   "reglages": {
+    "max": 10
+   }
+  },
+  {
+   "description": "Jusqu’à 20",
+   "generateur": "suite-nombres",
+   "reglages": {
+    "min": 5,
+    "max": 20,
+    "partout": true
+   }
+  },
+  {
+   "description": "Jusqu’à 30, juste avant et juste après",
+   "generateur": "suite-nombres",
+   "reglages": {
+    "min": 15,
+    "max": 31,
+    "partout": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "code": "GEO-CM1-2",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CM1",
+ "rang": 16,
+ "notion": "Compléter une figure par symétrie",
+ "jeu": "Le miroir",
+ "interaction": "Quadrillage",
+ "consigne": "Complète la figure de l’autre côté du miroir.",
+ "regle": "La figure symétrique a la même taille et la même forme.",
+ "astuce": "Un point posé sur l’axe ne bouge pas.",
+ "paliers": [
+  {
+   "description": "Axe vertical",
+   "generateur": "miroir",
+   "reglages": {
+    "axes": [
+     "v"
+    ],
+    "cases": 6
+   }
+  },
+  {
+   "description": "Axe horizontal, figure à cheval sur l’axe",
+   "generateur": "miroir",
+   "reglages": {
+    "axes": [
+     "h"
+    ],
+    "cases": 6,
+    "a_cheval": true
+   }
+  },
+  {
+   "description": "Figure avec des traits penchés",
+   "generateur": "miroir-traits"
+  }
+ ]
+}

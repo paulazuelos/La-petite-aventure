@@ -1,0 +1,78 @@
+{
+ "code": "MOT-CM2-1",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CM2",
+ "rang": 16,
+ "notion": "Écrire les mots fréquents sans erreur",
+ "jeu": "Dictée éclair",
+ "interaction": "Lettres mobiles",
+ "consigne": "Écoute, puis écris.",
+ "regle": "Une règle, une famille ou la mémoire : il y a toujours un moyen de vérifier.",
+ "astuce": "Demande-toi quelle lettre tu n’entends pas.",
+ "paliers": [
+  {
+   "description": "Mots fréquents, un piège",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "parmi",
+    "hormis",
+    "malgré",
+    "envers",
+    "jusque",
+    "selon",
+    "exprès",
+    "volontiers",
+    "davantage",
+    "néanmoins",
+    "plutôt",
+    "aussitôt",
+    "debout",
+    "tandis"
+   ]
+  },
+  {
+   "description": "Mots longs",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 1
+   },
+   "questions": [
+    "aujourd’hui",
+    "immédiatement",
+    "extraordinaire",
+    "bibliothèque",
+    "anniversaire",
+    "malheureusement",
+    "température",
+    "gouvernement",
+    "développement",
+    "particulièrement"
+   ]
+  },
+  {
+   "description": "Phrase entière à compléter",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "Il faut _ se lever.|absolument",
+    "Le magasin est _ fermé.|définitivement",
+    "Marche plus _.|doucement",
+    "Il a _ réussi.|finalement",
+    "Nous partons _.|immédiatement",
+    "J’ai _ mal au genou.|vraiment",
+    "Elle parle _ anglais.|couramment",
+    "Il neige _ en juillet.|rarement",
+    "Le train est _ parti.|probablement",
+    "Il est tombé _.|brusquement",
+    "On se voit _.|régulièrement",
+    "Tu as _ raison.|évidemment"
+   ]
+  }
+ ]
+}

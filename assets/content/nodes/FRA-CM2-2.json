@@ -1,0 +1,45 @@
+{
+ "code": "FRA-CM2-2",
+ "archipel": "Nombres",
+ "branche": "Fractions et décimaux",
+ "classe": "CM2",
+ "rang": 9,
+ "notion": "Prendre une fraction d’une quantité",
+ "jeu": "La pizzeria",
+ "interaction": "Glisser",
+ "consigne": "Trouve la fraction de la quantité.",
+ "regle": "Pour prendre 3/4 de 20, on partage en 4, puis on prend 3 parts : 15.",
+ "astuce": "Partage d’abord, multiplie ensuite.",
+ "paliers": [
+  {
+   "description": "La moitié, le tiers, le quart",
+   "generateur": "part-quantite",
+   "reglages": {
+    "denominateurs": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "description": "Trois quarts, deux tiers",
+   "generateur": "part-quantite",
+   "reglages": {
+    "denominateurs": [
+     3,
+     4,
+     5
+    ],
+    "plusieurs": true
+   }
+  },
+  {
+   "description": "Fractions en dixièmes d’une mesure",
+   "generateur": "part-quantite",
+   "reglages": {
+    "mesures": true
+   }
+  }
+ ]
+}

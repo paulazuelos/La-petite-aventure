@@ -1,0 +1,48 @@
+{
+ "code": "VOC-PS-1",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "PS",
+ "rang": 1,
+ "notion": "Retrouver un objet nommé",
+ "jeu": "Cherche dans la maison",
+ "interaction": "Choisir",
+ "consigne": "Touche l’objet que j’ai nommé.",
+ "regle": "Chaque objet a un nom.",
+ "astuce": "Répète le nom dans ta tête en cherchant.",
+ "paliers": [
+  {
+   "description": "2 objets de la maison",
+   "generateur": "nommer",
+   "reglages": {
+    "familles": [
+     "la maison"
+    ],
+    "choix": 2
+   }
+  },
+  {
+   "description": "3 objets",
+   "generateur": "nommer",
+   "reglages": {
+    "familles": [
+     "la maison",
+     "la chambre"
+    ],
+    "choix": 3
+   }
+  },
+  {
+   "description": "4 objets de la même pièce",
+   "generateur": "nommer",
+   "reglages": {
+    "familles": [
+     "la cuisine",
+     "la salle de bain",
+     "la chambre"
+    ],
+    "choix": 4
+   }
+  }
+ ]
+}

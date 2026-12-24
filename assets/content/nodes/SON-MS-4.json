@@ -1,0 +1,41 @@
+{
+ "code": "SON-MS-4",
+ "archipel": "Lecture",
+ "branche": "Sons",
+ "classe": "MS",
+ "rang": 6,
+ "notion": "Assembler des syllabes",
+ "jeu": "Colle les sons",
+ "interaction": "Choisir",
+ "consigne": "Colle les morceaux. Quel mot entends-tu ?",
+ "regle": "En collant les syllabes, on retrouve le mot : la, pin, lapin !",
+ "astuce": "Répète les morceaux de plus en plus vite.",
+ "paliers": [
+  {
+   "description": "Deux syllabes, 2 images",
+   "generateur": "coller-syllabes",
+   "reglages": {
+    "syllabes": 2,
+    "choix": 2
+   }
+  },
+  {
+   "description": "Deux syllabes, 3 images",
+   "generateur": "coller-syllabes",
+   "reglages": {
+    "syllabes": 2,
+    "choix": 3,
+    "piege": true
+   }
+  },
+  {
+   "description": "Trois syllabes, 4 images",
+   "generateur": "coller-syllabes",
+   "reglages": {
+    "syllabes": 3,
+    "choix": 4,
+    "piege": true
+   }
+  }
+ ]
+}

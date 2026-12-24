@@ -1,0 +1,47 @@
+{
+ "code": "GEO-CM2-2",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CM2",
+ "rang": 21,
+ "notion": "Suivre un programme de construction",
+ "jeu": "Le robot jardinier",
+ "interaction": "Quadrillage",
+ "consigne": "Suis le programme de construction.",
+ "regle": "Un programme de construction se suit étape par étape.",
+ "astuce": "Fais un dessin rapide avant de choisir.",
+ "paliers": [
+  {
+   "description": "Programme de 3 étapes",
+   "generateur": "robot",
+   "reglages": {
+    "taille": 8,
+    "pas": 5,
+    "tortue": true
+   }
+  },
+  {
+   "description": "Programme de 5 étapes",
+   "generateur": "robot",
+   "reglages": {
+    "taille": 9,
+    "pas": 9,
+    "tortue": true
+   }
+  },
+  {
+   "description": "Trouver l’erreur dans un programme",
+   "generateur": "choix",
+   "questions": [
+    "On veut un carré de côté 3. Quelle étape est fausse ?\n1. avance de 3, tourne à droite\n2. avance de 3, tourne à droite\n3. avance de 2, tourne à droite\n4. avance de 3|l’étape 3|l’étape 1|l’étape 2",
+    "On veut un carré de côté 4. Quelle étape est fausse ?\n1. avance de 4, tourne à droite\n2. avance de 4, tourne à gauche\n3. avance de 4, tourne à droite\n4. avance de 4|l’étape 2|l’étape 3|l’étape 4",
+    "On veut un rectangle de 5 sur 2. Quelle étape est fausse ?\n1. avance de 5, tourne à droite\n2. avance de 2, tourne à droite\n3. avance de 5, tourne à droite\n4. avance de 5|l’étape 4|l’étape 1|l’étape 3",
+    "On veut un cercle de diamètre 6 cm. Quelle étape est fausse ?\n1. place le centre O\n2. ouvre le compas de 6 cm\n3. trace le cercle de centre O|l’étape 2|l’étape 1|l’étape 3",
+    "On veut un losange de 3 cm de côté. Quelle étape est fausse ?\n1. trace AB de 3 cm\n2. trace BC de 3 cm\n3. trace CD de 5 cm\n4. trace DA de 3 cm|l’étape 3|l’étape 2|l’étape 4",
+    "On veut le milieu de AB, qui mesure 8 cm. Quelle étape est fausse ?\n1. trace AB de 8 cm\n2. pose la règle sur A\n3. marque M à 5 cm de A|l’étape 3|l’étape 1|l’étape 2",
+    "On veut un triangle équilatéral de 4 cm. Quelle étape est fausse ?\n1. trace AB de 4 cm\n2. trace un arc de centre A, de rayon 4 cm\n3. trace un arc de centre B, de rayon 6 cm\n4. les arcs se coupent en C|l’étape 3|l’étape 1|l’étape 2",
+    "On veut deux droites perpendiculaires. Quelle étape est fausse ?\n1. trace une droite\n2. pose l’équerre sur la droite\n3. trace le long du bord penché|l’étape 3|l’étape 1|l’étape 2"
+   ]
+  }
+ ]
+}

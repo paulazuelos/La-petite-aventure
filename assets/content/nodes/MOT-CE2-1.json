@@ -1,0 +1,80 @@
+{
+ "code": "MOT-CE2-1",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CE2",
+ "rang": 10,
+ "notion": "Choisir entre plusieurs graphies d’un même son",
+ "jeu": "La bonne graphie",
+ "interaction": "Choisir",
+ "consigne": "Quelle est la bonne écriture ?",
+ "regle": "Un même son peut s’écrire de plusieurs façons : stylo, tuyau, bateau.",
+ "astuce": "Cherche un mot de la même famille : sauter aide à écrire saut.",
+ "paliers": [
+  {
+   "description": "o, au ou eau",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "un chap_|eau|o|au",
+    "un ois_|eau|au|o",
+    "une m_to|o|au|eau",
+    "la s_ce tomate|au|o|eau",
+    "un rob_t|o|au|eau",
+    "du chocolat ch_d|au|o|eau",
+    "un gât_|eau|au|o",
+    "j_ne comme le soleil|au|o|eau",
+    "un lavab_|o|au|eau",
+    "un chât_|eau|o|au",
+    "une _truche|au|o|eau",
+    "un domin_|o|au|eau"
+   ]
+  },
+  {
+   "description": "in, ain ou ein",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "une p_ture|ein|in|ain",
+    "du p_ avec du beurre|ain|in|ein",
+    "un sap_|in|ain|ein",
+    "la m_ droite|ain|in|ein",
+    "une c_ture|ein|in|ain",
+    "un lap_|in|ain|ein",
+    "un verre pl_|ein|ain|in",
+    "un gr_ de sable|ain|in|ein",
+    "le mat_|in|ain|ein",
+    "les fr_s du vélo|ein|in|ain",
+    "le tr_ siffle|ain|in|ein",
+    "un jard_|in|ain|ein"
+   ]
+  },
+  {
+   "description": "é, er ou ez dans les noms, et f ou ph",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "le bouch_|er|é|ez",
+    "un élé_ant|ph|f",
+    "un _romage|f|ph",
+    "la _armacie|ph|f",
+    "le boulang_|er|é|ez",
+    "le n_ rouge du clown|ez|er|é",
+    "du caf_|é|er|ez",
+    "un télé_one|ph|f",
+    "ch_ mes grands-parents|ez|er|é",
+    "le jardini_|er|é|ez",
+    "une _oto de classe|ph|f",
+    "le bl_ dans le champ|é|er|ez",
+    "une _enêtre|f|ph",
+    "un dau_in|ph|f"
+   ]
+  }
+ ]
+}

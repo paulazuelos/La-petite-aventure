@@ -1,0 +1,37 @@
+{
+ "code": "NUM-MS-4",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "MS",
+ "rang": 9,
+ "notion": "Repérer un rang, du premier au sixième",
+ "jeu": "La course des escargots",
+ "interaction": "Choisir",
+ "consigne": "Touche le bon escargot.",
+ "regle": "Le rang dit la place dans la file : le premier est devant.",
+ "astuce": "Trouve la ligne d’arrivée, puis compte à partir d’elle.",
+ "paliers": [
+  {
+   "description": "Premier et dernier",
+   "generateur": "escargots",
+   "reglages": {
+    "max": 4,
+    "extremes": true
+   }
+  },
+  {
+   "description": "Du premier au quatrième",
+   "generateur": "escargots",
+   "reglages": {
+    "max": 4
+   }
+  },
+  {
+   "description": "Du premier au sixième",
+   "generateur": "escargots",
+   "reglages": {
+    "max": 6
+   }
+  }
+ ]
+}

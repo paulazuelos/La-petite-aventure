@@ -1,0 +1,136 @@
+{
+ "code": "DEC-CP-6",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "CP",
+ "rang": 7,
+ "notion": "Lire avec fluidité, repère de 30 mots par minute",
+ "jeu": "La course du lecteur",
+ "interaction": "Texte",
+ "consigne": "Lis le texte, puis réponds à la question.",
+ "regle": "Plus on lit, plus les mots viennent vite.",
+ "astuce": "Relis deux fois le même texte : la deuxième fois est plus facile.",
+ "paliers": [
+  {
+   "description": "Texte de 15 mots, 1 question",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Lapinou a faim. Il va au jardin. Il voit une carotte. Il la mange. Miam !",
+     "questions": [
+      "Que mange Lapinou ?|une carotte|une pomme|du pain"
+     ]
+    },
+    {
+     "texte": "Le chat de Lola est sur le toit. Il miaule. Papa prend une échelle.",
+     "questions": [
+      "Où est le chat ?|sur le toit|dans le lit|dans l’arbre"
+     ]
+    },
+    {
+     "texte": "Il neige. Tom met ses bottes. Il fait un gros bonhomme avec sa sœur.",
+     "questions": [
+      "Que fait Tom ?|un bonhomme|un gâteau|une cabane"
+     ]
+    },
+    {
+     "texte": "La poule rousse a trois petits. Elle les garde sous son aile. Ils dorment.",
+     "questions": [
+      "Combien a-t-elle de petits ?|trois|deux|cinq"
+     ]
+    },
+    {
+     "texte": "Mamie a un vieux vélo vert. Elle roule vite. Elle va voir son amie.",
+     "questions": [
+      "De quelle couleur est le vélo ?|vert|rouge|bleu"
+     ]
+    },
+    {
+     "texte": "Ce soir, la lune est ronde. Le loup sort du bois. Il hurle.",
+     "questions": [
+      "Qui sort du bois ?|le loup|le renard|le hibou"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 25 mots, 1 question",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "C’est samedi. Tom prend son seau et sa pelle. Il monte dans la voiture avec Papi. Ils vont à la plage. Tom veut faire un château.",
+     "questions": [
+      "Où va Tom ?|à la plage|à l’école|au parc"
+     ]
+    },
+    {
+     "texte": "La petite souris a un trou dans le mur. Le soir, elle sort. Elle trouve un bout de fromage sous la table. Vite, le chat arrive !",
+     "questions": [
+      "Que trouve la souris ?|du fromage|du pain|une noix"
+     ]
+    },
+    {
+     "texte": "Zoé a un chien noir. Il se nomme Tino. Tous les matins, il porte le journal à Papa. Tino a droit à un biscuit.",
+     "questions": [
+      "Que porte Tino ?|le journal|un os|une balle"
+     ]
+    },
+    {
+     "texte": "Il fait très chaud. Les vaches sont sous les arbres. Le fermier apporte de l’eau. Une vache noire boit tout le seau !",
+     "questions": [
+      "Qu’apporte le fermier ?|de l’eau|du lait|des fleurs"
+     ]
+    },
+    {
+     "texte": "Hugo a perdu une dent à la cantine. Il l’a mise dans sa poche. Ce soir, il va la poser sous son oreiller.",
+     "questions": [
+      "Où Hugo a-t-il mis sa dent ?|dans sa poche|dans son sac|dans la cour"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 30 mots, 2 questions",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Dans la forêt, un petit hibou a peur du noir. Sa mère lui montre les étoiles. « Regarde, dit-elle, la nuit a mille lampes. » Le petit hibou sourit et vole vers la lune.",
+     "questions": [
+      "De quoi le petit hibou a-t-il peur ?|du noir|du loup|du bruit",
+      "Que lui montre sa mère ?|les étoiles|une lampe|le soleil"
+     ]
+    },
+    {
+     "texte": "Nina plante une graine dans un pot. Elle l’arrose un peu chaque jour. Au bout de dix jours, une tige verte sort de la terre. Nina danse de joie dans la cuisine.",
+     "questions": [
+      "Que plante Nina ?|une graine|un arbre|une rose",
+      "Que sort-il de la terre ?|une tige verte|un ver|un caillou"
+     ]
+    },
+    {
+     "texte": "Le roi Léon a perdu sa couronne. Il cherche dans le château, dans la cour et dans le puits. Son chien la porte sur sa tête ! Le roi rit très fort.",
+     "questions": [
+      "Qu’a perdu le roi ?|sa couronne|son chien|sa clé",
+      "Où est la couronne ?|sur la tête du chien|dans le puits|dans la cour"
+     ]
+    },
+    {
+     "texte": "Mardi, la classe visite une ferme. Léo touche un mouton. Sa laine est douce. Mia donne du pain à une chèvre. La chèvre mange aussi le bout de son écharpe !",
+     "questions": [
+      "Que touche Léo ?|un mouton|une chèvre|un cheval",
+      "Que mange la chèvre en plus du pain ?|un bout d’écharpe|un chapeau|une fleur"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "code": "COM-CE1-2",
+ "archipel": "Lecture",
+ "branche": "Comprendre",
+ "classe": "CE1",
+ "rang": 7,
+ "notion": "Relier plusieurs pronoms au bon personnage",
+ "jeu": "Qui est « il » ?",
+ "interaction": "Choisir",
+ "consigne": "Qui est le personnage souligné ?",
+ "regle": "Un pronom renvoie à un personnage déjà nommé.",
+ "astuce": "Relis la phrase d’avant : le personnage y est souvent.",
+ "paliers": [
+  {
+   "description": "2 personnages, un pronom",
+   "generateur": "choix",
+   "questions": [
+    "Zoé appelle Max. *Il* arrive.|Max|Zoé",
+    "Lina a un chien. *Il* la suit partout.|le chien|Lina",
+    "Le maître félicite Mia. *Elle* rougit.|Mia|le maître",
+    "La lune éclaire le lac. *Il* brille.|le lac|la lune",
+    "Nino porte sa sœur. *Elle* a mal au pied.|sa sœur|Nino",
+    "L’ogre suit la fillette. *Il* a très faim.|l’ogre|la fillette",
+    "Papa réveille Léa. *Elle* bâille.|Léa|Papa",
+    "La pluie abîme le livre. *Il* est mouillé.|le livre|la pluie",
+    "Le vent pousse la barque. *Elle* s’éloigne.|la barque|le vent",
+    "Hugo invite Zoé. *Il* a préparé des crêpes.|Hugo|Zoé"
+   ]
+  },
+  {
+   "description": "2 personnages du même genre",
+   "generateur": "choix",
+   "questions": [
+    "Tom aide Hugo, car *il* est blessé.|Hugo|Tom",
+    "Mia prête son pull à Zoé, car *elle* a froid.|Zoé|Mia",
+    "Le chat guette le rat. *Il* sort ses griffes.|le chat|le rat",
+    "Papa porte Léo, car *il* dort déjà.|Léo|Papa",
+    "Léa console Nina, car *elle* pleure.|Nina|Léa",
+    "Le chien poursuit le lapin. *Il* se cache dans son terrier.|le lapin|le chien",
+    "La maîtresse gronde Zoé, car *elle* bavarde.|Zoé|la maîtresse",
+    "Max soigne son ami. *Il* lui met un pansement.|Max|son ami",
+    "Le loup suit l’agneau. *Il* hurle à la lune.|le loup|l’agneau",
+    "Maman couche Mia. *Elle* lui lit une histoire.|Maman|Mia"
+   ]
+  },
+  {
+   "description": "3 personnages, plusieurs pronoms",
+   "generateur": "choix",
+   "questions": [
+    "Léa et Nino vont chez Papi. Il ouvre la porte. *Elle* l’embrasse. Qui embrasse Papi ?|Léa|Nino|Papi",
+    "Léa et Nino vont chez Papi. *Il* leur prépare un goûter. Qui prépare le goûter ?|Papi|Nino|Léa",
+    "Le chat, la poule et le chien vivent ensemble. *Elle* pond chaque matin.|la poule|le chat|le chien",
+    "Zoé montre un nid à Tom et à son père. *Ils* s’approchent avec elle.|Tom et son père|Zoé|les oiseaux",
+    "La reine attend le roi et son page. *Il* porte la couronne sur un coussin, derrière le roi.|le page|le roi|la reine",
+    "Mia, Hugo et leur mère font des crêpes. *Elle* les fait sauter, car les enfants sont trop petits.|leur mère|Mia|Hugo",
+    "Le renard et l’ours suivent l’abeille. *Elle* les mène au miel.|l’abeille|l’ours|le renard",
+    "Papi, Léo et Lina jouent aux cartes. *Elle* gagne et les garçons applaudissent.|Lina|Papi|Léo"
+   ]
+  }
+ ]
+}

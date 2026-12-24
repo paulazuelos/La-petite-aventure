@@ -1,0 +1,36 @@
+{
+ "code": "LET-GS-2",
+ "archipel": "Lecture",
+ "branche": "Lettres",
+ "classe": "GS",
+ "rang": 5,
+ "notion": "Associer capitale, script et cursive",
+ "jeu": "Grande et petite lettre",
+ "interaction": "Choisir",
+ "consigne": "Trouve la même lettre, écrite autrement.",
+ "regle": "Une même lettre s’écrit de plusieurs façons : A, a et a en attaché.",
+ "astuce": "b et d se regardent : le ventre du b est à droite, celui du d à gauche.",
+ "paliers": [
+  {
+   "description": "Les voyelles",
+   "generateur": "majuscule-minuscule",
+   "reglages": {
+    "lettres": "AEIOU"
+   }
+  },
+  {
+   "description": "Lettres courantes en capitale et en script",
+   "generateur": "majuscule-minuscule",
+   "reglages": {
+    "lettres": "LRMNPTSDCB"
+   }
+  },
+  {
+   "description": "Toutes les lettres, cursive comprise",
+   "generateur": "majuscule-minuscule",
+   "reglages": {
+    "cursive": true
+   }
+  }
+ ]
+}

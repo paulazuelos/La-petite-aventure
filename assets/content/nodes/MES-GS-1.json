@@ -1,0 +1,47 @@
+{
+ "code": "MES-GS-1",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "GS",
+ "rang": 3,
+ "notion": "Ranger des objets par longueur ou par masse",
+ "jeu": "En rang par taille",
+ "interaction": "Ordonner",
+ "consigne": "Range du plus petit au plus grand.",
+ "regle": "On range du plus petit au plus grand.",
+ "astuce": "Trouve d’abord le plus petit, puis le plus petit de ceux qui restent.",
+ "paliers": [
+  {
+   "description": "3 longueurs",
+   "generateur": "ordre-longueurs",
+   "reglages": {
+    "nombre": 3
+   }
+  },
+  {
+   "description": "4 longueurs",
+   "generateur": "ordre-longueurs",
+   "reglages": {
+    "nombre": 4
+   }
+  },
+  {
+   "description": "4 masses, à l’aide de la balance",
+   "generateur": "ordre",
+   "reglages": {
+    "nombre": 4,
+    "consigne": "Range du plus léger au plus lourd."
+   },
+   "questions": [
+    "img:feuille|img:pomme|img:pasteque|img:velo",
+    "img:fourmi|img:souris|img:mouton|img:elephant",
+    "img:cerise|img:orange|img:melon|img:canape",
+    "img:papillon|img:poussin|img:chien|img:cheval",
+    "img:crayon|img:livre|img:chaise|img:voiture",
+    "img:fraise|img:pomme|img:ananas|img:lit",
+    "img:abeille|img:lapin|img:cochon|img:baleine",
+    "img:cle|img:marteau|img:velo|img:camion"
+   ]
+  }
+ ]
+}

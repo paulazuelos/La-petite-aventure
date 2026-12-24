@@ -1,0 +1,69 @@
+{
+ "code": "CON-CE2-2",
+ "archipel": "Langue",
+ "branche": "Conjugaison",
+ "classe": "CE2",
+ "rang": 5,
+ "notion": "Huit verbes irréguliers : futur et passé composé",
+ "jeu": "La machine à conjuguer",
+ "interaction": "Choisir",
+ "consigne": "Choisis la bonne forme du verbe.",
+ "regle": "Au futur, le début du verbe change : j’irai, je ferai, je verrai.",
+ "astuce": "La fin est toujours la même : -rai, -ras, -ra, -rons, -rez, -ront.",
+ "paliers": [
+  {
+   "description": "Futur : aller, faire, venir, dire",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "aller",
+     "faire",
+     "venir",
+     "dire"
+    ],
+    "temps": [
+     "futur",
+     "present"
+    ],
+    "fautes": true
+   }
+  },
+  {
+   "description": "Futur : voir, pouvoir, vouloir, prendre",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "voir",
+     "pouvoir",
+     "vouloir",
+     "prendre"
+    ],
+    "temps": [
+     "futur",
+     "imparfait"
+    ]
+   }
+  },
+  {
+   "description": "Passé composé des huit verbes",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "aller",
+     "faire",
+     "venir",
+     "dire",
+     "voir",
+     "pouvoir",
+     "vouloir",
+     "prendre"
+    ],
+    "temps": [
+     "passeCompose",
+     "imparfait"
+    ],
+    "fautes": true
+   }
+  }
+ ]
+}

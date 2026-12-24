@@ -1,0 +1,44 @@
+{
+ "code": "OPE-CM2-1",
+ "archipel": "Calcul",
+ "branche": "Opérations posées",
+ "classe": "CM2",
+ "rang": 7,
+ "notion": "Multiplier un décimal par un entier",
+ "jeu": "L’atelier des colonnes",
+ "interaction": "Colonnes",
+ "consigne": "Pose et calcule la multiplication.",
+ "regle": "On multiplie comme des entiers, puis on replace la virgule.",
+ "astuce": "Estime : 4,9 × 3 doit être proche de 15.",
+ "paliers": [
+  {
+   "description": "Une décimale par un chiffre",
+   "generateur": "multiplication-posee",
+   "reglages": {
+    "min": 21,
+    "max": 99,
+    "decimales": 1
+   }
+  },
+  {
+   "description": "Deux décimales par un chiffre",
+   "generateur": "multiplication-posee",
+   "reglages": {
+    "min": 211,
+    "max": 1999,
+    "decimales": 2
+   }
+  },
+  {
+   "description": "Par un nombre à deux chiffres",
+   "generateur": "multiplication-posee",
+   "reglages": {
+    "min": 211,
+    "max": 899,
+    "decimales": 2,
+    "facteur_min": 12,
+    "facteur_max": 38
+   }
+  }
+ ]
+}

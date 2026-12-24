@@ -1,0 +1,79 @@
+{
+ "code": "MOT-CP-3",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CP",
+ "rang": 6,
+ "notion": "Trouver une lettre muette, choisir an ou am",
+ "jeu": "La bonne graphie",
+ "interaction": "Choisir",
+ "consigne": "Quelle est la bonne écriture ?",
+ "regle": "Devant m, b et p, on écrit m : une jambe, une pompe.",
+ "astuce": "Mets le mot au féminin pour entendre la lettre muette : petit, petite.",
+ "paliers": [
+  {
+   "description": "Lettre muette au choix entre deux",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "cha_, comme chaton|t|s|d",
+    "gran_, comme grande|d|t|s",
+    "peti_, comme petite|t|s|d",
+    "un cham_, comme champêtre|p|b|t",
+    "for_, comme forte|t|d|s",
+    "bavar_, comme bavarde|d|t|s",
+    "gro_, comme grosse|s|t|d",
+    "lon_, comme longue|g|t|s",
+    "un toi_, comme toiture|t|s|d",
+    "un ran_, comme ranger|g|t|d",
+    "chau_, comme chaude|d|t|s",
+    "froi_, comme froide|d|t|s",
+    "un sau_, comme sauter|t|d|s"
+   ]
+  },
+  {
+   "description": "on ou om, an ou am",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "la j_be|am|an",
+    "un p_pier|om|on",
+    "la l_pe|am|an",
+    "un b_bon|on|om",
+    "un m_teau|an|am",
+    "le t_bour|am|an",
+    "la m_tagne|on|om",
+    "une tr_pette|om|on",
+    "un p_talon|an|am",
+    "la c_pagne|am|an",
+    "le s_bre couloir|om|on",
+    "un ch_teur|an|am"
+   ]
+  },
+  {
+   "description": "Lettres muettes et graphies mêlées",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "un cha_ et une souris|t|s|d",
+    "une l_pe allumée|am|an|on",
+    "un bra_ musclé|s|t|d",
+    "il fait froi_|d|t|s",
+    "une b_be qui explose|om|on|am",
+    "le cham_ de blé|p|b|t",
+    "un gran_ arbre|d|t|s",
+    "la m_tre en or|on|om|an",
+    "un tapi_ rouge|s|t|d",
+    "n_breux|om|on|an",
+    "la d_se|an|am|on",
+    "un ron_ dans l’eau|d|t|s"
+   ]
+  }
+ ]
+}

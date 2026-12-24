@@ -1,0 +1,63 @@
+{
+ "code": "DON-CM2-2",
+ "archipel": "Formes et mesures",
+ "branche": "Données et hasard",
+ "classe": "CM2",
+ "rang": 7,
+ "notion": "Exprimer une probabilité, « a chances sur b »",
+ "jeu": "Le sac de billes",
+ "interaction": "Choisir",
+ "consigne": "Combien de chances sur combien ?",
+ "regle": "Avec 2 billes rouges sur 5, on a 2 chances sur 5 de tirer une rouge.",
+ "astuce": "Le deuxième nombre est toujours le total.",
+ "paliers": [
+  {
+   "description": "Compter les issues",
+   "generateur": "choix",
+   "questions": [
+    "Je lance un dé. Combien de résultats possibles ?|6|3|12",
+    "Je lance une pièce. Combien de résultats possibles ?|2|1|4",
+    "Je lance deux pièces. Combien de résultats possibles ?|4|2|3",
+    "Je tire un jour de la semaine au hasard. Combien de résultats ?|7|5|12",
+    "Je tire une lettre du mot LUNDI. Combien de résultats ?|5|4|26",
+    "Je tire un mois au hasard. Combien de résultats ?|12|10|7",
+    "Un sac a 3 billes rouges et 5 bleues. Combien de billes peuvent sortir ?|8|2|15",
+    "Une roue a 10 cases. Combien de résultats possibles ?|10|5|20",
+    "Je tire une carte parmi 32. Combien de résultats ?|32|4|16",
+    "Je tire un chiffre au hasard, de 0 à 9. Combien de résultats ?|10|9|11"
+   ]
+  },
+  {
+   "description": "Écrire a chances sur b",
+   "generateur": "choix",
+   "questions": [
+    "Avec un dé, faire plus que 4|2 chances sur 6|4 chances sur 6|3 chances sur 6",
+    "Avec un dé, faire 6|1 chance sur 6|6 chances sur 6|1 chance sur 2",
+    "Avec un dé, faire un nombre pair|3 chances sur 6|2 chances sur 6|1 chance sur 6",
+    "Une rouge, dans un sac de 3 rouges et 7 bleues|3 chances sur 10|3 chances sur 7|7 chances sur 10",
+    "Une bleue, dans un sac de 1 rouge et 4 bleues|4 chances sur 5|1 chance sur 4|1 chance sur 5",
+    "Avec une pièce, faire pile|1 chance sur 2|2 chances sur 2|1 chance sur 4",
+    "Tirer le samedi ou le dimanche parmi 7 jours|2 chances sur 7|5 chances sur 7|2 chances sur 5",
+    "Avec un dé, faire moins que 3|2 chances sur 6|3 chances sur 6|1 chance sur 6",
+    "Une voyelle, dans le mot TABLE|2 chances sur 5|3 chances sur 5|2 chances sur 3",
+    "Une verte, dans un sac de 5 vertes et 5 jaunes|5 chances sur 10|5 chances sur 5|1 chance sur 10"
+   ]
+  },
+  {
+   "description": "Deux tirages, avec un tableau",
+   "generateur": "choix",
+   "questions": [
+    "Deux pièces : faire deux fois pile|1 chance sur 4|1 chance sur 2|2 chances sur 4",
+    "Deux pièces : faire un pile et un face|2 chances sur 4|1 chance sur 4|3 chances sur 4",
+    "Deux pièces : faire au moins un pile|3 chances sur 4|1 chance sur 4|2 chances sur 4",
+    "Deux dés : faire double 6|1 chance sur 36|1 chance sur 6|2 chances sur 12",
+    "Deux dés : faire 2 en tout|1 chance sur 36|2 chances sur 36|1 chance sur 12",
+    "Deux dés : faire 3 en tout|2 chances sur 36|1 chance sur 36|3 chances sur 36",
+    "Deux dés : faire deux nombres égaux|6 chances sur 36|1 chance sur 36|2 chances sur 36",
+    "Un dé et une pièce : faire 6 et pile|1 chance sur 12|1 chance sur 6|1 chance sur 8",
+    "Deux dés : faire 12 en tout|1 chance sur 36|2 chances sur 36|12 chances sur 36",
+    "Deux dés : combien de résultats possibles ?|36|12|18"
+   ]
+  }
+ ]
+}

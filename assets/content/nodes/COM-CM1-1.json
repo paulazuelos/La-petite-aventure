@@ -1,0 +1,102 @@
+{
+ "code": "COM-CM1-1",
+ "archipel": "Lecture",
+ "branche": "Comprendre",
+ "classe": "CM1",
+ "rang": 10,
+ "notion": "Comprendre un texte long et ses sous-entendus",
+ "jeu": "L’enquête du jour",
+ "interaction": "Texte",
+ "consigne": "Lis le texte, puis réponds.",
+ "regle": "Comprendre, c’est relier ce qui est écrit et ce qui est suggéré.",
+ "astuce": "Après chaque paragraphe, résume-le en une phrase dans ta tête.",
+ "paliers": [
+  {
+   "description": "Texte de 150 mots, réponses visibles",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Le marché de Saint-Loup a lieu chaque jeudi, sur la place de l’église. Dès six heures, les camions arrivent et les marchands montent leurs étals. Il y a toujours le fromager, monsieur Berthier, et sa cloche en cuivre. Quand un client achète plus de trois fromages, il la fait sonner. En face, les sœurs Lagarde vendent du miel de châtaignier et des bougies. Le poissonnier vient de la côte ; il part de chez lui à trois heures du matin. Vers midi, les prix baissent, car personne ne veut remporter sa marchandise. C’est l’heure que préfère Lucas. Il attend la fin avec son panier, et rentre souvent avec deux kilos de pêches pour le prix d’un. Sa mère dit qu’il fera un bon commerçant. Lui veut devenir apiculteur, comme les sœurs Lagarde. À une heure, les étals disparaissent, un camion lave les pavés, et la place redevient un terrain de jeu.",
+     "questions": [
+      "Quel jour a lieu le marché ?|le jeudi|le samedi|le dimanche",
+      "Quand le fromager fait-il sonner sa cloche ?|pour un achat de plus de trois fromages|à midi|à l’ouverture",
+      "À quelle heure part le poissonnier ?|à trois heures du matin|à six heures|à midi",
+      "Pourquoi les prix baissent-ils vers midi ?|les marchands veulent tout vendre|les produits sont abîmés|il y a trop de clients",
+      "Quel métier Lucas veut-il faire ?|apiculteur|commerçant|poissonnier"
+     ]
+    },
+    {
+     "texte": "Le désert du Sahara est le plus grand désert chaud du monde. Il s’étend sur une dizaine de pays d’Afrique. On l’imagine couvert de dunes, mais le sable n’en occupe qu’une petite partie : le reste est fait de cailloux et de montagnes. Le jour, il peut y faire plus de cinquante degrés ; la nuit, la température tombe parfois au-dessous de zéro. Les animaux se sont adaptés. Le fennec, un petit renard, a de très grandes oreilles qui l’aident à perdre de la chaleur. Le dromadaire peut rester plusieurs jours sans boire, puis avaler cent litres d’eau en quelques minutes. Sa bosse ne contient pas d’eau, mais de la graisse. Les hommes, eux, se regroupent dans les oasis, où l’eau permet de cultiver des palmiers. Il y a quelques milliers d’années, le Sahara était vert : des peintures sur les rochers montrent des girafes et des hippopotames.",
+     "questions": [
+      "De quoi le Sahara est-il surtout couvert ?|de cailloux et de montagnes|de dunes|de palmiers",
+      "À quoi servent les grandes oreilles du fennec ?|à perdre de la chaleur|à voler|à creuser",
+      "Que contient la bosse du dromadaire ?|de la graisse|de l’eau|du lait",
+      "Où les hommes se regroupent-ils ?|dans les oasis|dans les montagnes|sur les dunes",
+      "Qu’apprend-on grâce aux peintures ?|le Sahara était vert|les girafes savaient nager|le sable est récent"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 200 mots, un sous-entendu",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Quand la maîtresse demanda qui avait renversé la peinture, personne ne bougea. La flaque bleue s’étalait sous l’évier, sur le sol, jusqu’à la caisse des ballons. Au fond de la classe, Martin fixait ses chaussures. Une goutte bleue séchait sur le bout de la gauche. Sofia le vit. Elle ouvrit la bouche, puis la referma. La maîtresse attendit encore. « Très bien, dit-elle enfin. Je vais nettoyer. Vous pouvez sortir. » Les élèves se bousculèrent vers la cour. Il faisait beau, une partie de foot commençait déjà. Martin resta sur le seuil. Il voyait la maîtresse, à genoux, qui frottait le carrelage avec une éponge trop petite. Il regarda la cour, puis ses chaussures. Alors il posa son ballon, prit une serpillière et vint s’agenouiller à côté d’elle. « C’est moi », dit-il. Elle ne leva pas la tête, mais sa voix était douce : « Je sais. Merci d’être resté. » Quand ils eurent fini, la récréation était terminée. Martin n’avait pas joué. Il se sentait pourtant plus léger qu’en arrivant.",
+     "questions": [
+      "Quel indice montre que Martin est coupable ?|la goutte sur sa chaussure|son ballon|l’éponge",
+      "Pourquoi Martin fixe-t-il ses chaussures ?|il a honte|il les trouve belles|il a perdu un lacet",
+      "Pourquoi Sofia se tait-elle ?|elle ne veut pas dénoncer Martin|elle n’a rien vu|elle est coupable",
+      "La maîtresse savait-elle que c’était Martin ?|oui, elle le savait|non, elle est surprise|elle accuse Sofia",
+      "Pourquoi Martin se sent-il plus léger ?|il a dit la vérité|il a fait du sport|il a gagné la partie"
+     ]
+    },
+    {
+     "texte": "Le chat de madame Dubois s’appelait Moustache, et il ne sortait jamais. C’était du moins ce qu’elle croyait. Chaque matin, elle partait travailler à huit heures et le laissait endormi sur le radiateur. Chaque soir, à dix-huit heures, elle le retrouvait exactement au même endroit. « Quel paresseux ! » disait-elle en lui grattant le menton. Elle s’étonnait seulement de le voir grossir. Un samedi, elle alla acheter du poisson. Le poissonnier lui montra une photo, collée près de la caisse : « C’est Gustave, notre mascotte. Il vient tous les midis. » Madame Dubois mit ses lunettes. À la boulangerie, une ardoise annonçait : « Merci de ne plus donner de crème à Caramel. » Sur le dessin, Caramel avait une tache blanche sur l’œil gauche. En rentrant, madame Dubois trouva Moustache sur son radiateur. Il ouvrit un œil, le gauche, au milieu de sa tache blanche. « Alors, dit-elle, la journée fut longue, Gustave ? » Le chat bâilla, et sembla soudain très occupé à dormir.",
+     "questions": [
+      "Qui sont Gustave et Caramel ?|le même chat, Moustache|deux autres chats|les voisins",
+      "Pourquoi Moustache grossit-il ?|il mange chez les commerçants|il est malade|il dort trop",
+      "Quel détail permet de le reconnaître ?|la tache sur l’œil gauche|sa queue|son collier",
+      "Que croyait madame Dubois ?|que son chat ne sortait jamais|que son chat était perdu|que son chat aimait la crème",
+      "Pourquoi l’appelle-t-elle Gustave à la fin ?|elle a tout compris|elle s’est trompée|elle change son nom"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 250 mots, plusieurs sous-entendus",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "La montre de mon arrière-grand-père ne marche plus depuis longtemps. Elle est restée dans le tiroir du buffet, enveloppée dans un mouchoir. Mon père la sort une fois par an, le 8 mai, et la pose sur la table à côté de son assiette. Il ne dit rien. Nous non plus. Cette année, j’ai dix ans, et j’ai demandé pourquoi les aiguilles sont arrêtées sur onze heures vingt. Mon père a reposé sa fourchette. « C’était en juin 1944. Il conduisait un train. La nuit, il cachait des gens dans le wagon à charbon. Un matin, des soldats ont arrêté la machine en pleine campagne. Il a sauté, il a couru. Il est tombé dans une rivière. L’eau l’a sauvé : les chiens ont perdu sa trace. Mais elle a noyé la montre. » Mon petit frère a demandé pourquoi on ne la faisait pas réparer. Le bijoutier de la rue Haute l’avait proposé, une fois. Mon père a regardé les aiguilles. « Parce que tant qu’elle dit onze heures vingt, a-t-il répondu, il est encore en train de courir. » Personne n’a parlé pendant un moment. Puis ma sœur, qui a six ans et qui déteste les silences, a annoncé qu’elle voulait devenir conductrice de train. Mon père a ri. Je crois que ses yeux brillaient un peu. Avant de ranger la montre, il me l’a mise dans la main. Elle était froide et plus lourde que je ne l’imaginais. « L’année prochaine, c’est toi qui raconteras », m’a-t-il dit.",
+     "questions": [
+      "Pourquoi la montre s’est-elle arrêtée ?|elle est tombée dans l’eau|elle était trop vieille|le bijoutier l’a cassée",
+      "Que faisait l’arrière-grand-père pendant la guerre ?|il aidait des gens à fuir|il réparait des montres|il était soldat dans un avion",
+      "Pourquoi les chiens perdent-ils sa trace ?|l’eau efface son odeur|ils ont peur du train|il fait nuit",
+      "Pourquoi le père ne veut-il pas réparer la montre ?|elle garde le souvenir de sa fuite|cela coûte trop cher|il l’a perdue",
+      "Que signifie la dernière phrase du père ?|l’enfant est assez grand pour transmettre l’histoire|l’enfant sera puni|la montre sera vendue"
+     ]
+    },
+    {
+     "texte": "Le village de Haute-Combe n’avait plus d’école depuis quatre ans. Les huit enfants descendaient chaque matin à la ville, dans un minibus qui sentait le chien mouillé. Un soir de février, la neige bloqua la route. Le lendemain aussi, et le jour d’après. Au bout d’une semaine, les parents commencèrent à soupirer. C’est alors que monsieur Faure, l’ancien facteur, ouvrit la vieille salle de classe. Il alluma le poêle, balaya les feuilles mortes et écrivit au tableau : « Aujourd’hui : lire les nuages. » Le mardi, la boulangère vint expliquer les fractions avec des tartes. Il ne resta aucune preuve de la leçon. Le mercredi, madame Ruiz, qui avait quitté l’Espagne à quinze ans, apprit aux enfants une chanson et la raison pour laquelle elle pleurait en la chantant. Le jeudi, le berger montra comment compter cent brebis sans en oublier une. Quand le chasse-neige ouvrit enfin la route, le minibus klaxonna devant la mairie. Les enfants montèrent sans se presser. Le chauffeur s’étonna : « Vous n’êtes pas contents ? Deux semaines sans école ! » Les huit enfants se regardèrent. La plus petite haussa les épaules : « Mais on y était, nous, à l’école. » Au printemps, le maire reçut une lettre. Elle était signée de huit prénoms et demandait une chose simple : que la salle reste ouverte le mercredi, même sans neige.",
+     "questions": [
+      "Pourquoi les enfants ne vont-ils plus en ville ?|la neige bloque la route|le minibus est en panne|ils sont en vacances",
+      "« Il ne resta aucune preuve de la leçon. » Pourquoi ?|les tartes ont été mangées|le tableau a été effacé|la boulangère est partie",
+      "Pourquoi madame Ruiz pleure-t-elle en chantant ?|la chanson lui rappelle son pays|elle chante mal|elle a froid",
+      "Pourquoi les enfants montent-ils sans se presser ?|ils ont aimé cette école|ils sont fatigués|ils ont peur du chauffeur",
+      "Que demandent les enfants au maire ?|de garder la salle ouverte|plus de neige|un nouveau minibus"
+     ]
+    }
+   ]
+  }
+ ]
+}

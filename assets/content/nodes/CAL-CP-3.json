@@ -1,0 +1,43 @@
+{
+ "code": "CAL-CP-3",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CP",
+ "rang": 6,
+ "notion": "Ajouter ou retirer 1, 2 ou 10",
+ "jeu": "Calcul éclair",
+ "interaction": "Pavé",
+ "consigne": "Calcule.",
+ "regle": "Ajouter 10 change le chiffre des dizaines, pas celui des unités.",
+ "astuce": "Pour enlever 1 ou 2, recule sur le chemin des nombres.",
+ "paliers": [
+  {
+   "description": "1 de plus, 1 de moins",
+   "generateur": "probleme",
+   "questions": [
+    "1 de plus que {a}|a+1|a:10-98",
+    "1 de moins que {a}|a-1|a:11-99",
+    "1 de plus que {10*a+9}|10*a+10|a:1-8",
+    "1 de moins que {10*a}|10*a-1|a:2-9"
+   ]
+  },
+  {
+   "description": "2 de plus, 2 de moins",
+   "generateur": "probleme",
+   "questions": [
+    "2 de plus que {a}|a+2|a:10-97",
+    "2 de moins que {a}|a-2|a:12-99",
+    "2 de plus que {10*a+8}|10*a+10|a:1-8",
+    "2 de moins que {10*a+1}|10*a-1|a:2-9"
+   ]
+  },
+  {
+   "description": "10 de plus, 10 de moins",
+   "generateur": "probleme",
+   "questions": [
+    "10 de plus que {a}|a+10|a:3-89",
+    "10 de moins que {a}|a-10|a:12-99"
+   ]
+  }
+ ]
+}

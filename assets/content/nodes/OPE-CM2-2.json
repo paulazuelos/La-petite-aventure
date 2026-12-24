@@ -1,0 +1,43 @@
+{
+ "code": "OPE-CM2-2",
+ "archipel": "Calcul",
+ "branche": "Opérations posées",
+ "classe": "CM2",
+ "rang": 8,
+ "notion": "Poser une division décimale",
+ "jeu": "L’atelier des colonnes",
+ "interaction": "Colonnes",
+ "consigne": "Pose et calcule la division.",
+ "regle": "Quand on passe la virgule, on descend les dixièmes et on met la virgule au quotient.",
+ "astuce": "Ajoute un zéro après la virgule pour continuer à partager.",
+ "paliers": [
+  {
+   "description": "Quotient avec une décimale",
+   "generateur": "division-posee",
+   "reglages": {
+    "min": 11,
+    "max": 99,
+    "decimales": 1
+   }
+  },
+  {
+   "description": "Quotient avec deux décimales",
+   "generateur": "division-posee",
+   "reglages": {
+    "min": 11,
+    "max": 99,
+    "decimales": 2
+   }
+  },
+  {
+   "description": "Nombre décimal à diviser",
+   "generateur": "division-posee",
+   "reglages": {
+    "min": 101,
+    "max": 989,
+    "decimales": 1,
+    "decimales_dividende": 1
+   }
+  }
+ ]
+}

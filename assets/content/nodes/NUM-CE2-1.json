@@ -1,0 +1,43 @@
+{
+ "code": "NUM-CE2-1",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CE2",
+ "rang": 21,
+ "notion": "Lire et décomposer les nombres jusqu’à 10 000",
+ "jeu": "Numération",
+ "interaction": "Pavé",
+ "consigne": "Quel est le nombre ?",
+ "regle": "Dix centaines font un millier. 4 072, c’est 4 milliers, 7 dizaines et 2 unités.",
+ "astuce": "N’oublie pas le zéro quand une place est vide.",
+ "paliers": [
+  {
+   "description": "Jusqu’à 2 000",
+   "generateur": "probleme",
+   "questions": [
+    "1 millier, {b} centaines et {c} unités|1000+100*b+c|b:2-9,c:2-9",
+    "1 millier, {b} dizaines et {c} unités|1000+10*b+c|b:2-9,c:2-9",
+    "1 millier, {b} centaines et {c} dizaines|1000+100*b+10*c|b:2-9,c:2-9"
+   ]
+  },
+  {
+   "description": "Jusqu’à 10 000",
+   "generateur": "probleme",
+   "questions": [
+    "{1000*a} + {10*b} + {c}|1000*a+10*b+c|a:2-9,b:1-9,c:1-9",
+    "{1000*a} + {100*b} + {c}|1000*a+100*b+c|a:2-9,b:1-9,c:1-9",
+    "{1000*a} + {100*b} + {10*c}|1000*a+100*b+10*c|a:2-9,b:1-9,c:1-9",
+    "{1000*a} + {c}|1000*a+c|a:2-9,c:1-9"
+   ]
+  },
+  {
+   "description": "Nombre de centaines ou de dizaines",
+   "generateur": "probleme",
+   "questions": [
+    "Combien de centaines dans {100*a} ?|a|a:11-99|centaines",
+    "Combien de dizaines dans {10*a} ?|a|a:101-900|dizaines",
+    "{a} centaines, c’est combien ?|100*a|a:11-99"
+   ]
+  }
+ ]
+}

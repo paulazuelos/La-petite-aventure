@@ -1,0 +1,67 @@
+{
+ "code": "ACC-CM2-1",
+ "archipel": "Écriture",
+ "branche": "Accords",
+ "classe": "CM2",
+ "rang": 8,
+ "notion": "Accorder avec un sujet inversé, accorder l’attribut",
+ "jeu": "Accorde la phrase",
+ "interaction": "Choisir",
+ "consigne": "Accorde la phrase.",
+ "regle": "Même placé après le verbe, le sujet commande : au loin chantent les oiseaux.",
+ "astuce": "Remets la phrase dans l’ordre habituel.",
+ "paliers": [
+  {
+   "description": "Attribut du sujet",
+   "generateur": "choix",
+   "questions": [
+    "Ces filles sont _.|rapides|rapide",
+    "Ce film semble _.|long|longue|longs",
+    "Les rues deviennent _.|sombres|sombre",
+    "La soupe paraît _.|chaude|chaud|chaudes",
+    "Mes frères restent _.|calmes|calme",
+    "Cette histoire est _.|vraie|vrai|vraies",
+    "Les nuits sont _.|courtes|courts|courte",
+    "Les loups semblent _.|affamés|affamé|affamées",
+    "Ma cousine est _.|sportive|sportif|sportives",
+    "Les résultats sont _.|excellents|excellent|excellentes",
+    "La mer demeure _.|agitée|agité|agitées",
+    "Ses mains sont _.|glacées|glacés|glacée"
+   ]
+  },
+  {
+   "description": "Sujet inversé",
+   "generateur": "choix",
+   "questions": [
+    "Dans le ciel _ des oiseaux.|volent|vole",
+    "Sous le lit _ un chat.|dort|dorment",
+    "Au loin _ les cloches.|sonnent|sonne",
+    "Que _ tes parents ?|disent|dit",
+    "Dans la cour _ une balle.|roule|roulent",
+    "Sur la branche _ deux merles.|chantent|chante",
+    "Où _ les enfants ?|vont|va",
+    "Derrière la porte _ un bruit étrange.|résonne|résonnent",
+    "Ici _ mes grands-parents.|habitent|habite",
+    "Combien _ ces livres ?|coûtent|coûte",
+    "De la forêt _ un renard.|sort|sortent",
+    "Au fond du jardin _ de vieux arbres.|poussent|pousse"
+   ]
+  },
+  {
+   "description": "Sujet inversé et attribut mêlés",
+   "generateur": "choix",
+   "questions": [
+    "Où _ les clés _ ?|sont, perdues|est, perdues|sont, perdus",
+    "_ sont les nuits d’hiver.|Longues|Longs|Longue",
+    "Quelle _ cette _ histoire ?|est, belle|sont, belles|est, beau",
+    "_ étaient les rues du village.|Désertes|Déserts|Déserte",
+    "Que _ devenues tes promesses ?|sont|est|son",
+    "_ semblait la mer ce soir-là.|Calme|Calmes|Calmé",
+    "Dans l’ombre _ deux yeux _.|brillent, verts|brille, verts|brillent, verte",
+    "_ paraissent ces montagnes !|Hautes|Hauts|Haute",
+    "Sur le quai _ une foule _.|attend, joyeuse|attendent, joyeuses|attend, joyeux",
+    "_ sont tes amis !|Gentils|Gentil|Gentilles"
+   ]
+  }
+ ]
+}

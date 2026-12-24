@@ -1,0 +1,39 @@
+{
+ "code": "CAL-GS-1",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "GS",
+ "rang": 2,
+ "notion": "Décomposer les nombres jusqu’à 10",
+ "jeu": "Cache-cache",
+ "interaction": "Choisir",
+ "consigne": "Combien de poussins sont cachés ?",
+ "regle": "On peut fabriquer 10 de plusieurs façons : 5 et 5, 7 et 3.",
+ "astuce": "Tes dix doigts montrent tous les amis de 10.",
+ "paliers": [
+  {
+   "description": "Jusqu’à 5",
+   "generateur": "cache-cache",
+   "reglages": {
+    "min": 3,
+    "max": 5
+   }
+  },
+  {
+   "description": "Jusqu’à 7",
+   "generateur": "cache-cache",
+   "reglages": {
+    "min": 5,
+    "max": 7
+   }
+  },
+  {
+   "description": "Jusqu’à 10",
+   "generateur": "cache-cache",
+   "reglages": {
+    "min": 6,
+    "max": 10
+   }
+  }
+ ]
+}

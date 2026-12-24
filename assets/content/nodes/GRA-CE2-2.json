@@ -1,0 +1,72 @@
+{
+ "code": "GRA-CE2-2",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CE2",
+ "rang": 8,
+ "notion": "Trouver sujet, verbe et compléments",
+ "jeu": "La phrase découpée",
+ "interaction": "Texte",
+ "consigne": "Touche le groupe demandé.",
+ "regle": "Le sujet dit de qui on parle. Un complément de phrase peut se déplacer.",
+ "astuce": "Essaie de déplacer le groupe au début de la phrase.",
+ "paliers": [
+  {
+   "description": "Sujet et verbe",
+   "generateur": "texte",
+   "reglages": {
+    "tolerance": 0
+   },
+   "questions": [
+    "{Les enfants} jouent.|Touche le sujet.",
+    "Les enfants {jouent}.|Touche le verbe.",
+    "Ce soir {mes parents} sortent.|Touche le sujet.",
+    "Mon grand frère {travaille} beaucoup.|Touche le verbe.",
+    "{Le vent du nord} souffle.|Touche le sujet.",
+    "Le vent du nord {souffle}.|Touche le verbe.",
+    "{Toi et moi} partons demain.|Touche le sujet.",
+    "Les loups {hurlent} à la lune.|Touche le verbe.",
+    "{Une vieille dame} traverse la rue.|Touche le sujet.",
+    "Les coureurs {arrivent} au stade.|Touche le verbe."
+   ]
+  },
+  {
+   "description": "Avec un complément du verbe",
+   "generateur": "texte",
+   "reglages": {
+    "tolerance": 0
+   },
+   "questions": [
+    "Lina mange {une pomme}.|Touche le complément du verbe.",
+    "Le chat guette {la souris}.|Touche le complément du verbe.",
+    "Papa répare {mon vélo}.|Touche le complément du verbe.",
+    "Nous regardons {un film}.|Touche le complément du verbe.",
+    "Tom range {sa chambre}.|Touche le complément du verbe.",
+    "Les élèves écoutent {la maîtresse}.|Touche le complément du verbe.",
+    "Mia parle {à sa voisine}.|Touche le complément du verbe.",
+    "Le facteur apporte {une lettre}.|Touche le complément du verbe.",
+    "Vous aimez {les fraises}.|Touche le complément du verbe.",
+    "Le chien ronge {son os}.|Touche le complément du verbe."
+   ]
+  },
+  {
+   "description": "Avec un complément de phrase",
+   "generateur": "texte",
+   "reglages": {
+    "tolerance": 0
+   },
+   "questions": [
+    "{Le soir}, papa lit.|Touche le complément de phrase.",
+    "{Dans le jardin}, les enfants jouent.|Touche le complément de phrase.",
+    "Nous mangeons {à midi}.|Touche le complément de phrase.",
+    "{Chaque été}, mes cousins campent.|Touche le complément de phrase.",
+    "Un chat dort {sous la table}.|Touche le complément de phrase.",
+    "{Ce matin}, le bus est en retard.|Touche le complément de phrase.",
+    "Tom lit un livre {dans son lit}.|Touche le complément de phrase.",
+    "{En hiver}, la nuit tombe tôt.|Touche le complément de phrase.",
+    "Mia chante {sous la douche}.|Touche le complément de phrase.",
+    "{Hier}, nous avons vu un renard.|Touche le complément de phrase."
+   ]
+  }
+ ]
+}

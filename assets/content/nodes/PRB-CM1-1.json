@@ -1,0 +1,52 @@
+{
+ "code": "PRB-CM1-1",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "CM1",
+ "rang": 12,
+ "notion": "Problèmes en plusieurs étapes",
+ "jeu": "Problèmes",
+ "interaction": "Pavé",
+ "consigne": "Lis le problème, puis réponds.",
+ "regle": "On note le résultat de chaque étape avec une phrase courte.",
+ "astuce": "Relis la question à la fin : as-tu répondu à ce qu’on demande ?",
+ "paliers": [
+  {
+   "description": "Deux étapes",
+   "generateur": "probleme",
+   "questions": [
+    "{a} places à {b} €, payées avec 100 €. Combien rend-on ?|100-a*b|a:4-9,b:6-11|€",
+    "Une salle a {a} rangées de {b} sièges. {c} sont vides. Combien de spectateurs ?|a*b-c|a:12-20,b:10-15,c:15-60|spectateurs",
+    "Un cycliste fait {a} km par jour pendant {b} jours. Il lui en reste {c}. Quelle est la longueur du trajet ?|a*b+c|a:25-60,b:3-6,c:15-45|km",
+    "{a*b} photos sont rangées sur {b} pages. On ajoute {c} photos par page. Combien par page ?|a+c|a:4-9,b:6-9,c:1-3|photos",
+    "Un fermier remplit {a} boîtes de 12 œufs. Il en garde {c}. Combien d’œufs avait-il ?|12*a+c|a:8-20,c:2-11|œufs",
+    "On partage {a*b+c} € : {c} € pour un cadeau, le reste entre {b} amis. Combien chacun ?|a|a:5-15,b:3-8,c:10-30|€"
+   ]
+  },
+  {
+   "description": "Trois étapes",
+   "generateur": "probleme",
+   "questions": [
+    "{a} cahiers à 2 €, {b} stylos à 4 €, avec un budget de 40 €. Combien reste-t-il ?|40-2*a-4*b|a:3-6,b:2-5|€",
+    "Un libraire a {a} cartons de {b} livres. Il en vend {c}, puis en reçoit 50. Combien en a-t-il ?|a*b-c+50|a:5-9,b:20-30,c:35-90|livres",
+    "{a} adultes à 9 € et {b} enfants à 5 €. On paie avec 100 €. Combien rend-on ?|100-9*a-5*b|a:2-4,b:2-6|€",
+    "Une piscine reçoit {a} L par minute pendant {b} min, puis perd {c} L. Combien de litres ?|a*b-c|a:15-40,b:10-20,c:30-99|L",
+    "{a} paquets de {b} feutres partagés entre 6 enfants. Combien chacun ?|a*b/6|a:3-9,b:8-12|feutres"
+   ]
+  },
+  {
+   "description": "Trois étapes, nombres décimaux",
+   "generateur": "probleme",
+   "reglages": {
+    "decimal": true
+   },
+   "questions": [
+    "{a} kg de pommes à 4 € le kg et 1,20 € de sac, payés 20 €. Combien rend-on ?|20-4*a-1.2|a:3-9*0.5|€",
+    "{a} cahiers à {b} € et un stylo à 2,30 €. Combien paie-t-on ?|a*b+2.3|a:2-6,b:12-25*0.1|€",
+    "On paie {a} € et {b} € avec un billet de 20 €. Combien rend-on ?|20-a-b|a:21-89*0.1,b:15-75*0.1|€",
+    "Une corde de {a} m est coupée en 2 parts égales. On enlève 0,5 m à l’une. Combien mesure-t-elle ?|a/2-0.5|a:6-30|m",
+    "{a} L de jus versés dans des verres de 0,2 L. Combien de verres ?|a/0.2|a:2-10*0.5|verres"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "code": "PRB-CE1-1",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "CE1",
+ "rang": 7,
+ "notion": "Problèmes d’ajout, de retrait et de comparaison",
+ "jeu": "Problèmes",
+ "interaction": "Pavé",
+ "consigne": "Lis le problème, puis réponds.",
+ "regle": "Combien de plus ? On cherche l’écart entre deux nombres.",
+ "astuce": "De plus ne veut pas toujours dire addition : fais un schéma.",
+ "paliers": [
+  {
+   "description": "Ajout ou retrait",
+   "generateur": "probleme",
+   "questions": [
+    "Un bus a {a} voyageurs. {b} descendent. Combien en reste-t-il ?|a-b|a:25-60,b:11-24|voyageurs",
+    "Une école a {a} livres. Elle en reçoit {b}. Combien en a-t-elle ?|a+b|a:40-90,b:15-60|livres",
+    "Un fermier a {a} poules. Il en achète {b}. Combien en a-t-il ?|a+b|a:24-60,b:12-39|poules",
+    "Il y a {a} places. {b} sont prises. Combien sont libres ?|a-b|a:50-99,b:21-48|places",
+    "Lina a {a} timbres. Elle en donne {b}. Combien en garde-t-elle ?|a-b|a:40-90,b:12-38|timbres",
+    "Un train part avec {a} passagers. {b} montent. Combien sont-ils ?|a+b|a:45-99,b:12-48|passagers",
+    "Tom a parcouru {a} km. Il doit en faire {b} de plus. Combien en tout ?|a+b|a:25-70,b:12-29|km",
+    "Le boulanger a {a} pains. Il en vend {b}. Combien en reste-t-il ?|a-b|a:50-95,b:16-48|pains",
+    "Une boîte a {a} perles. On en ajoute {b}. Combien y en a-t-il ?|a+b|a:35-80,b:15-19|perles",
+    "{a} élèves mangent à la cantine. {b} sont en retard. Combien sont à l’heure ?|a-b|a:45-90,b:3-19|élèves"
+   ]
+  },
+  {
+   "description": "Comparaison : de plus, de moins",
+   "generateur": "probleme",
+   "questions": [
+    "Zoé a {a} billes. Max en a {b} de plus. Combien Max en a-t-il ?|a+b|a:15-50,b:4-19|billes",
+    "Léo a {a} cartes. Mia en a {b} de moins. Combien Mia en a-t-elle ?|a-b|a:25-60,b:4-19|cartes",
+    "Hugo a {a} €. Il a {b} € de plus que Lina. Combien a Lina ?|a-b|a:25-60,b:4-19|€",
+    "Une corde rouge mesure {a} cm. La bleue mesure {b} cm de moins. Combien mesure la bleue ?|a-b|a:40-90,b:5-25|cm",
+    "Tom pèse {a} kg. Sa sœur pèse {b} kg de moins. Combien pèse-t-elle ?|a-b|a:25-40,b:3-9|kg",
+    "Papi a {a} ans. Mamie a {b} ans de moins. Quel âge a Mamie ?|a-b|a:65-80,b:2-7|ans",
+    "Zoé a lu {a} pages. Elle en a lu {b} de moins que Tom. Combien Tom en a-t-il lu ?|a+b|a:25-60,b:4-19|pages",
+    "Un arbre mesure {a} m. L’autre mesure {b} m de plus. Combien mesure l’autre ?|a+b|a:8-25,b:3-12|m",
+    "La classe A a {a} élèves. La classe B en a {b} de moins. Combien a la classe B ?|a-b|a:24-30,b:2-6|élèves",
+    "Léa a {a} perles, soit {b} de plus qu’Inès. Combien en a Inès ?|a-b|a:30-70,b:5-19|perles"
+   ]
+  },
+  {
+   "description": "Deux étapes",
+   "generateur": "probleme",
+   "questions": [
+    "Tom a {a} €. Il achète un livre à {b} € et un jeu à {c} €. Combien lui reste-t-il ?|a-b-c|a:35-60,b:6-14,c:7-18|€",
+    "Un bus a {a} voyageurs. {b} descendent et {c} montent. Combien sont-ils ?|a-b+c|a:25-50,b:6-15,c:4-14|voyageurs",
+    "Mia a {a} images. Elle en gagne {b}, puis en perd {c}. Combien en a-t-elle ?|a+b-c|a:20-50,b:6-15,c:4-14|images",
+    "Il y a {a} poules noires, {b} blanches et {c} rousses. Combien de poules ?|a+b+c|a:11-25,b:7-18,c:5-14|poules",
+    "Le matin, on cueille {a} pommes, l’après-midi {b}. On en mange {c}. Combien en reste-t-il ?|a+b-c|a:20-45,b:12-30,c:4-12|pommes",
+    "Une corde de {a} m est coupée : {b} m, puis {c} m. Combien reste-t-il ?|a-b-c|a:35-60,b:8-14,c:6-15|m",
+    "Lina a {a} €. Mamie lui donne {b} €. Elle dépense {c} €. Combien a-t-elle ?|a+b-c|a:14-35,b:10-20,c:6-18|€",
+    "Le livre a {a} pages. Hugo en lit {b} lundi et {c} mardi. Combien lui en reste-t-il ?|a-b-c|a:45-80,b:11-19,c:8-20|pages"
+   ]
+  }
+ ]
+}

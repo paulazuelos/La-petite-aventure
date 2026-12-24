@@ -1,0 +1,36 @@
+{
+ "code": "TEM-CE1-2",
+ "archipel": "Formes et mesures",
+ "branche": "Temps",
+ "classe": "CE1",
+ "rang": 3,
+ "notion": "Calculer une durée simple",
+ "jeu": "Durées",
+ "interaction": "Horloge",
+ "consigne": "Combien de temps cela dure-t-il ?",
+ "regle": "Une heure dure 60 minutes, une demi-heure 30 minutes.",
+ "astuce": "Avance sur l’horloge et compte les tours.",
+ "paliers": [
+  {
+   "description": "Des heures entières",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "heures"
+   }
+  },
+  {
+   "description": "Une demi-heure",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "demi"
+   }
+  },
+  {
+   "description": "Un quart d’heure",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "quart"
+   }
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "code": "MES-PS-1",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "PS",
+ "rang": 1,
+ "notion": "Comparer des longueurs",
+ "jeu": "Le plus long serpent",
+ "interaction": "Choisir",
+ "consigne": "Touche le plus long serpent.",
+ "regle": "Pour comparer, on met les serpents au même départ.",
+ "astuce": "Regarde quel bout dépasse.",
+ "paliers": [
+  {
+   "description": "2 serpents très différents",
+   "generateur": "longueurs",
+   "reglages": {
+    "nombre": 2,
+    "ecart": 45
+   }
+  },
+  {
+   "description": "2 serpents proches",
+   "generateur": "longueurs",
+   "reglages": {
+    "nombre": 2,
+    "ecart": 20
+   }
+  },
+  {
+   "description": "3 serpents",
+   "generateur": "longueurs",
+   "reglages": {
+    "nombre": 3,
+    "ecart": 20
+   }
+  }
+ ]
+}

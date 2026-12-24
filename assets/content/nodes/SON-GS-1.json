@@ -1,0 +1,59 @@
+{
+ "code": "SON-GS-1",
+ "archipel": "Lecture",
+ "branche": "Sons",
+ "classe": "GS",
+ "rang": 7,
+ "notion": "Entendre un phonème dans un mot",
+ "jeu": "J’entends le son",
+ "interaction": "Choisir",
+ "consigne": "Entends-tu ce son dans le mot ?",
+ "regle": "Un son se cache dans le mot. J’entends « ou » dans loup et dans mouton.",
+ "astuce": "Dis le mot en étirant le son que tu cherches.",
+ "paliers": [
+  {
+   "description": "Voyelles a, i, o, u",
+   "generateur": "entendre-son",
+   "reglages": {
+    "sons": [
+     "a",
+     "i",
+     "o",
+     "u"
+    ]
+   }
+  },
+  {
+   "description": "Sons é, ou, on, an, in",
+   "generateur": "entendre-son",
+   "reglages": {
+    "sons": [
+     "é",
+     "ou",
+     "on",
+     "an",
+     "in"
+    ]
+   }
+  },
+  {
+   "description": "Consonnes f, s, ch, r, m, p, etc.",
+   "generateur": "entendre-son",
+   "reglages": {
+    "sons": [
+     "f",
+     "s",
+     "ch",
+     "r",
+     "m",
+     "p",
+     "v",
+     "l",
+     "t",
+     "k"
+    ],
+    "piege": true
+   }
+  }
+ ]
+}

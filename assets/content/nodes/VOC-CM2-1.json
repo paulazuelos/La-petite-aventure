@@ -1,0 +1,65 @@
+{
+ "code": "VOC-CM2-1",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CM2",
+ "rang": 21,
+ "notion": "Comprendre un mot par le contexte et sa formation",
+ "jeu": "Le labo des mots",
+ "interaction": "Glisser",
+ "consigne": "Trouve le sens du mot souligné.",
+ "regle": "Les mots autour d’un mot inconnu donnent des indices sur son sens.",
+ "astuce": "Propose un mot que tu connais, puis vérifie qu’il convient.",
+ "paliers": [
+  {
+   "description": "Contexte clair",
+   "generateur": "pieces-de-mot",
+   "questions": [
+    "Affamé, il *dévora* le pain.|mangea vite|jeta au loin,coupa finement",
+    "Épuisée, elle *s’affala* sur le lit.|se laissa tomber|se cacha,sauta",
+    "La brume était si dense qu’on ne *distinguait* rien.|voyait|entendait,touchait",
+    "Il *dissimula* la lettre dans un tiroir.|cacha|lut,déchira",
+    "Le vent *redoubla*, les volets claquaient.|devint plus fort|s’arrêta,devint chaud",
+    "Il *acquiesça* d’un signe de tête.|dit oui|dit non,se moqua",
+    "Elle resta *muette* de surprise.|sans parler|debout,seule",
+    "La foule *acclama* le vainqueur.|applaudit|siffla,ignora",
+    "Le vieux pont *menaçait* de s’écrouler.|risquait|refusait,finissait"
+   ]
+  },
+  {
+   "description": "Contexte et préfixe",
+   "generateur": "pieces-de-mot",
+   "questions": [
+    "Un chemin *impraticable*|où l’on ne peut pas passer|très fréquenté,tout droit",
+    "Il a *préétabli* un plan.|fait à l’avance|oublié,volé",
+    "Une réponse *invraisemblable*|difficile à croire|très polie,exacte",
+    "Un pays *surpeuplé*|qui a trop d’habitants|désert,très riche",
+    "Un acte *irréfléchi*|fait sans penser|préparé longtemps,interdit",
+    "Un résultat *inespéré*|qu’on n’attendait plus|très mauvais,prévu",
+    "Il faut *désamorcer* la dispute.|calmer|commencer,raconter",
+    "Une faute *impardonnable*|qu’on ne peut pas excuser|très légère,souvent faite",
+    "Il *surestime* ses forces.|les croit trop grandes|les perd,les mesure"
+   ]
+  },
+  {
+   "description": "Contexte et racine grecque ou latine",
+   "generateur": "pieces-de-mot",
+   "reglages": {
+    "consigne": "Trouve le sens du mot, grâce à sa racine."
+   },
+   "questions": [
+    "un *hydravion*|un avion qui se pose sur l’eau|un avion sans pilote,un avion très rapide",
+    "la *biologie*|l’étude des êtres vivants|l’étude des étoiles,l’étude des mots",
+    "la *géographie*|l’étude de la Terre|l’étude du temps,l’étude des sons",
+    "un *chronomètre*|il mesure le temps|il mesure la chaleur,il mesure le poids",
+    "un *thermomètre*|il mesure la chaleur|il mesure le temps,il mesure la distance",
+    "un *télescope*|il montre ce qui est loin|il montre ce qui est petit,il enregistre les sons",
+    "un *aquarium*|un bac rempli d’eau|une cage à oiseaux,une serre",
+    "un *autographe*|une signature écrite soi-même|une photo,une voiture",
+    "une *biographie*|le récit d’une vie|une carte,une recette",
+    "un *polygone*|une figure à plusieurs côtés|un cercle,un nombre",
+    "un *microphone*|il capte les sons|il mesure l’eau,il montre les étoiles"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "code": "CAL-CE1-4",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CE1",
+ "rang": 11,
+ "notion": "Multiplier un nombre de 11 à 19 par un chiffre",
+ "jeu": "Le rectangle découpé",
+ "interaction": "Pavé",
+ "consigne": "Découpe le rectangle, puis calcule.",
+ "regle": "13 × 4, c’est 10 × 4 et 3 × 4 : 40 + 12 = 52.",
+ "astuce": "Découpe le nombre en 10 et quelque chose.",
+ "paliers": [
+  {
+   "description": "12 et 15 multipliés par 2 ou 3",
+   "generateur": "rectangle",
+   "reglages": {
+    "valeurs": [
+     12,
+     15,
+     13,
+     14
+    ],
+    "facteur_min": 2,
+    "facteur_max": 3
+   }
+  },
+  {
+   "description": "11 à 15 multipliés par 4 ou 5",
+   "generateur": "rectangle",
+   "reglages": {
+    "min": 11,
+    "max": 15,
+    "facteur_min": 4,
+    "facteur_max": 5
+   }
+  },
+  {
+   "description": "11 à 19 multipliés jusqu’à 9",
+   "generateur": "rectangle",
+   "reglages": {
+    "min": 11,
+    "max": 19,
+    "facteur_min": 3,
+    "facteur_max": 9,
+    "sans_etapes": true
+   }
+  }
+ ]
+}

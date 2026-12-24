@@ -1,0 +1,36 @@
+{
+ "code": "GEO-PS-2",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "PS",
+ "rang": 2,
+ "notion": "Reproduire un assemblage de 4 pièces",
+ "jeu": "Le puzzle de formes",
+ "interaction": "Glisser",
+ "consigne": "Refais le même assemblage.",
+ "regle": "On place chaque pièce comme sur le modèle.",
+ "astuce": "Commence par la plus grande pièce.",
+ "paliers": [
+  {
+   "description": "2 pièces",
+   "generateur": "puzzle",
+   "reglages": {
+    "pieces": 2
+   }
+  },
+  {
+   "description": "3 pièces",
+   "generateur": "puzzle",
+   "reglages": {
+    "pieces": 3
+   }
+  },
+  {
+   "description": "4 pièces",
+   "generateur": "puzzle",
+   "reglages": {
+    "pieces": 4
+   }
+  }
+ ]
+}

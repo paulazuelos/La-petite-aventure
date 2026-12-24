@@ -1,0 +1,48 @@
+{
+ "code": "GEO-MS-1",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "MS",
+ "rang": 3,
+ "notion": "Reconnaître les solides et les formes simples",
+ "jeu": "La boîte à formes",
+ "interaction": "Glisser",
+ "consigne": "Range chaque forme dans sa boîte.",
+ "regle": "Le rectangle a deux côtés longs et deux côtés courts.",
+ "astuce": "Compte les côtés en suivant le bord avec ton doigt.",
+ "paliers": [
+  {
+   "description": "Carré, rond, triangle",
+   "generateur": "tri-formes",
+   "reglages": {
+    "formes": [
+     "disque",
+     "carre",
+     "triangle"
+    ]
+   }
+  },
+  {
+   "description": "Avec le rectangle",
+   "generateur": "tri-formes",
+   "reglages": {
+    "formes": [
+     "rectangle",
+     "disque",
+     "triangle"
+    ]
+   }
+  },
+  {
+   "description": "Cube, boule et cylindre",
+   "generateur": "tri-formes",
+   "reglages": {
+    "formes": [
+     "cube",
+     "boule",
+     "cylindre"
+    ]
+   }
+  }
+ ]
+}

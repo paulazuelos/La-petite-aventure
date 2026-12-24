@@ -1,0 +1,34 @@
+{
+ "code": "LET-MS-1",
+ "archipel": "Lecture",
+ "branche": "Lettres",
+ "classe": "MS",
+ "rang": 2,
+ "notion": "Nommer les lettres capitales",
+ "jeu": "Trouve la lettre",
+ "interaction": "Choisir",
+ "consigne": "Touche la lettre que tu entends.",
+ "regle": "Chaque lettre a une forme et un nom.",
+ "astuce": "Trace la lettre en l’air avec ton doigt.",
+ "paliers": [
+  {
+   "description": "Les voyelles",
+   "generateur": "lettre",
+   "reglages": {
+    "lettres": "AEIOU"
+   }
+  },
+  {
+   "description": "Toutes les lettres, 3 choix",
+   "generateur": "lettre"
+  },
+  {
+   "description": "Toutes les lettres, 4 choix",
+   "generateur": "lettre",
+   "reglages": {
+    "choix": 4,
+    "piege": true
+   }
+  }
+ ]
+}

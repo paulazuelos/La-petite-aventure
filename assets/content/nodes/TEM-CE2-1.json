@@ -1,0 +1,37 @@
+{
+ "code": "TEM-CE2-1",
+ "archipel": "Formes et mesures",
+ "branche": "Temps",
+ "classe": "CE2",
+ "rang": 5,
+ "notion": "Lire l’heure à la minute près",
+ "jeu": "Lire l’heure",
+ "interaction": "Horloge",
+ "consigne": "Quelle heure est-il ?",
+ "regle": "Chaque chiffre de l’horloge vaut 5 minutes pour la grande aiguille.",
+ "astuce": "Utilise la table de 5, puis ajoute les petits traits.",
+ "paliers": [
+  {
+   "description": "De 5 en 5 minutes",
+   "generateur": "placer-heure",
+   "reglages": {
+    "pas": 5
+   }
+  },
+  {
+   "description": "À la minute près",
+   "generateur": "lire-heure",
+   "reglages": {
+    "pas": 1
+   }
+  },
+  {
+   "description": "Heures de l’après-midi",
+   "generateur": "lire-heure",
+   "reglages": {
+    "pas": 5,
+    "apres_midi": true
+   }
+  }
+ ]
+}

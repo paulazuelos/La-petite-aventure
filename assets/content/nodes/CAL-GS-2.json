@@ -1,0 +1,40 @@
+{
+ "code": "CAL-GS-2",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "GS",
+ "rang": 3,
+ "notion": "Utiliser les doubles",
+ "jeu": "Les ailes de la coccinelle",
+ "interaction": "Choisir",
+ "consigne": "Combien de points en tout sur les ailes ?",
+ "regle": "Le double, c’est deux fois le même nombre.",
+ "astuce": "Imagine les deux ailes de la coccinelle.",
+ "paliers": [
+  {
+   "description": "1 + 1 à 3 + 3",
+   "generateur": "ailes",
+   "reglages": {
+    "min": 1,
+    "max": 3
+   }
+  },
+  {
+   "description": "4 + 4 et 5 + 5",
+   "generateur": "ailes",
+   "reglages": {
+    "min": 2,
+    "max": 5
+   }
+  },
+  {
+   "description": "Trouver le nombre qu’on a doublé",
+   "generateur": "ailes",
+   "reglages": {
+    "min": 1,
+    "max": 5,
+    "moitie": true
+   }
+  }
+ ]
+}

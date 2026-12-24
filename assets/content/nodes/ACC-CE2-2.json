@@ -1,0 +1,69 @@
+{
+ "code": "ACC-CE2-2",
+ "archipel": "Écriture",
+ "branche": "Accords",
+ "classe": "CE2",
+ "rang": 5,
+ "notion": "Accorder le verbe avec son sujet",
+ "jeu": "Accorde la phrase",
+ "interaction": "Choisir",
+ "consigne": "Accorde le verbe avec son sujet.",
+ "regle": "C’est le sujet qui décide de la terminaison : les amis de Tom arrivent.",
+ "astuce": "Remplace le sujet par il ou ils pour vérifier.",
+ "paliers": [
+  {
+   "description": "Sujet juste devant le verbe",
+   "generateur": "choix",
+   "questions": [
+    "Les oiseaux _.|chantent|chante",
+    "Le vent _.|souffle|soufflent",
+    "Les poules _.|picorent|picore",
+    "La cloche _.|sonne|sonnent",
+    "Les feuilles _.|tombent|tombe",
+    "Mes frères _.|rient|rit",
+    "Le bébé _.|dort|dorment",
+    "Les avions _.|décollent|décolle",
+    "Ma tante _.|arrive|arrivent",
+    "Les nuages _.|passent|passe",
+    "Les lions _.|rugissent|rugit",
+    "Le lac _.|gèle|gèlent"
+   ]
+  },
+  {
+   "description": "Sujet long",
+   "generateur": "choix",
+   "questions": [
+    "Les élèves de la classe _.|écoutent|écoute",
+    "Le petit chat noir _.|miaule|miaulent",
+    "Mon frère et ma sœur _.|jouent|joue",
+    "La grande porte rouge _.|grince|grincent",
+    "Tous mes amis _.|viennent|vient",
+    "Une énorme vague bleue _.|arrive|arrivent",
+    "Le lion et le tigre _.|rugissent|rugit",
+    "Les vieux arbres du parc _.|poussent|pousse",
+    "Papi, Mamie et Léo _.|mangent|mange",
+    "Chaque élève _.|lit|lisent",
+    "Mes nouvelles chaussures _.|brillent|brille",
+    "Le gros camion vert _.|freine|freinent"
+   ]
+  },
+  {
+   "description": "Mot placé entre le sujet et le verbe",
+   "generateur": "choix",
+   "questions": [
+    "Le chien des voisins _.|aboie|aboient",
+    "Les pages du livre _.|tournent|tourne",
+    "La mère des chatons _.|dort|dorment",
+    "Les roues de la voiture _.|tournent|tourne",
+    "Le bruit des vagues me _.|berce|bercent",
+    "Les amis de mon frère _.|arrivent|arrive",
+    "La boîte de crayons _.|tombe|tombent",
+    "Les fleurs du jardin _.|poussent|pousse",
+    "Le toit des maisons _.|brille|brillent",
+    "Je les _.|regarde|regardent",
+    "Le directeur des écoles _.|parle|parlent",
+    "Les ailes du moulin _.|tournent|tourne"
+   ]
+  }
+ ]
+}

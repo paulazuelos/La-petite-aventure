@@ -1,0 +1,66 @@
+{
+ "code": "GRA-CM1-3",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CM1",
+ "rang": 13,
+ "notion": "Changer le type et la forme d’une phrase",
+ "jeu": "La phrase transformée",
+ "interaction": "Ordonner",
+ "consigne": "Transforme la phrase.",
+ "regle": "Il y a trois types de phrases : déclarative, interrogative et impérative.",
+ "astuce": "À l’impératif, le sujet disparaît : Viens !",
+ "paliers": [
+  {
+   "description": "Déclarative vers interrogative",
+   "generateur": "phrase",
+   "reglages": {
+    "consigne": "Transforme en question."
+   },
+   "questions": [
+    "Vous partez.>Partez/-vous ?=Est-ce que/vous/partez ?+pas",
+    "Tu aimes le chocolat.>Aimes/-tu/le chocolat ?=Est-ce que/tu/aimes/le chocolat ?+ne",
+    "Il fait beau.>Fait/-il/beau ?=Est-ce qu’/il/fait/beau ?+pas",
+    "Nous arrivons.>Arrivons/-nous ?=Est-ce que/nous/arrivons ?+ne",
+    "Elle a un frère.>A/-t-elle/un frère ?=Est-ce qu’/elle/a/un frère ?+pas",
+    "Ils habitent ici.>Habitent/-ils/ici ?=Est-ce qu’/ils/habitent/ici ?+ne",
+    "Vous savez nager.>Savez/-vous/nager ?=Est-ce que/vous/savez/nager ?+pas",
+    "Tu prends le bus.>Prends/-tu/le bus ?=Est-ce que/tu/prends/le bus ?+ne"
+   ]
+  },
+  {
+   "description": "Déclarative vers impérative",
+   "generateur": "phrase",
+   "reglages": {
+    "consigne": "Donne un ordre."
+   },
+   "questions": [
+    "Tu ranges ta chambre.>Range/ta chambre.+Ranges/tu",
+    "Tu manges ta soupe.>Mange/ta soupe.+Manges/tu",
+    "Vous fermez la porte.>Fermez/la porte.+Fermer/vous",
+    "Nous partons tout de suite.>Partons/tout de suite.+Partont/nous",
+    "Tu écoutes la consigne.>Écoute/la consigne.+Écoutes/tu",
+    "Tu finis ton travail.>Finis/ton travail.+Finit/tu",
+    "Vous venez avec moi.>Venez/avec moi.+Venir/vous",
+    "Tu regardes le ciel.>Regarde/le ciel.+Regardes/tu"
+   ]
+  },
+  {
+   "description": "Un type et la forme négative ensemble",
+   "generateur": "phrase",
+   "reglages": {
+    "consigne": "Question ou ordre, à la forme négative."
+   },
+   "questions": [
+    "Tu viens.>Ne/viens/-tu/pas ?+Est-ce/plus",
+    "Vous mangez.>Ne/mangez/-vous/pas ?+Est-ce/plus",
+    "Tu cours.>Ne/cours/pas !+tu/est-ce",
+    "Nous partons.>Ne/partons/pas !+nous/est-ce",
+    "Tu cries.>Ne/crie/pas !+cries/tu",
+    "Il pleut.>Ne/pleut/-il/pas ?+Est-ce/plus",
+    "Vous parlez.>Ne/parlez/pas !+vous/parler",
+    "Tu sautes.>Ne/saute/pas !+sautes/tu"
+   ]
+  }
+ ]
+}

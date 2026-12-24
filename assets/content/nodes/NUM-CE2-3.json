@@ -1,0 +1,38 @@
+{
+ "code": "NUM-CE2-3",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CE2",
+ "rang": 23,
+ "notion": "Encadrer et arrondir",
+ "jeu": "Arrondir",
+ "interaction": "Pavé",
+ "consigne": "Arrondis le nombre.",
+ "regle": "Arrondir 47 à la dizaine, c’est choisir 50, la dizaine la plus proche.",
+ "astuce": "Regarde le chiffre juste à droite : 5 ou plus, on monte.",
+ "paliers": [
+  {
+   "description": "À la dizaine",
+   "generateur": "probleme",
+   "questions": [
+    "Arrondis à la dizaine : {a}|a+5-(a+5)%10|a:101-989||(a%10-5)*(a%10-5)&a%10"
+   ]
+  },
+  {
+   "description": "À la centaine",
+   "generateur": "probleme",
+   "questions": [
+    "Arrondis à la centaine : {a}|a+50-(a+50)%100|a:1010-9880||(a%100-50)*(a%100-50)&a%100"
+   ]
+  },
+  {
+   "description": "Au millier, et encadrer",
+   "generateur": "probleme",
+   "questions": [
+    "Arrondis au millier : {a}|a+500-(a+500)%1000|a:1010-9490||(a%1000-500)*(a%1000-500)&a%1000",
+    "Quel millier est juste avant {a} ?|a-a%1000|a:1010-9990||a%1000",
+    "Quel millier est juste après {a} ?|a-a%1000+1000|a:1010-8990||a%1000"
+   ]
+  }
+ ]
+}

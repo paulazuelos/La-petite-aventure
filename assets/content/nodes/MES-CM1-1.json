@@ -1,0 +1,78 @@
+{
+ "code": "MES-CM1-1",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "CM1",
+ "rang": 9,
+ "notion": "Convertir des longueurs, des masses et des contenances",
+ "jeu": "Convertir des mesures",
+ "interaction": "Relier",
+ "consigne": "Relie les mesures égales.",
+ "regle": "1 km = 1 000 m, 1 kg = 1 000 g, 1 L = 1 000 mL.",
+ "astuce": "Utilise un tableau, un chiffre par colonne.",
+ "paliers": [
+  {
+   "description": "Longueurs",
+   "generateur": "paires",
+   "reglages": {
+    "nombre": 4
+   },
+   "questions": [
+    "3,5 km=3 500 m",
+    "1,2 km=1 200 m",
+    "0,8 km=800 m",
+    "2 m=200 cm",
+    "4,5 m=450 cm",
+    "0,6 m=60 cm",
+    "7 cm=70 mm",
+    "1,5 cm=15 mm",
+    "35 dm=3,5 m",
+    "12 km=12 000 m",
+    "0,35 km=350 m",
+    "2,5 cm=25 mm"
+   ]
+  },
+  {
+   "description": "Masses et contenances",
+   "generateur": "paires",
+   "reglages": {
+    "nombre": 4
+   },
+   "questions": [
+    "250 g=0,25 kg",
+    "75 cL=0,75 L",
+    "1 500 g=1,5 kg",
+    "2 L=200 cL",
+    "50 cL=0,5 L",
+    "3 t=3 000 kg",
+    "400 g=0,4 kg",
+    "33 cL=0,33 L",
+    "2,5 kg=2 500 g",
+    "15 dL=1,5 L",
+    "100 g=0,1 kg",
+    "0,2 L=20 cL"
+   ]
+  },
+  {
+   "description": "Avec des nombres décimaux",
+   "generateur": "paires",
+   "reglages": {
+    "nombre": 4
+   },
+   "questions": [
+    "1,08 m=108 cm",
+    "1,8 m=180 cm",
+    "0,18 m=18 cm",
+    "10,8 m=1 080 cm",
+    "2,05 kg=2 050 g",
+    "2,5 kg=2 500 g",
+    "0,25 kg=250 g",
+    "3,07 L=307 cL",
+    "3,7 L=370 cL",
+    "0,37 L=37 cL",
+    "4,02 km=4 020 m",
+    "4,2 km=4 200 m"
+   ]
+  }
+ ]
+}

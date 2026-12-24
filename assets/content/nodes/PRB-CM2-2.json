@@ -1,0 +1,48 @@
+{
+ "code": "PRB-CM2-2",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "CM2",
+ "rang": 15,
+ "notion": "Résoudre un problème de proportionnalité",
+ "jeu": "La recette",
+ "interaction": "Pavé",
+ "consigne": "Trouve la bonne quantité.",
+ "regle": "Si je connais le prix de 2 et de 3 objets, j’ajoute pour trouver le prix de 5.",
+ "astuce": "Choisis le chemin le plus court entre les nombres donnés.",
+ "paliers": [
+  {
+   "description": "Multiplier les quantités",
+   "generateur": "probleme",
+   "questions": [
+    "{a} œufs pour 4 personnes. Combien pour 12 ?|3*a|a:3-9|œufs",
+    "{10*a} g de sucre pour 6. Combien pour 18 ?|30*a|a:12-30|g",
+    "{a} L de peinture pour {5*b} m². Combien de litres pour {20*b} m² ?|4*a|a:2-6,b:3-9|L",
+    "{a} billets coûtent {b} €. Combien coûtent {5*a} billets ?|5*b|a:2-4,b:9-30|€"
+   ]
+  },
+  {
+   "description": "Ajouter deux quantités connues",
+   "generateur": "probleme",
+   "reglages": {
+    "decimal": true
+   },
+   "questions": [
+    "2 kg coûtent {2*a} € et 3 kg coûtent {3*a} €. Combien coûtent 5 kg ?|5*a|a:4-15*0.5|€",
+    "4 cahiers coûtent {4*a} € et 6 cahiers coûtent {6*a} €. Combien coûtent 10 cahiers ?|10*a|a:3-9*0.5|€",
+    "En 3 h, on fait {3*a} km ; en 5 h, {5*a} km. Combien en 8 h ?|8*a|a:4-20|km",
+    "7 tickets coûtent {7*a} € et 2 tickets coûtent {2*a} €. Combien coûtent 5 tickets ?|5*a|a:2-9|€"
+   ]
+  },
+  {
+   "description": "Problème en deux étapes",
+   "generateur": "probleme",
+   "questions": [
+    "3 m de tissu coûtent {3*a} €. On en achète 5 m, puis {b} € de fil. Combien paie-t-on ?|5*a+b|a:4-12,b:5-15|€",
+    "4 places coûtent {4*a} €. On prend 6 places avec un billet de 100 €. Combien rend-on ?|100-6*a|a:5-14|€",
+    "2 kg de pêches coûtent {2*a} €. On en prend 3 kg et un melon à {b} €. Combien paie-t-on ?|3*a+b|a:2-6,b:2-4|€",
+    "5 paquets contiennent {5*a} biscuits. On en ouvre 3 et on mange {b} biscuits. Combien reste-t-il dans ces 3 paquets ?|3*a-b|a:8-16,b:4-15|biscuits"
+   ]
+  }
+ ]
+}

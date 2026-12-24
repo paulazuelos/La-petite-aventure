@@ -1,0 +1,33 @@
+{
+ "code": "MES-CE2-2",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "CE2",
+ "rang": 8,
+ "notion": "Trouver un périmètre",
+ "jeu": "Le tour du jardin",
+ "interaction": "Quadrillage",
+ "consigne": "Trouve le tour de la figure.",
+ "regle": "Le périmètre est la longueur du tour de la figure.",
+ "astuce": "Marque ton point de départ pour ne pas compter un côté deux fois.",
+ "paliers": [
+  {
+   "description": "Compter les côtés des cases",
+   "generateur": "tour"
+  },
+  {
+   "description": "Additionner les longueurs",
+   "generateur": "tour",
+   "reglages": {
+    "mode": "longueurs"
+   }
+  },
+  {
+   "description": "Trouver un côté manquant",
+   "generateur": "tour",
+   "reglages": {
+    "mode": "manquant"
+   }
+  }
+ ]
+}

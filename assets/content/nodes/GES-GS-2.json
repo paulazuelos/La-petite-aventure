@@ -1,0 +1,63 @@
+{
+ "code": "GES-GS-2",
+ "archipel": "Écriture",
+ "branche": "Geste",
+ "classe": "GS",
+ "rang": 5,
+ "notion": "Tracer tous les chiffres",
+ "jeu": "Trace les chiffres",
+ "interaction": "Tracer",
+ "consigne": "Trace le chiffre.",
+ "regle": "Un chiffre à l’envers ne se lit plus : le sens est important.",
+ "astuce": "Le 3 et le 2 commencent en haut à gauche.",
+ "paliers": [
+  {
+   "description": "1 à 5",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "couloir": 40
+   }
+  },
+  {
+   "description": "6 à 9 et 0",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "6",
+     "7",
+     "8",
+     "9",
+     "0"
+    ],
+    "couloir": 40
+   }
+  },
+  {
+   "description": "Tous les chiffres, sans modèle",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "couloir": 40,
+    "sans_modele": true
+   }
+  }
+ ]
+}

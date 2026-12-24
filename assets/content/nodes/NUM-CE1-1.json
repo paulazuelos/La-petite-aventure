@@ -1,0 +1,42 @@
+{
+ "code": "NUM-CE1-1",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CE1",
+ "rang": 18,
+ "notion": "Centaines, dizaines et unités jusqu’à 1 000",
+ "jeu": "Numération",
+ "interaction": "Pavé",
+ "consigne": "Quel est le nombre ?",
+ "regle": "Dix dizaines font une centaine. 352, c’est 3 centaines, 5 dizaines et 2 unités.",
+ "astuce": "Écris le nombre dans un tableau : centaines, dizaines, unités.",
+ "paliers": [
+  {
+   "description": "Jusqu’à 200",
+   "generateur": "blocs",
+   "reglages": {
+    "min": 101,
+    "max": 200
+   }
+  },
+  {
+   "description": "Jusqu’à 1 000",
+   "generateur": "probleme",
+   "questions": [
+    "{a} centaines et {b} unités|100*a+b|a:2-9,b:2-9",
+    "{a} centaines, {b} dizaines et {c} unités|100*a+10*b+c|a:2-9,b:2-9,c:2-9",
+    "{a} centaines et {b} dizaines|100*a+10*b|a:2-9,b:2-9",
+    "{100*a} + {10*b} + {c}|100*a+10*b+c|a:1-9,b:1-9,c:1-9"
+   ]
+  },
+  {
+   "description": "Combien de dizaines en tout",
+   "generateur": "probleme",
+   "questions": [
+    "Combien de dizaines dans {10*a} ?|a|a:11-99|dizaines",
+    "{a} dizaines, c’est combien ?|10*a|a:11-99",
+    "Combien de centaines dans {100*a} ?|a|a:2-9|centaines"
+   ]
+  }
+ ]
+}

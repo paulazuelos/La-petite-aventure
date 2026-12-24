@@ -1,0 +1,115 @@
+{
+ "code": "CON-CE1-2",
+ "archipel": "Langue",
+ "branche": "Conjugaison",
+ "classe": "CE1",
+ "rang": 3,
+ "notion": "Être, avoir et verbes en -er : futur et passé composé",
+ "jeu": "La machine à conjuguer",
+ "interaction": "Choisir",
+ "consigne": "Choisis la bonne forme du verbe.",
+ "regle": "Au futur, on garde jouer et on ajoute -ai, -as, -a : je jouerai.",
+ "astuce": "Dis demain ou hier devant la phrase.",
+ "paliers": [
+  {
+   "description": "Futur",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "chanter",
+     "jouer",
+     "parler",
+     "danser",
+     "marcher",
+     "regarder",
+     "écouter",
+     "aimer",
+     "trouver",
+     "donner",
+     "porter",
+     "fermer",
+     "laver",
+     "sauter",
+     "dessiner",
+     "aider",
+     "chercher",
+     "demander",
+     "habiter",
+     "tomber",
+     "crier",
+     "travailler",
+     "rêver",
+     "nager",
+     "cuisiner",
+     "visiter",
+     "garder",
+     "montrer",
+     "inviter",
+     "dîner"
+    ],
+    "temps": [
+     "futur"
+    ],
+    "reperes": true
+   }
+  },
+  {
+   "description": "Passé composé avec avoir",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "chanter",
+     "jouer",
+     "parler",
+     "danser",
+     "marcher",
+     "regarder",
+     "écouter",
+     "aimer",
+     "trouver",
+     "donner",
+     "porter",
+     "fermer",
+     "laver",
+     "sauter",
+     "dessiner",
+     "aider",
+     "chercher",
+     "demander",
+     "habiter",
+     "crier",
+     "travailler",
+     "rêver",
+     "nager",
+     "cuisiner",
+     "visiter",
+     "garder",
+     "montrer",
+     "inviter",
+     "dîner",
+     "manger",
+     "finir"
+    ],
+    "temps": [
+     "passeCompose"
+    ],
+    "reperes": true
+   }
+  },
+  {
+   "description": "Être et avoir, deux temps mélangés",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "être",
+     "avoir"
+    ],
+    "temps": [
+     "futur",
+     "present",
+     "passeCompose"
+    ]
+   }
+  }
+ ]
+}

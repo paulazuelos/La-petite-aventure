@@ -1,0 +1,53 @@
+{
+ "code": "MES-CE1-1",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "CE1",
+ "rang": 6,
+ "notion": "Utiliser mètre, centimètre, kilomètre, gramme et kilogramme",
+ "jeu": "Mesures",
+ "interaction": "Pavé",
+ "consigne": "Trouve le nombre ou l’unité.",
+ "regle": "1 m = 100 cm, 1 kg = 1 000 g, 1 km = 1 000 m.",
+ "astuce": "Kilo veut dire mille.",
+ "paliers": [
+  {
+   "description": "m et cm",
+   "generateur": "probleme",
+   "questions": [
+    "{a} m = _ cm|100*a|a:1-9|cm"
+   ]
+  },
+  {
+   "description": "kg et g",
+   "generateur": "probleme",
+   "questions": [
+    "{a} kg = _ g|1000*a|a:1-9|g"
+   ]
+  },
+  {
+   "description": "km et m, choisir l’unité",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "cm",
+     "m",
+     "km"
+    ],
+    "consigne": "Choisis la bonne unité."
+   },
+   "questions": [
+    "La longueur d’une route : 12 …|km|m|cm",
+    "La longueur d’une cour : 40 …|m|km|cm",
+    "La taille d’une gomme : 4 …|cm|m|km",
+    "La distance entre deux villes : 30 …|km|m|cm",
+    "La hauteur d’une tour : 50 …|m|km|cm",
+    "La longueur d’une allumette : 5 …|cm|m|km",
+    "Le tour du monde : 40 000 …|km|m|cm",
+    "La longueur d’un couloir : 15 …|m|cm|km",
+    "La longueur d’un stylo : 14 …|cm|m|km",
+    "Une longue randonnée : 18 …|km|cm|m"
+   ]
+  }
+ ]
+}

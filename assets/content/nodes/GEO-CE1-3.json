@@ -1,0 +1,30 @@
+{
+ "code": "GEO-CE1-3",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CE1",
+ "rang": 11,
+ "notion": "Reconnaître un angle droit",
+ "jeu": "L’équerre magique",
+ "interaction": "Choisir",
+ "consigne": "Y a-t-il un angle droit ?",
+ "regle": "Un angle droit est l’angle de l’équerre.",
+ "astuce": "Fais glisser l’équerre jusqu’à toucher les deux côtés.",
+ "paliers": [
+  {
+   "description": "Angle droit posé droit",
+   "generateur": "angle-droit"
+  },
+  {
+   "description": "Angle droit tourné",
+   "generateur": "angle-droit",
+   "reglages": {
+    "tourne": true
+   }
+  },
+  {
+   "description": "Compter les angles droits d’une figure",
+   "generateur": "angles-droits"
+  }
+ ]
+}

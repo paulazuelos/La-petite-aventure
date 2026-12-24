@@ -1,0 +1,72 @@
+{
+ "code": "GRA-CE1-2",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CE1",
+ "rang": 5,
+ "notion": "Trouver le verbe et son sujet",
+ "jeu": "Attrape le verbe",
+ "interaction": "Texte",
+ "consigne": "Touche le mot demandé.",
+ "regle": "Le verbe est le mot qui change avec le temps : hier il jouait, demain il jouera.",
+ "astuce": "Dis la phrase avec demain : le mot qui change est le verbe.",
+ "paliers": [
+  {
+   "description": "Trouver le verbe",
+   "generateur": "texte",
+   "reglages": {
+    "tolerance": 0
+   },
+   "questions": [
+    "Le chien {aboie}.|Touche le verbe.",
+    "Ma sœur {chante} bien.|Touche le verbe.",
+    "Nous {mangeons} une pizza.|Touche le verbe.",
+    "Les oiseaux {volent} haut.|Touche le verbe.",
+    "Papa {répare} la voiture.|Touche le verbe.",
+    "Le bébé {pleure} fort.|Touche le verbe.",
+    "Tu {lis} un livre.|Touche le verbe.",
+    "La neige {tombe} doucement.|Touche le verbe.",
+    "Léo {court} dans le parc.|Touche le verbe.",
+    "Les élèves {écrivent} la date.|Touche le verbe."
+   ]
+  },
+  {
+   "description": "Trouver le sujet",
+   "generateur": "texte",
+   "reglages": {
+    "tolerance": 0
+   },
+   "questions": [
+    "{Le chien} aboie.|Touche le sujet.",
+    "{Ma petite sœur} chante.|Touche le sujet.",
+    "{Nous} mangeons une pizza.|Touche le sujet.",
+    "{Les oiseaux} volent haut.|Touche le sujet.",
+    "{Mon papa} répare la voiture.|Touche le sujet.",
+    "{Le vieux chat} dort au soleil.|Touche le sujet.",
+    "{Zoé} range son sac.|Touche le sujet.",
+    "{La maîtresse} raconte une histoire.|Touche le sujet.",
+    "{Les grands arbres} perdent leurs feuilles.|Touche le sujet.",
+    "{Elle} danse très bien.|Touche le sujet."
+   ]
+  },
+  {
+   "description": "Verbe et sujet, phrase longue",
+   "generateur": "texte",
+   "reglages": {
+    "tolerance": 0
+   },
+   "questions": [
+    "Ce matin, {ma petite sœur} chante.|Touche le sujet.",
+    "Ce matin, ma petite sœur {chante}.|Touche le verbe.",
+    "Dans la forêt, {un renard} cherche une poule.|Touche le sujet.",
+    "Dans la forêt, un renard {cherche} une poule.|Touche le verbe.",
+    "Le soir, {les chauves-souris} sortent du grenier.|Touche le sujet.",
+    "Le soir, les chauves-souris {sortent} du grenier.|Touche le verbe.",
+    "Après l’école, {mon ami Tom} joue au ballon.|Touche le sujet.",
+    "Après l’école, mon ami Tom {joue} au ballon.|Touche le verbe.",
+    "Demain, {les deux classes} visiteront le musée.|Touche le sujet.",
+    "Demain, les deux classes {visiteront} le musée.|Touche le verbe."
+   ]
+  }
+ ]
+}

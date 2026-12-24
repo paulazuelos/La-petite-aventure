@@ -1,0 +1,58 @@
+{
+ "code": "GEO-GS-1",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "GS",
+ "rang": 4,
+ "notion": "Nommer les formes et les solides",
+ "jeu": "La chasse aux formes",
+ "interaction": "Choisir",
+ "consigne": "Touche la forme que j’ai nommée.",
+ "regle": "Une forme garde son nom même si on la tourne.",
+ "astuce": "Compte les côtés, peu importe comment la forme est posée.",
+ "paliers": [
+  {
+   "description": "Formes simples",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "disque",
+     "carre",
+     "triangle",
+     "rectangle"
+    ]
+   }
+  },
+  {
+   "description": "Formes tournées",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "disque",
+     "carre",
+     "triangle",
+     "rectangle"
+    ],
+    "cibles": [
+     "carre",
+     "triangle",
+     "rectangle"
+    ],
+    "toujours_tourne": true
+   }
+  },
+  {
+   "description": "Solides : cube, boule, pavé, cylindre",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "cube",
+     "boule",
+     "pave",
+     "cylindre"
+    ],
+    "choix": 4
+   }
+  }
+ ]
+}

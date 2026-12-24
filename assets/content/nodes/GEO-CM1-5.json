@@ -1,0 +1,50 @@
+{
+ "code": "GEO-CM1-5",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CM1",
+ "rang": 19,
+ "notion": "Reconnaître les triangles particuliers et le cercle",
+ "jeu": "La chasse aux formes",
+ "interaction": "Choisir",
+ "consigne": "Touche la bonne figure.",
+ "regle": "Isocèle : deux côtés égaux. Équilatéral : trois côtés égaux.",
+ "astuce": "Le diamètre passe par le centre et mesure deux rayons.",
+ "paliers": [
+  {
+   "description": "Isocèle et équilatéral",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "isocele",
+     "equilateral",
+     "quelconque"
+    ],
+    "tourne": true
+   }
+  },
+  {
+   "description": "Avec le triangle rectangle",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "triangle-rectangle",
+     "rectangle-isocele",
+     "equilateral",
+     "quelconque",
+     "isocele"
+    ],
+    "cibles": [
+     "rectangle-isocele",
+     "triangle-rectangle",
+     "equilateral"
+    ],
+    "tourne": true
+   }
+  },
+  {
+   "description": "Cercle : centre, rayon, diamètre",
+   "generateur": "cercle"
+  }
+ ]
+}

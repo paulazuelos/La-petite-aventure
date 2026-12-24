@@ -1,0 +1,45 @@
+{
+ "code": "DON-CM1-1",
+ "archipel": "Formes et mesures",
+ "branche": "Données et hasard",
+ "classe": "CM1",
+ "rang": 4,
+ "notion": "Lire tableaux, diagrammes et courbes",
+ "jeu": "Les barres à lire",
+ "interaction": "Choisir",
+ "consigne": "Lis le document.",
+ "regle": "Une courbe montre comment une mesure change avec le temps.",
+ "astuce": "Lis d’abord ce qu’il y a sur chaque axe.",
+ "paliers": [
+  {
+   "description": "Tableau et barres",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "lire",
+     "maximum",
+     "ecart"
+    ],
+    "graduation": 5
+   }
+  },
+  {
+   "description": "Courbe : lire une valeur",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "courbe-lire"
+    ]
+   }
+  },
+  {
+   "description": "Courbe : trouver quand cela monte ou descend",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "courbe-sens"
+    ]
+   }
+  }
+ ]
+}

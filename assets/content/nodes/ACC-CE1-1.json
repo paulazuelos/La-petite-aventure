@@ -1,0 +1,69 @@
+{
+ "code": "ACC-CE1-1",
+ "archipel": "Écriture",
+ "branche": "Accords",
+ "classe": "CE1",
+ "rang": 2,
+ "notion": "Accorder le groupe nominal",
+ "jeu": "Accorde le groupe",
+ "interaction": "Choisir",
+ "consigne": "Accorde le groupe.",
+ "regle": "Le déterminant, le nom et l’adjectif s’accordent : les petites fleurs.",
+ "astuce": "Trouve le nom : c’est lui le chef du groupe.",
+ "paliers": [
+  {
+   "description": "Déterminant et nom",
+   "generateur": "choix",
+   "questions": [
+    "les _|fleurs|fleur",
+    "un _|jouet|jouets",
+    "des _|vélos|vélo",
+    "ma _|tortue|tortues",
+    "mes _|copains|copain",
+    "cette _|image|images",
+    "ces _|oiseaux|oiseau",
+    "son _|stylo|stylos",
+    "trois _|crayons|crayon",
+    "le _|camion|camions",
+    "tes _|chaussures|chaussure",
+    "une _|poire|poires"
+   ]
+  },
+  {
+   "description": "Déterminant, nom et adjectif au pluriel",
+   "generateur": "choix",
+   "questions": [
+    "des ballons _|rouges|rouge",
+    "un livre _|ouvert|ouverts",
+    "les murs _|blancs|blanc",
+    "des garçons _|polis|poli",
+    "le chat _|gris|grise",
+    "des sacs _|lourds|lourd",
+    "les pantalons _|noirs|noir",
+    "un arbre _|haut|hauts",
+    "des chiens _|méchants|méchant",
+    "les feux _|verts|vert",
+    "mes cheveux _|courts|court",
+    "des jours _|froids|froid"
+   ]
+  },
+  {
+   "description": "Féminin et pluriel ensemble",
+   "generateur": "choix",
+   "questions": [
+    "des robes _|vertes|verts|verte",
+    "une fille _|contente|content|contentes",
+    "des garçons _|grands|grandes|grand",
+    "les portes _|ouvertes|ouverts|ouverte",
+    "une jupe _|noire|noir|noires",
+    "des pommes _|mûres|mûrs|mûre",
+    "les petits chats _|noirs|noires|noir",
+    "des histoires _|amusantes|amusants|amusante",
+    "la nuit _|froide|froid|froides",
+    "des dents _|blanches|blancs|blanche",
+    "un manteau _|chaud|chaude|chauds",
+    "les vaches _|brunes|bruns|brune"
+   ]
+  }
+ ]
+}

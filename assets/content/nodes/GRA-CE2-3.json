@@ -1,0 +1,57 @@
+{
+ "code": "GRA-CE2-3",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CE2",
+ "rang": 9,
+ "notion": "Mettre une phrase à la forme négative",
+ "jeu": "La phrase transformée",
+ "interaction": "Ordonner",
+ "consigne": "Mets la phrase à la forme négative.",
+ "regle": "La négation entoure le verbe conjugué : je ne mange plus.",
+ "astuce": "N’oublie pas le ne, même si on ne l’entend pas toujours.",
+ "paliers": [
+  {
+   "description": "ne et pas",
+   "generateur": "phrase",
+   "questions": [
+    "Il mange.>Il/ne/mange/pas.+n’/plus",
+    "Tu cours.>Tu/ne/cours/pas.+n’/jamais",
+    "Nous chantons.>Nous/ne/chantons/pas.+n’/plus",
+    "Le chien dort.>Le chien/ne/dort/pas.+n’/jamais",
+    "Vous parlez.>Vous/ne/parlez/pas.+n’/plus",
+    "Mia joue dehors.>Mia/ne/joue/pas/dehors.+n’/plus",
+    "Je vois la mer.>Je/ne/vois/pas/la mer.+n’/jamais",
+    "Le train part.>Le train/ne/part/pas.+n’/plus"
+   ]
+  },
+  {
+   "description": "ne et jamais, ne et plus",
+   "generateur": "phrase",
+   "questions": [
+    "Elle court toujours.>Elle/ne/court/jamais.+n’/pas",
+    "Il pleut encore.>Il/ne/pleut/plus.+n’/jamais",
+    "Tu ris souvent.>Tu/ne/ris/jamais.+n’/plus",
+    "Le bébé pleure encore.>Le bébé/ne/pleure/plus.+n’/jamais",
+    "Nous mangeons toujours ici.>Nous/ne/mangeons/jamais/ici.+n’/plus",
+    "Je joue encore.>Je/ne/joue/plus.+n’/jamais",
+    "Papi ronfle encore.>Papi/ne/ronfle/plus.+n’/jamais",
+    "Ils crient toujours.>Ils/ne/crient/jamais.+n’/plus"
+   ]
+  },
+  {
+   "description": "Avec un pronom ou une voyelle : n’",
+   "generateur": "phrase",
+   "questions": [
+    "J’aime la pluie.>Je/n’/aime/pas/la pluie.+ne/jamais",
+    "Il a un vélo.>Il/n’/a/pas/de vélo.+ne/plus",
+    "Tu écoutes.>Tu/n’/écoutes/pas.+ne/jamais",
+    "Elle le voit.>Elle/ne/le/voit/pas.+n’/plus",
+    "Nous avons froid.>Nous/n’/avons/pas/froid.+ne/jamais",
+    "Je la connais.>Je/ne/la/connais/pas.+n’/jamais",
+    "Le chat est là.>Le chat/n’/est/pas/là.+ne/plus",
+    "Il ouvre la porte.>Il/n’/ouvre/pas/la porte.+ne/plus"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "code": "DEC-CE2-1",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "CE2",
+ "rang": 10,
+ "notion": "Lire avec fluidité, repère de 90 mots par minute",
+ "jeu": "La course du lecteur",
+ "interaction": "Texte",
+ "consigne": "Lis le texte, puis réponds aux questions.",
+ "regle": "La ponctuation te dit quand faire une pause.",
+ "astuce": "Prépare d’abord les mots difficiles, puis lis d’une traite.",
+ "paliers": [
+  {
+   "description": "Texte de 60 mots, 1 question",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Le renard avait volé un poulet à la ferme. Les chiens étaient sur sa trace. Il courut à travers champs, sauta le ruisseau et se glissa sous le pont. Là, dans l’ombre, il retint son souffle. Les chiens passèrent au-dessus de lui en aboyant. Leur bruit s’éloigna. Le renard attendit encore un peu, puis rentra chez lui sans se presser.",
+     "questions": [
+      "Où se cache le renard ?|sous le pont|dans un champ|à la ferme"
+     ]
+    },
+    {
+     "texte": "Chaque automne, les écureuils cachent des noisettes dans la terre. Ils préparent ainsi leurs réserves pour l’hiver. Mais ils ont mauvaise mémoire ! Ils oublient beaucoup de leurs cachettes. Au printemps, les noisettes oubliées germent et deviennent de petits arbres. Sans le savoir, les écureuils plantent donc des forêts.",
+     "questions": [
+      "Que deviennent les noisettes oubliées ?|de petits arbres|de la terre|des champignons"
+     ]
+    },
+    {
+     "texte": "Le train de nuit roulait depuis des heures. Dans la couchette du haut, Ana ne dormait pas. Elle regardait défiler les gares vides et les villages éteints. Vers cinq heures, le ciel devint rose. Alors elle vit enfin ce qu’elle attendait : une ligne bleue, immense, au bout des champs. La mer !",
+     "questions": [
+      "Qu’attendait Ana ?|de voir la mer|de voir une gare|de dormir"
+     ]
+    },
+    {
+     "texte": "Pour fabriquer du papier, on coupe d’abord du bois en petits copeaux. On les fait cuire dans l’eau pour obtenir une pâte. Cette pâte est étalée, pressée, puis séchée. On peut aussi utiliser de vieux papiers à la place du bois. C’est le recyclage : il permet d’économiser des arbres et de l’eau.",
+     "questions": [
+      "Que peut-on utiliser à la place du bois ?|de vieux papiers|du sable|du tissu neuf"
+     ]
+    },
+    {
+     "texte": "Dans la vieille horloge vivait une famille de souris. À midi, quand les douze coups sonnaient, tout tremblait. Les petites se bouchaient les oreilles. Un jour, l’horloge s’arrêta. Quel silence ! Mais au bout d’une semaine, les souris s’ennuyaient. Alors, le père grimpa dans les rouages et remit la chaîne en place.",
+     "questions": [
+      "Pourquoi le père répare-t-il l’horloge ?|les souris s’ennuyaient|il avait faim|un chat arrivait"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 75 mots, 2 questions",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Manon joue du violon depuis un an. Ses premières notes ressemblaient à des cris de chat, disait son frère. Elle a failli abandonner. Son professeur lui a donné un conseil : jouer dix minutes chaque jour, pas plus, mais sans jamais sauter un soir. Manon a suivi ce conseil tout l’hiver. Samedi, elle a joué une berceuse à la fête de l’école. À la fin, personne n’a parlé. Puis son frère s’est levé le premier pour applaudir.",
+     "questions": [
+      "Quel conseil le professeur a-t-il donné ?|jouer un peu chaque jour|jouer une heure le samedi|changer d’instrument",
+      "Qui a applaudi en premier ?|son frère|son professeur|la directrice"
+     ]
+    },
+    {
+     "texte": "Le manchot empereur vit au pôle Sud. C’est un oiseau, mais il ne vole pas. En revanche, il nage très bien. En plein hiver, la femelle pond un seul œuf, puis part pêcher en mer. C’est le mâle qui garde l’œuf au chaud, posé sur ses pattes, pendant deux mois. Pendant tout ce temps, il ne mange rien ! Pour avoir moins froid, les pères se serrent les uns contre les autres.",
+     "questions": [
+      "Qui garde l’œuf au chaud ?|le mâle|la femelle|les petits",
+      "Pourquoi les pères se serrent-ils ?|pour avoir moins froid|pour jouer|pour pêcher"
+     ]
+    },
+    {
+     "texte": "Le marchand de sable était en retard. Il avait crevé un pneu de son nuage. En bas, dans les maisons, les enfants ne dormaient pas. Certains sautaient sur leur lit, d’autres comptaient les moutons. Une petite fille eut une idée. Elle ouvrit sa fenêtre et chanta tout doucement. Sa chanson passa de maison en maison. Quand le marchand arriva enfin, tout le monde ronflait. Il rangea son sac et sourit.",
+     "questions": [
+      "Pourquoi le marchand était-il en retard ?|son nuage était en panne|il dormait|il avait perdu son sac",
+      "Qu’a fait la petite fille ?|elle a chanté|elle a crié|elle a compté les moutons"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 90 mots, 3 questions",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Au milieu de la mer se trouvait une île si petite qu’elle n’avait pas de nom. Une seule personne y habitait : Yann, le gardien du phare. Il parlait aux mouettes et élevait trois poules. Une fois par mois, un bateau lui apportait du pain, du café et des lettres. Un hiver, la mer fut si mauvaise que le bateau ne vint pas pendant six semaines. Yann mangea des œufs, des poissons et des pommes de terre. Quand le bateau revint, le capitaine demanda : « Tu as eu faim ? » Yann répondit : « Non, mais mes lettres m’ont manqué. »",
+     "questions": [
+      "Que faisait le bateau une fois par mois ?|il apportait du pain et des lettres|il emmenait Yann|il pêchait",
+      "Pourquoi le bateau n’est-il pas venu ?|la mer était mauvaise|le capitaine était malade|il était cassé",
+      "Qu’est-ce qui a manqué à Yann ?|ses lettres|le café|ses poules"
+     ]
+    },
+    {
+     "texte": "Le chocolat vient d’un arbre, le cacaoyer. Il pousse dans les pays chauds et humides. Ses fruits, les cabosses, ressemblent à de gros melons allongés. Ils poussent directement sur le tronc ! À l’intérieur se trouvent des graines : les fèves. On les laisse reposer plusieurs jours, puis on les fait sécher au soleil. Elles voyagent ensuite en bateau jusqu’aux usines. Là, elles sont grillées et broyées. On ajoute du sucre, et parfois du lait. Il y a trois mille ans, on buvait déjà du cacao, mais il était amer et épicé.",
+     "questions": [
+      "Où poussent les cabosses ?|sur le tronc|dans la terre|sur les feuilles",
+      "Que fait-on des fèves au soleil ?|on les fait sécher|on les fait cuire|on les sucre",
+      "Comment était le cacao autrefois ?|amer et épicé|très sucré|blanc"
+     ]
+    }
+   ]
+  }
+ ]
+}

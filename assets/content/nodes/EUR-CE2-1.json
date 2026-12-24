@@ -1,0 +1,45 @@
+{
+ "code": "EUR-CE2-1",
+ "archipel": "Formes et mesures",
+ "branche": "Monnaie",
+ "classe": "CE2",
+ "rang": 3,
+ "notion": "Calculer avec des prix à virgule",
+ "jeu": "Euros",
+ "interaction": "Pavé",
+ "consigne": "Calcule le prix.",
+ "regle": "3,50 €, c’est 3 euros et 50 centimes.",
+ "astuce": "Calcule les euros, puis les centimes, puis réunis-les.",
+ "paliers": [
+  {
+   "description": "Ajouter des euros",
+   "generateur": "probleme",
+   "questions": [
+    "{a} € + {b} €|a+b|a:6-49,b:6-49|€"
+   ]
+  },
+  {
+   "description": "Avec des centimes",
+   "generateur": "probleme",
+   "reglages": {
+    "decimal": true
+   },
+   "questions": [
+    "{a} € + {b} €|a+b|a:21-99*0.25,b:15-60*0.25|€",
+    "{a} € + {b} €|a+b|a:21-99*0.1,b:15-60*0.1|€"
+   ]
+  },
+  {
+   "description": "Soustraire, jusqu’à 100 €",
+   "generateur": "probleme",
+   "reglages": {
+    "decimal": true
+   },
+   "questions": [
+    "20 € − {a} €|20-a|a:21-189*0.1|€",
+    "{b} € − {a} €|b-a|a:21-89*0.1,b:15-90|€",
+    "{b} € − {a} €|b-a|a:21-60*0.5,b:31-99|€"
+   ]
+  }
+ ]
+}

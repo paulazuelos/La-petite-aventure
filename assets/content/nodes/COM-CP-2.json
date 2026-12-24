@@ -1,0 +1,62 @@
+{
+ "code": "COM-CP-2",
+ "archipel": "Lecture",
+ "branche": "Comprendre",
+ "classe": "CP",
+ "rang": 5,
+ "notion": "Relier un pronom au nom qu’il remplace",
+ "jeu": "Qui est « il » ?",
+ "interaction": "Choisir",
+ "consigne": "Qui est « il » ? Qui est « elle » ?",
+ "regle": "Il, elle, ils et elles remplacent un nom. Léa rit. Elle est contente : elle, c’est Léa.",
+ "astuce": "Remplace le petit mot par le nom : la phrase doit garder son sens.",
+ "paliers": [
+  {
+   "description": "il ou elle, 2 personnages",
+   "generateur": "choix",
+   "questions": [
+    "Léo et Mia jouent. *Elle* rit. Qui rit ?|Mia|Léo",
+    "Papa et Zoé cuisinent. *Il* goûte la soupe. Qui goûte ?|Papa|Zoé",
+    "Le roi parle à la reine. *Elle* écoute. Qui écoute ?|la reine|le roi",
+    "La poule voit le chien. *Il* aboie. Qui aboie ?|le chien|la poule",
+    "Tom suit Lina. *Elle* marche vite. Qui marche vite ?|Lina|Tom",
+    "Mamie appelle Hugo. *Il* arrive. Qui arrive ?|Hugo|Mamie",
+    "La vache regarde le train. *Il* siffle. Qui siffle ?|le train|la vache",
+    "Le loup voit la chèvre. *Elle* se sauve. Qui se sauve ?|la chèvre|le loup",
+    "Nina aide Papi. *Il* dit merci. Qui dit merci ?|Papi|Nina",
+    "Le maître parle à Zoé. *Elle* répond. Qui répond ?|Zoé|le maître"
+   ]
+  },
+  {
+   "description": "ils ou elles, 2 personnages",
+   "generateur": "choix",
+   "questions": [
+    "Les filles et Hugo courent. *Elles* gagnent. Qui gagne ?|les filles|Hugo",
+    "Mia et ses frères nagent. *Ils* plongent. Qui plonge ?|ses frères|Mia",
+    "Les poules et le coq mangent. *Il* chante. Qui chante ?|le coq|les poules",
+    "Le chat voit les souris. *Elles* se cachent. Qui se cache ?|les souris|le chat",
+    "La maîtresse parle aux garçons. *Ils* écoutent. Qui écoute ?|les garçons|la maîtresse",
+    "Papa lave les tasses. *Elles* brillent. Qui brille ?|les tasses|Papa",
+    "Les loups suivent la biche. *Elle* court. Qui court ?|la biche|les loups",
+    "Les vaches regardent l’âne. *Il* dort. Qui dort ?|l’âne|les vaches",
+    "Zoé appelle ses cousins. *Ils* arrivent. Qui arrive ?|ses cousins|Zoé",
+    "Tom porte les valises. *Elles* sont lourdes. Qui est lourd ?|les valises|Tom"
+   ]
+  },
+  {
+   "description": "Deux pronoms dans un texte de 3 phrases",
+   "generateur": "choix",
+   "questions": [
+    "Le chat voit la souris. Il saute. *Elle* s’enfuit. Qui s’enfuit ?|la souris|le chat",
+    "Mia a un frère. Il a deux ans. *Elle* le porte. Qui porte ?|Mia|le frère",
+    "Le roi a une fille. Elle est malade. *Il* est triste. Qui est triste ?|le roi|la fille",
+    "La chèvre a un petit. Il saute partout. *Elle* le surveille. Qui surveille ?|la chèvre|le petit",
+    "Papi et Zoé pêchent. Elle attrape un poisson. *Il* applaudit. Qui applaudit ?|Papi|Zoé",
+    "Le clown et la danseuse entrent. Elle tourne. *Il* tombe. Qui tombe ?|le clown|la danseuse",
+    "La sorcière cherche son balai. Il a disparu. *Elle* crie. Qui crie ?|la sorcière|le balai",
+    "Léo prend la balle. Il la lance. *Elle* roule loin. Qui roule ?|la balle|Léo",
+    "Maman et Hugo cuisinent. Il casse les œufs. *Elle* mélange. Qui mélange ?|Maman|Hugo"
+   ]
+  }
+ ]
+}
