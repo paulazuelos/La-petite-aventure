@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 
+import '../../domain/session/recorded_voices.dart';
 import '../../domain/session/speech_line.dart';
 import '../../services/session/speech_service.dart';
 
@@ -18,13 +19,12 @@ enum SoundEffect {
 
 /// Voix, bruitages et volume du téléphone.
 class SoundState extends ChangeNotifier {
-  SoundState(this._speech, {this.recordedVoices = const {}});
+  SoundState(this._speech, {this.recordedVoices = RecordedVoices.none});
 
   final SpeechService _speech;
 
-  /// Phrases enregistrées : texte dit et fichier. Une phrase absente est dite
-  /// par la voix du téléphone.
-  final Map<String, String> recordedVoices;
+  /// Une phrase absente est dite par la voix du téléphone.
+  final RecordedVoices recordedVoices;
 
   /// Optimiste au départ : l'initialisation de la voix peut prendre quelques
   /// secondes et ne doit pas retarder l'affichage.
@@ -74,12 +74,12 @@ class SoundState extends ChangeNotifier {
       if (current != _line) return;
       switch (part) {
         case SpokenText(:final text):
-          final recorded = recordedVoices[text];
+          final recorded = recordedVoices.find(text);
           await (recorded == null
               ? _speech.speak(text)
-              : _speech.playAsset(recorded));
+              : _speech.playAssets(recorded));
         case SoundPart(:final asset):
-          await _speech.playAsset(asset);
+          await _speech.playAssets([asset]);
         case PausePart(:final duration):
           final done = Completer<void>();
           _pause = Timer(duration, done.complete);

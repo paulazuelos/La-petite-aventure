@@ -52,6 +52,7 @@ flutter:
     - assets/solids/
     - assets/stickers/
     - assets/decors/
+    - assets/voice/
     - assets/sounds/phonemes/
     - assets/sounds/effects/
     - assets/fonts/LICENCE-Andika.txt

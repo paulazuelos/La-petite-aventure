@@ -45,7 +45,8 @@
 ## Limites connues
 
 - Les phrases sont lues par la voix du téléphone. Les voix enregistrées
-  s'ajouteront sans changer le code (voir [CONTENU.md](CONTENU.md)).
+  s'ajouteront sans changer le code (voir [CONTENU.md](CONTENU.md)). Les
+  problèmes avec des nombres tirés au hasard resteront lus par le téléphone.
 - Sur iPhone, l'alerte de son coupé, la sauvegarde et le code oublié ne sont pas
   écrits.
 - Le mémory ne compte pas d'erreur : retourner deux cartes différentes fait

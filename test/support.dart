@@ -116,7 +116,7 @@ class FakeSpeech implements SpeechService {
   }
 
   @override
-  Future<void> playAsset(String asset) async => played.add(asset);
+  Future<void> playAssets(List<String> assets) async => played.addAll(assets);
 
   @override
   Future<void> playEffect(String asset) async => played.add(asset);

@@ -11,8 +11,8 @@ abstract class SpeechService {
   /// Dit [text] et attend la fin.
   Future<void> speak(String text);
 
-  /// Joue un enregistrement livré avec l'application et attend la fin.
-  Future<void> playAsset(String asset);
+  /// Enchaîne des enregistrements livrés avec l'application et attend la fin.
+  Future<void> playAssets(List<String> assets);
 
   /// Joue un bruitage par-dessus la voix, sans attendre.
   Future<void> playEffect(String asset);
@@ -68,18 +68,20 @@ class DeviceSpeechService implements SpeechService {
   }
 
   @override
-  Future<void> playAsset(String asset) => _play(_voice, asset);
+  Future<void> playAssets(List<String> assets) => _play(_voice, assets);
 
   @override
-  Future<void> playEffect(String asset) => _play(_effects, asset);
+  Future<void> playEffect(String asset) => _play(_effects, [asset]);
 
-  Future<void> _play(AudioPlayer player, String asset) async {
+  Future<void> _play(AudioPlayer player, List<String> assets) async {
     try {
       await player.stop();
-      await player.setAsset(asset);
+      await player.setAudioSources([
+        for (final asset in assets) AudioSource.asset(asset),
+      ]);
       await player.play();
     } catch (error) {
-      debugPrint('Son illisible, $asset : $error');
+      debugPrint('Son illisible, $assets : $error');
     }
   }
 

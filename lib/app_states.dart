@@ -9,6 +9,7 @@ import 'data/map/progress_repository.dart';
 import 'data/review/report_repository.dart';
 import 'data/session/play_repository.dart';
 import 'domain/content/catalogue.dart';
+import 'domain/session/recorded_voices.dart';
 import 'services/family/device_service.dart';
 import 'services/family/pin_service.dart';
 import 'services/session/speech_service.dart';
@@ -26,7 +27,7 @@ class AppStates {
     required this.catalogue,
     required SpeechService speech,
     required DeviceService device,
-    Map<String, String> recordedVoices = const {},
+    RecordedVoices recordedVoices = RecordedVoices.none,
     DateTime Function()? clock,
     Random? random,
   }) : _plays = PlayRepository(database),

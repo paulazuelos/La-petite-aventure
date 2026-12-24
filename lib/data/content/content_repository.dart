@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import '../../domain/content/catalogue.dart';
 import '../../domain/content/game_node.dart';
 import '../../domain/content/lexicon.dart';
+import '../../domain/session/recorded_voices.dart';
 
 /// Lit le contenu livré avec l'application. Un nouveau fichier dans
 /// `assets/content/nodes/` suffit pour ajouter un nœud (EF-14).
@@ -38,10 +39,10 @@ class ContentRepository {
 
   /// Phrases enregistrées : texte dit → fichier. Vide tant que les voix ne sont
   /// pas générées.
-  Future<Map<String, String>> loadVoices() async {
+  Future<RecordedVoices> loadVoices() async {
     final manifest = await AssetManifest.loadFromAssetBundle(_bundle);
-    if (!manifest.listAssets().contains(_voices)) return const {};
-    return (await _json(_voices) as Map).cast<String, String>();
+    if (!manifest.listAssets().contains(_voices)) return RecordedVoices.none;
+    return RecordedVoices((await _json(_voices) as Map).cast<String, String>());
   }
 
   Future<Object?> _json(String path) async =>
