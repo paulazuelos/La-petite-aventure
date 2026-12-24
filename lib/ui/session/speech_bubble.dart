@@ -7,14 +7,14 @@ import '../shared/companion_view.dart';
 import '../shared/texts.dart';
 import '../shared/typography.dart';
 import '../theme/app_colors.dart';
+import '../theme/app_theme.dart';
 
 /// Bouton rond jaune qui lit ou relit un texte. Quand le son est coupé, il le
 /// remet d'abord.
 class SpeakButton extends StatelessWidget {
-  const SpeakButton({super.key, required this.line, this.size = 56});
+  const SpeakButton({super.key, required this.line});
 
   final String line;
-  final double size;
 
   @override
   Widget build(BuildContext context) {
@@ -28,11 +28,11 @@ class SpeakButton extends StatelessWidget {
       style: IconButton.styleFrom(
         backgroundColor: AppColors.star,
         foregroundColor: AppColors.ink,
-        fixedSize: Size.square(size),
+        fixedSize: const Size.square(TouchSize.standard),
       ),
       icon: Icon(
         sound.muted ? Icons.volume_off_rounded : Icons.volume_up_rounded,
-        size: size * .5,
+        size: 28,
       ),
     );
   }

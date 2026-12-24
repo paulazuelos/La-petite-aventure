@@ -129,6 +129,20 @@
       "Que touche Léo ?|un mouton|une chèvre|un cheval",
       "Que mange la chèvre en plus du pain ?|un bout d’écharpe|un chapeau|une fleur"
      ]
+    },
+    {
+     "texte": "Le facteur arrive à vélo. Il a un gros paquet pour Lila. Elle déchire le papier. C’est un livre sur les dinosaures ! Papi l’a envoyé. Lila lui téléphone pour dire merci.",
+     "questions": [
+      "Qui a envoyé le livre ?|Papi|le facteur|Lila",
+      "Que fait Lila à la fin ?|elle téléphone|elle dort|elle fait du vélo"
+     ]
+    },
+    {
+     "texte": "Un canard et une tortue font la course. Le canard part vite, puis il s’arrête pour nager. La tortue avance sans pause. Elle passe la ligne la première. Bravo la tortue !",
+     "questions": [
+      "Qui gagne la course ?|la tortue|le canard|le lapin",
+      "Pourquoi le canard perd-il ?|il s’arrête pour nager|il est tombé|il a dormi"
+     ]
     }
    ]
   }

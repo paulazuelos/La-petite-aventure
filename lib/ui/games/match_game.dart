@@ -106,6 +106,7 @@ class _ColumnsState extends State<_Columns> {
     Widget tile(int index, Visual visual, {required bool left}) {
       final done = _done.contains(index);
       return GameTile(
+        onCard: true,
         minHeight: widget.host.touch,
         look: look(index, selected: index == (left ? _left : _right)),
         onTap: done

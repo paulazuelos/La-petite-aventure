@@ -37,6 +37,7 @@ class SoundState extends ChangeNotifier {
   bool effectsEnabled = true;
 
   int _line = 0;
+  Timer? _pause;
 
   void start() {
     _speech.onVolumeChanged(checkVolume);
@@ -66,6 +67,7 @@ class SoundState extends ChangeNotifier {
   /// nouvelle phrase coupe la précédente. Se termine quand tout est dit.
   Future<void> speak(String line) async {
     final current = ++_line;
+    _pause?.cancel();
     await _speech.stop();
     unawaited(checkVolume());
     for (final part in parseSpeech(line)) {
@@ -79,13 +81,16 @@ class SoundState extends ChangeNotifier {
         case SoundPart(:final asset):
           await _speech.playAsset(asset);
         case PausePart(:final duration):
-          await Future<void>.delayed(duration);
+          final done = Completer<void>();
+          _pause = Timer(duration, done.complete);
+          await done.future;
       }
     }
   }
 
   Future<void> stop() {
     _line++;
+    _pause?.cancel();
     return _speech.stop();
   }
 

@@ -153,7 +153,9 @@ class _Choices extends StatelessWidget {
       final painter = TextPainter(
         text: TextSpan(
           text: choice.text,
-          style: readingStyle.copyWith(fontSize: 26),
+          style: DefaultTextStyle.of(context).style
+              .merge(readingStyle)
+              .copyWith(fontSize: 26),
         ),
         textScaler: MediaQuery.textScalerOf(context),
         textDirection: TextDirection.ltr,

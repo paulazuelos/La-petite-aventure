@@ -7,12 +7,14 @@ import '../../domain/content/game_node.dart';
 import '../../domain/family/companion.dart';
 import '../../domain/games/question.dart';
 import '../../domain/games/series.dart';
+import '../../domain/games/visual.dart';
 import '../../state/family/settings_state.dart';
 import '../../state/session/adventure_state.dart';
 import '../../state/session/sound_state.dart';
 import '../games/game_host.dart';
 import '../games/game_parts.dart';
 import '../games/game_view.dart';
+import '../games/visual_view.dart';
 import '../shared/companion_view.dart';
 import '../shared/game_button.dart';
 import '../shared/page_frame.dart';
@@ -73,12 +75,6 @@ class _ExplanationScreenState extends State<ExplanationScreen> {
         );
       }
     });
-  }
-
-  @override
-  void dispose() {
-    unawaited(_sound.stop());
-    super.dispose();
   }
 
   void _tryTogether() {
@@ -152,7 +148,11 @@ class _ExplanationScreenState extends State<ExplanationScreen> {
                         child: CompanionView(companion: companion, width: 130),
                       ),
                       const SizedBox(height: 8),
-                      RuleCard(title: texts.rule, text: node.rule),
+                      RuleCard(
+                        title: texts.rule,
+                        text: node.rule,
+                        spokenOnly: node.grade.isKindergarten,
+                      ),
                       const SizedBox(height: 12),
                       _ExampleCard(node: node, question: _example),
                       const SizedBox(height: 12),
@@ -161,6 +161,7 @@ class _ExplanationScreenState extends State<ExplanationScreen> {
                         text: node.tip,
                         icon: Icons.lightbulb_rounded,
                         color: AppColors.sand,
+                        spokenOnly: node.grade.isKindergarten,
                       ),
                     ],
                   ),
@@ -213,6 +214,11 @@ class _ExampleCard extends StatelessWidget {
             visual: visual,
             maxVisualHeight: 130,
           ),
+          // Une réponse dessinée se comprend sans savoir lire.
+          if (q case ChoiceQuestion(:final choices, :final answers))
+            for (final answer in answers)
+              if (choices[answer] is ImageVisual)
+                SizedBox(height: 84, child: VisualView(choices[answer])),
           Row(
             mainAxisSize: MainAxisSize.min,
             spacing: 8,

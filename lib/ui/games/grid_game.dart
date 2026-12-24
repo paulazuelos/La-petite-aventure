@@ -178,7 +178,7 @@ class _GridGameState extends State<GridGame> {
                 ),
               ),
             ),
-          Expanded(flex: 4, child: _board()),
+          Expanded(flex: 4, child: Center(child: _board())),
           if (program) _programView(context),
         ],
       ),

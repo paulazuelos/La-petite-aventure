@@ -20,7 +20,10 @@
     "le chant:chant,chanteur,chanter,chanson;la terre:terre,terrain,terrasse,terrier",
     "la neige:neige,neiger,enneigé,neigeux;le poisson:poisson,poissonnier,poissonnerie,empoissonner",
     "le bois:bois,boisé,déboiser,boiserie;le saut:saut,sauter,sauteur,sursauter",
-    "la main:main,manuel,manucure,menotte;le vent:vent,venteux,ventiler,éventail"
+    "la main:main,manuel,manucure,menotte;le vent:vent,venteux,ventiler,éventail",
+    "la danse:danse,danser,danseur,danseuse;le froid:froid,froideur,refroidir,froidement",
+    "le jour:jour,journée,journal,ajourner;la plume:plume,plumage,plumeau,déplumer",
+    "la colle:colle,coller,collage,décoller;le lit:lit,literie,litière,aliter"
    ]
   },
   {
@@ -32,7 +35,10 @@
     "la mer:mer,marin,maritime;la fleur:fleur,fleuriste,fleurir;le jour:jour,journée,journal",
     "le froid:froid,refroidir,froidement;la danse:danse,danseur,danser;la glace:glace,glaçon,glacial",
     "le bras:bras,bracelet,brassée;la porte:porte,portail,portier;la nage:nage,nageur,nageoire",
-    "la course:course,coureur,courir;le sable:sable,sablier,sableux;le pain:pain,paner,panification"
+    "la course:course,coureur,courir;le sable:sable,sablier,sableux;le pain:pain,paner,panification",
+    "le jardin:jardin,jardinier,jardinage;la colle:colle,collage,décoller;le vent:vent,venteux,éventail",
+    "la plume:plume,plumage,déplumer;le bois:bois,boisé,boiserie;le chaud:chaud,chaudement,réchauffer",
+    "le saut:saut,sauter,sauteur;la chasse:chasse,chasseur,chasser;la fleur:fleur,fleuriste,fleuri"
    ]
   },
   {

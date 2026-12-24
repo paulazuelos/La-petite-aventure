@@ -49,3 +49,6 @@ app.*.map.json
 
 # Fichiers temporaires du compilateur Kotlin
 /android/.kotlin/
+
+# Ecarts des captures d ecran
+failures/

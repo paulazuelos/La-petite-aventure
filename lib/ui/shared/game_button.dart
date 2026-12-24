@@ -27,6 +27,8 @@ class GameButton extends StatelessWidget {
   }) : color = Colors.white;
 
   static const _edge = 5.0;
+  static const _disabled = Color(0xFFDDE6F0);
+  static const _disabledEdge = Color(0xFFB9C8D8);
 
   final String label;
 
@@ -43,6 +45,7 @@ class GameButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final shape = BorderRadius.circular(radius);
+    final enabled = onPressed != null;
     return Padding(
       // La tranche dépasse sous le bouton : elle ne doit rien recouvrir.
       padding: const EdgeInsets.only(bottom: _edge),
@@ -51,7 +54,7 @@ class GameButton extends StatelessWidget {
           borderRadius: shape,
           boxShadow: [
             BoxShadow(
-              color: AppColors.edgeOf(color),
+              color: enabled ? AppColors.edgeOf(color) : _disabledEdge,
               offset: const Offset(0, _edge),
             ),
           ],
@@ -64,6 +67,8 @@ class GameButton extends StatelessWidget {
             foregroundColor: color.computeLuminance() > .5
                 ? AppColors.ink
                 : Colors.white,
+            disabledBackgroundColor: _disabled,
+            disabledForegroundColor: AppColors.softGrey,
             minimumSize: Size(64, height),
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
             tapTargetSize: MaterialTapTargetSize.shrinkWrap,

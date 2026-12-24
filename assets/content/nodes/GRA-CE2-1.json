@@ -21,7 +21,11 @@
     "pronom:nous,elle;adjectif:bleu,joyeux;nom propre:Marie,Rome;déterminant:ces,mon;verbe:finir,aller",
     "pronom:ils,vous;adjectif:grand,rapide;nom propre:Hugo,Espagne;déterminant:une,cette;verbe:dire,sauter",
     "pronom:tu,elles;adjectif:triste,lourd;nom propre:Nice,Léa;déterminant:des,leur;verbe:prendre,venir",
-    "pronom:je,il;adjectif:propre,vert;nom propre:Rhône,Tom;déterminant:notre,la;verbe:voir,grandir"
+    "pronom:je,il;adjectif:propre,vert;nom propre:Rhône,Tom;déterminant:notre,la;verbe:voir,grandir",
+    "pronom:on,elle;adjectif:sucré,fragile;nom propre:Lyon,Paul;déterminant:tes,un;verbe:lire,choisir",
+    "pronom:nous,il;adjectif:ancien,doux;nom propre:Italie,Zoé;déterminant:quelques,sa;verbe:boire,marcher",
+    "pronom:vous,tu;adjectif:léger,immense;nom propre:Garonne,Karim;déterminant:ce,nos;verbe:perdre,rougir",
+    "pronom:elles,je;adjectif:timide,humide;nom propre:Afrique,Inès;déterminant:les,votre;verbe:courir,obéir"
    ]
   },
   {
@@ -35,7 +39,10 @@
     "adverbe:demain,vraiment,trop;adjectif:vrai,petit,calme;nom:jour,ville,main",
     "adverbe:lentement,toujours,très;adjectif:lent,jaune,neuf;verbe:rire,ouvrir,finir",
     "adverbe:hier,facilement,encore;adjectif:facile,long,sale;nom:année,pont,oiseau",
-    "adverbe:rapidement,ici,beaucoup;adjectif:rapide,froid,beau;verbe:manger,vouloir,partir"
+    "adverbe:rapidement,ici,beaucoup;adjectif:rapide,froid,beau;verbe:manger,vouloir,partir",
+    "adverbe:parfois,gentiment,dehors;adjectif:gentil,étroit,muet;verbe:nager,répondre,rougir",
+    "adverbe:bientôt,tristement,assez;adjectif:triste,épais,joli;nom:colline,voisin,orage",
+    "adverbe:déjà,calmement,longtemps;adjectif:sucré,haut,curieux;verbe:écrire,attendre,bondir"
    ]
   },
   {

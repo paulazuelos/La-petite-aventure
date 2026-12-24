@@ -127,12 +127,6 @@ abstract class AppLocalizations {
   /// **'Écouter'**
   String get listen;
 
-  /// No description provided for @listenAgain.
-  ///
-  /// In fr, this message translates to:
-  /// **'Réécouter'**
-  String get listenAgain;
-
   /// No description provided for @stopTitle.
   ///
   /// In fr, this message translates to:
@@ -216,12 +210,6 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'À nous deux'**
   String get explanationTogetherTitle;
-
-  /// No description provided for @explanationHint.
-  ///
-  /// In fr, this message translates to:
-  /// **'Touche ce qui brille.'**
-  String get explanationHint;
 
   /// No description provided for @resultTitle.
   ///
@@ -331,12 +319,6 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{Encore 1 exercice, et je vais me coucher.} other{Encore {count} exercices, et je vais me coucher.}}'**
   String endSoon(int count);
 
-  /// No description provided for @mapHello.
-  ///
-  /// In fr, this message translates to:
-  /// **'Bonjour {name}'**
-  String mapHello(String name);
-
   /// No description provided for @mapStart.
   ///
   /// In fr, this message translates to:
@@ -391,6 +373,12 @@ abstract class AppLocalizations {
   /// **'Explique-moi'**
   String get nodeExplain;
 
+  /// No description provided for @nodeLevelButton.
+  ///
+  /// In fr, this message translates to:
+  /// **'Palier {level}'**
+  String nodeLevelButton(int level);
+
   /// No description provided for @nodeLevel.
   ///
   /// In fr, this message translates to:
@@ -426,6 +414,12 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Pont réparé'**
   String get questDone;
+
+  /// No description provided for @companionChange.
+  ///
+  /// In fr, this message translates to:
+  /// **'Changer de compagnon'**
+  String get companionChange;
 
   /// No description provided for @companionTitle.
   ///
@@ -468,12 +462,6 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'5 minutes de plus'**
   String get bedtimeExtend;
-
-  /// No description provided for @bedtimeExtendHint.
-  ///
-  /// In fr, this message translates to:
-  /// **'Un parent entre son code.'**
-  String get bedtimeExtendHint;
 
   /// No description provided for @albumTitle.
   ///
@@ -1243,12 +1231,6 @@ abstract class AppLocalizations {
   /// **'Remettre le son'**
   String get mutedAction;
 
-  /// No description provided for @pendingMessage.
-  ///
-  /// In fr, this message translates to:
-  /// **'Cet écran arrive bientôt.'**
-  String get pendingMessage;
-
   /// No description provided for @companionName.
   ///
   /// In fr, this message translates to:
@@ -1266,60 +1248,6 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Ajouter un enfant'**
   String get screenNewChild;
-
-  /// No description provided for @screenCompanion.
-  ///
-  /// In fr, this message translates to:
-  /// **'Choisis ton compagnon'**
-  String get screenCompanion;
-
-  /// No description provided for @screenMap.
-  ///
-  /// In fr, this message translates to:
-  /// **'La carte'**
-  String get screenMap;
-
-  /// No description provided for @screenArchipelago.
-  ///
-  /// In fr, this message translates to:
-  /// **'L’archipel'**
-  String get screenArchipelago;
-
-  /// No description provided for @screenExplanation.
-  ///
-  /// In fr, this message translates to:
-  /// **'L’explication'**
-  String get screenExplanation;
-
-  /// No description provided for @screenExercise.
-  ///
-  /// In fr, this message translates to:
-  /// **'L’exercice'**
-  String get screenExercise;
-
-  /// No description provided for @screenResult.
-  ///
-  /// In fr, this message translates to:
-  /// **'Bravo !'**
-  String get screenResult;
-
-  /// No description provided for @screenBedtime.
-  ///
-  /// In fr, this message translates to:
-  /// **'À demain !'**
-  String get screenBedtime;
-
-  /// No description provided for @screenAlbum.
-  ///
-  /// In fr, this message translates to:
-  /// **'Mon album'**
-  String get screenAlbum;
-
-  /// No description provided for @screenNotebook.
-  ///
-  /// In fr, this message translates to:
-  /// **'Mon carnet'**
-  String get screenNotebook;
 
   /// No description provided for @screenTracking.
   ///

@@ -18,12 +18,15 @@ const readingStyle = TextStyle(
 );
 
 /// Thème de la charte : Fredoka, titres en 32, boutons en 22, textes en 18.
-ThemeData buildTheme() {
-  const text = TextStyle(
+/// [contrast] et [spacing] sont des réglages de la famille (EF-25).
+ThemeData buildTheme({bool contrast = false, bool spacing = false}) {
+  final text = TextStyle(
     fontFamily: 'Fredoka',
     color: AppColors.ink,
     fontWeight: FontWeight.w500,
     height: 1.35,
+    // Les autres styles en héritent, y compris les textes à lire.
+    letterSpacing: spacing ? 1.4 : null,
   );
   final title = text.copyWith(fontWeight: FontWeight.w600, height: 1.15);
   final textTheme = TextTheme(
@@ -34,7 +37,10 @@ ThemeData buildTheme() {
     titleMedium: title.copyWith(fontSize: 20),
     bodyLarge: text.copyWith(fontSize: 18),
     bodyMedium: text.copyWith(fontSize: 18),
-    bodySmall: text.copyWith(fontSize: 17, color: AppColors.softGrey),
+    bodySmall: text.copyWith(
+      fontSize: 17,
+      color: contrast ? AppColors.ink : AppColors.softGrey,
+    ),
     labelLarge: title.copyWith(fontSize: 22),
   );
   return ThemeData(

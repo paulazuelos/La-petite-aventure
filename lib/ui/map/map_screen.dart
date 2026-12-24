@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
@@ -26,6 +28,7 @@ class MapScreen extends StatefulWidget {
     required this.onProfiles,
     required this.onAlbum,
     required this.onNotebook,
+    required this.onCompanion,
     required this.onArchipelago,
     required this.onNode,
     required this.onQuest,
@@ -34,6 +37,9 @@ class MapScreen extends StatefulWidget {
   final VoidCallback onProfiles;
   final VoidCallback onAlbum;
   final VoidCallback onNotebook;
+
+  /// Change de compagnon (EF-09).
+  final VoidCallback onCompanion;
   final ValueChanged<Archipelago> onArchipelago;
 
   /// Joue un nœud recommandé.
@@ -145,10 +151,19 @@ class _MapScreenState extends State<MapScreen> {
                 ),
               ),
             ),
-            _Suggestions(
-              companion: child.companion ?? Companion.hulotte,
-              recommendations: adventure.recommendations,
-              onNode: widget.onNode,
+            // Petit écran et texte agrandi : la carte garde sa place.
+            ConstrainedBox(
+              constraints: BoxConstraints(
+                maxHeight: MediaQuery.sizeOf(context).height * .45,
+              ),
+              child: SingleChildScrollView(
+                child: _Suggestions(
+                  companion: child.companion ?? Companion.hulotte,
+                  recommendations: adventure.recommendations,
+                  onNode: widget.onNode,
+                  onCompanion: widget.onCompanion,
+                ),
+              ),
             ),
           ],
         ),
@@ -182,16 +197,34 @@ class _Islands extends StatelessWidget {
   Archipelago _end(Quest quest, int i) =>
       rules.catalogue[quest.requires[i]]!.archipelago;
 
-  /// Milieu du pont, décalé quand deux ponts se croisent au même endroit.
-  Offset _middle(Quest quest, int index) {
-    final (a, b) = (_centers[_end(quest, 0)]!, _centers[_end(quest, 1)]!);
-    final slide = index.isEven ? .5 : .42;
-    return Offset.lerp(a, b, slide)!;
+  /// Place de chaque quête sur son pont : au milieu, ou plus loin quand une
+  /// autre s'y trouve déjà.
+  List<Offset> _places(List<Quest> quests) {
+    final places = <Offset>[];
+    for (final quest in quests) {
+      final (a, b) = (_centers[_end(quest, 0)]!, _centers[_end(quest, 1)]!);
+      double room(Offset at) => places.fold(
+        double.infinity,
+        (least, other) => min(least, (at - other).distance),
+      );
+      final spots = [
+        for (final slide in const [.5, .4, .6, .32, .68, .25, .75])
+          Offset.lerp(a, b, slide)!,
+      ];
+      places.add(
+        spots.firstWhere(
+          (spot) => room(spot) >= 56,
+          orElse: () => spots.reduce((x, y) => room(y) > room(x) ? y : x),
+        ),
+      );
+    }
+    return places;
   }
 
   @override
   Widget build(BuildContext context) {
     final quests = rules.quests.toList();
+    final places = _places(quests);
     return SizedBox.fromSize(
       size: _size,
       child: Stack(
@@ -220,7 +253,7 @@ class _Islands extends StatelessWidget {
           ),
           for (final archipelago in Archipelago.values) _island(archipelago),
           for (final (index, quest) in quests.indexed)
-            _bridge(context, quest, _middle(quest, index)),
+            _bridge(context, quest, places[index]),
         ],
       ),
     );
@@ -310,7 +343,7 @@ class _Islands extends StatelessWidget {
                   alignment: Alignment.bottomCenter,
                   child: Container(
                     padding: const EdgeInsets.symmetric(
-                      horizontal: 14,
+                      horizontal: 12,
                       vertical: 6,
                     ),
                     decoration: BoxDecoration(
@@ -320,9 +353,10 @@ class _Islands extends StatelessWidget {
                     child: ExcludeSemantics(
                       child: Text(
                         archipelago.code,
+                        softWrap: false,
                         style: const TextStyle(
                           color: Colors.white,
-                          fontSize: 18,
+                          fontSize: 17,
                           fontWeight: FontWeight.w600,
                         ),
                       ),
@@ -413,11 +447,13 @@ class _Suggestions extends StatelessWidget {
     required this.companion,
     required this.recommendations,
     required this.onNode,
+    required this.onCompanion,
   });
 
   final Companion companion;
   final List<Recommendation> recommendations;
   final ValueChanged<GameNode> onNode;
+  final VoidCallback onCompanion;
 
   @override
   Widget build(BuildContext context) => Container(
@@ -437,7 +473,14 @@ class _Suggestions extends StatelessWidget {
             Row(
               spacing: 10,
               children: [
-                CompanionView(companion: companion, width: 58),
+                Tooltip(
+                  message: context.texts.companionChange,
+                  child: InkWell(
+                    onTap: onCompanion,
+                    customBorder: const CircleBorder(),
+                    child: CompanionView(companion: companion, width: 70),
+                  ),
+                ),
                 Expanded(
                   child: Text(
                     context.texts.mapStart,

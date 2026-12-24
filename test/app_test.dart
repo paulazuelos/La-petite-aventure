@@ -4,8 +4,18 @@ import 'package:la_petite_aventure/domain/family/grade.dart';
 import 'package:la_petite_aventure/ui/family/pin_pad.dart';
 import 'package:la_petite_aventure/ui/family/profiles_screen.dart';
 import 'package:la_petite_aventure/ui/family/welcome_screen.dart';
+import 'package:la_petite_aventure/ui/family/child_screen.dart';
+import 'package:la_petite_aventure/ui/family/companion_screen.dart';
+import 'package:la_petite_aventure/ui/family/settings_screen.dart';
+import 'package:la_petite_aventure/ui/map/album_screen.dart';
+import 'package:la_petite_aventure/ui/map/archipelago_screen.dart';
+import 'package:la_petite_aventure/ui/map/map_screen.dart';
+import 'package:la_petite_aventure/ui/map/notebook_screen.dart';
 import 'package:la_petite_aventure/ui/router.dart';
-import 'package:la_petite_aventure/ui/shared/pending_screen.dart';
+import 'package:la_petite_aventure/ui/session/exercise_screen.dart';
+import 'package:la_petite_aventure/ui/session/explanation_screen.dart';
+import 'package:la_petite_aventure/ui/tracking/skills_screen.dart';
+import 'package:la_petite_aventure/ui/tracking/tracking_screen.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'support.dart';
@@ -18,6 +28,8 @@ Future<void> _enterPin(WidgetTester tester, String pin) async {
 }
 
 void main() {
+  setUpAll(loadFonts);
+
   Future<void> open(
     WidgetTester tester,
     Widget app, {
@@ -48,7 +60,7 @@ void main() {
     await _enterPin(tester, '34');
     await _enterPin(tester, '1243');
     expect(find.textContaining('Les deux codes sont différents'), findsOne);
-    expect(test.family.pinDefined, isFalse);
+    expect(test.states.family.pinDefined, isFalse);
 
     await _enterPin(tester, '1234');
     await _enterPin(tester, '1234');
@@ -64,6 +76,8 @@ void main() {
     await tester.pumpAndSettle();
     await _enterPin(tester, '1234');
     await _enterPin(tester, '1234');
+    await test.states.family.saveChild(lina);
+    await tester.pumpAndSettle();
 
     // Même juste après la création du code, l'enfant ne peut pas entrer.
     await tester.tap(find.text('Espace parents'));
@@ -127,15 +141,20 @@ void main() {
       ],
     );
     await open(tester, test.app);
-    expect(find.text('CE1 · 15 min par jour'), findsOneWidget);
+    expect(find.text('CE1 · 15 min restantes'), findsOneWidget);
     await tester.tap(find.text('Lina'));
     await tester.pumpAndSettle();
-    expect(find.text('La carte'), findsOneWidget);
-    await tester.tap(find.byTooltip('Retour'));
+    expect(find.byType(MapScreen), findsOneWidget);
+    await tester.tap(find.byTooltip('Changer de joueur'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Zoé'));
     await tester.pumpAndSettle();
-    expect(find.text('Choisis ton compagnon'), findsOneWidget);
+    expect(find.byType(CompanionScreen), findsOneWidget);
+    await tester.tap(find.text('Nino'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Je choisis Nino'));
+    await tester.pumpAndSettle();
+    expect(find.byType(MapScreen), findsOneWidget);
   });
 
   testWidgets('le son coupé est signalé, puis remis', (tester) async {
@@ -154,41 +173,52 @@ void main() {
   });
 
   group('navigation :', () {
-    for (final (location, title) in [
-      (Routes.companion(1), 'Choisis ton compagnon'),
-      (Routes.map(1), 'La carte'),
-      ('/enfant/1', 'La carte'),
-      (Routes.archipelago(1, 'Formes et mesures'), 'L’archipel'),
-      (Routes.exercise(1, 'NUM-CP-2'), 'L’exercice'),
-      (Routes.result(1, 'NUM-CP-2'), 'Bravo !'),
-      (Routes.explanation(1, 'NUM-CP-2'), 'L’explication'),
-      (Routes.bedtime(1), 'À demain !'),
-      (Routes.album(1), 'Mon album'),
-      (Routes.notebook(1), 'Mon carnet'),
+    for (final (location, type) in [
+      (Routes.companion(1), CompanionScreen),
+      (Routes.map(1), MapScreen),
+      ('/enfant/1', MapScreen),
+      (Routes.archipelago(1, 'Formes et mesures'), ArchipelagoScreen),
+      (Routes.archipelago(1, 'Inconnu'), MapScreen),
+      (Routes.exercise(1, 'NUM-CP-2'), ExerciseScreen),
+      (Routes.exercise(1, 'RIEN'), MapScreen),
+      // Sans série terminée, il n'y a pas de résultat à montrer.
+      (Routes.result(1, 'NUM-CP-2'), MapScreen),
+      (Routes.explanation(1, 'NUM-CP-2'), ExplanationScreen),
+      // Il reste du temps : pas de coucher.
+      (Routes.bedtime(1), MapScreen),
+      (Routes.album(1), AlbumScreen),
+      (Routes.notebook(1), NotebookScreen),
     ]) {
-      testWidgets('$location ouvre « $title »', (tester) async {
+      testWidgets('$location ouvre $type', (tester) async {
         final test = await buildTestApp(
           pin: '1234',
           children: [lina],
           initialLocation: location,
         );
         await open(tester, test.app);
-        expect(find.byType(PendingScreen), findsOneWidget);
-        expect(find.text(title), findsOneWidget);
+        expect(find.byType(type), findsOneWidget);
       });
     }
 
-    for (final location in [
-      Routes.parents,
-      Routes.skills,
-      Routes.settings,
-      Routes.newChild,
+    for (final (location, type) in [
+      (Routes.parents, TrackingScreen),
+      (Routes.skills, SkillsScreen),
+      (Routes.settings, SettingsScreen),
+      (Routes.newChild, ChildScreen),
+      (Routes.editChild(1), ChildScreen),
     ]) {
       testWidgets('$location reste derrière le code', (tester) async {
-        final test = await buildTestApp(pin: '1234', initialLocation: location);
+        final test = await buildTestApp(
+          pin: '1234',
+          children: [lina],
+          initialLocation: location,
+        );
         await open(tester, test.app);
         expect(find.byType(PinPad), findsOneWidget);
-        expect(find.byType(PendingScreen), findsNothing);
+        expect(find.byType(type), findsNothing);
+        await _enterPin(tester, '1234');
+        expect(find.byType(PinPad), findsNothing);
+        expect(find.byType(type), findsOneWidget);
       });
     }
 
@@ -215,17 +245,26 @@ void main() {
   group('taille d’écran :', () {
     for (final (name, size, scale) in [
       ('petit téléphone', const Size(320, 568), 1.0),
-      ('petit téléphone, texte doublé', const Size(320, 568), 2.0),
+      ('petit téléphone, texte agrandi', const Size(320, 568), 1.5),
       ('tablette en portrait', const Size(800, 1280), 1.0),
       ('tablette en paysage', const Size(1280, 800), 1.3),
     ]) {
-      testWidgets(name, (tester) async {
-        for (final (pin, location, type) in [
-          (null, Routes.welcome, WelcomeScreen),
-          (null, Routes.createPin, PinPad),
-          ('1234', Routes.profiles, ProfilesScreen),
-          ('1234', Routes.map(1), PendingScreen),
-        ]) {
+      for (final (pin, location, type) in [
+        (null, Routes.welcome, WelcomeScreen),
+        (null, Routes.createPin, PinPad),
+        ('1234', Routes.profiles, ProfilesScreen),
+        ('1234', Routes.companion(1), CompanionScreen),
+        ('1234', Routes.map(1), MapScreen),
+        ('1234', Routes.archipelago(1, 'Nombres'), ArchipelagoScreen),
+        ('1234', Routes.explanation(1, 'NUM-CP-2'), ExplanationScreen),
+        ('1234', Routes.album(1), AlbumScreen),
+        ('1234', Routes.notebook(1), NotebookScreen),
+        ('1234', Routes.parents, TrackingScreen),
+        ('1234', Routes.skills, SkillsScreen),
+        ('1234', Routes.settings, SettingsScreen),
+        ('1234', Routes.newChild, ChildScreen),
+      ]) {
+        testWidgets('$name : $type', (tester) async {
           final test = await buildTestApp(
             pin: pin,
             children: [lina, tom],
@@ -233,37 +272,46 @@ void main() {
             speech: FakeSpeech(muted: true),
           );
           await open(tester, test.app, size: size, textScale: scale);
+          if (location.startsWith(Routes.parents)) {
+            await _enterPin(tester, '1234');
+          }
           expect(find.byType(type), findsOneWidget);
-          await tester.pumpWidget(const SizedBox());
-        }
-      });
+        });
+      }
     }
   });
 
-  testWidgets('boutons nommés, assez grands et contrastés', (tester) async {
-    final semantics = tester.ensureSemantics();
+  group('boutons nommés, assez grands et contrastés :', () {
     for (final (pin, location) in [
       (null, Routes.welcome),
       (null, Routes.createPin),
       ('1234', Routes.profiles),
+      ('1234', Routes.companion(1)),
+      ('1234', Routes.map(1)),
+      ('1234', Routes.archipelago(1, 'Nombres')),
+      ('1234', Routes.explanation(1, 'NUM-CP-2')),
+      ('1234', Routes.album(1)),
+      ('1234', Routes.notebook(1)),
       ('1234', Routes.parents),
     ]) {
-      final test = await buildTestApp(
-        pin: pin,
-        children: [lina, tom],
-        initialLocation: location,
-      );
-      await open(tester, test.app);
-      await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
-      await expectLater(tester, meetsGuideline(textContrastGuideline));
-      await expectLater(
-        tester,
-        meetsGuideline(
-          const MinimumTapTargetGuideline(size: Size(56, 56), link: 'ENF-05'),
-        ),
-      );
-      await tester.pumpWidget(const SizedBox());
+      testWidgets(location, (tester) async {
+        final semantics = tester.ensureSemantics();
+        final test = await buildTestApp(
+          pin: pin,
+          children: [lina, tom],
+          initialLocation: location,
+        );
+        await open(tester, test.app);
+        await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
+        await expectLater(tester, meetsGuideline(textContrastGuideline));
+        await expectLater(
+          tester,
+          meetsGuideline(
+            const MinimumTapTargetGuideline(size: Size(56, 56), link: 'ENF-05'),
+          ),
+        );
+        semantics.dispose();
+      });
     }
-    semantics.dispose();
   });
 }

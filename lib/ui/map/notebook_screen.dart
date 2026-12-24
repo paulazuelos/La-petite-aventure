@@ -114,7 +114,6 @@ class _NotebookScreenState extends State<NotebookScreen> {
                             ),
                             SpeakButton(
                               line: '${node.rule}<pause:400>${node.tip}',
-                              size: 48,
                             ),
                           ],
                         ),

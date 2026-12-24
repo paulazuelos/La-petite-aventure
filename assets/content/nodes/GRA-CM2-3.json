@@ -19,7 +19,10 @@
     "préposition:dans,chez,sous,entre;pas une préposition:maison,vite,nous,rouge",
     "préposition:à,de,vers,contre;pas une préposition:courir,très,mon,jardin",
     "préposition:pendant,depuis,avant,après;pas une préposition:doux,ils,finir,porte",
-    "préposition:par,en,derrière,devant;pas une préposition:chien,jolie,dire,trop"
+    "préposition:par,en,derrière,devant;pas une préposition:chien,jolie,dire,trop",
+    "préposition:sous,vers,malgré,chez;pas une préposition:lampe,joyeux,tu,hier",
+    "préposition:parmi,sans,dans,depuis;pas une préposition:choisir,bleu,cette,soir",
+    "préposition:contre,pour,sur,par;pas une préposition:nager,lourd,elles,jamais"
    ]
   },
   {
@@ -30,7 +33,10 @@
     "conjonction:et,lorsque,donc;préposition:pour,vers,dans",
     "conjonction:ou,puisque,car;préposition:sans,entre,de",
     "conjonction:ni,si,comme;préposition:à,contre,sur",
-    "conjonction:or,que,mais;préposition:depuis,par,devant"
+    "conjonction:or,que,mais;préposition:depuis,par,devant",
+    "conjonction:car,quand,et;préposition:malgré,dans,avant",
+    "conjonction:puisque,ou,lorsque;préposition:chez,pendant,avec",
+    "conjonction:donc,mais,parce que;préposition:vers,sous,après"
    ]
   },
   {
@@ -41,7 +47,10 @@
     "complément du nom:une tarte *aux pommes*,le bruit *du vent*,un sac *à dos*;adjectif:une tarte *délicieuse*,un bruit *étrange*,un sac *lourd*",
     "complément du nom:une robe *de laine*,la rue *de l’école*,une tasse *à café*;adjectif:une robe *longue*,une rue *calme*,une tasse *fêlée*",
     "complément du nom:le toit *de la maison*,un livre *d’images*,le chant *des oiseaux*;adjectif:un toit *pointu*,un livre *ancien*,un chant *joyeux*",
-    "complément du nom:une cuillère *en bois*,le roi *du pays*,un jus *d’orange*;adjectif:une cuillère *propre*,un roi *cruel*,un jus *frais*"
+    "complément du nom:une cuillère *en bois*,le roi *du pays*,un jus *d’orange*;adjectif:une cuillère *propre*,un roi *cruel*,un jus *frais*",
+    "complément du nom:un pot *de confiture*,la clé *de la cave*,un chapeau *de paille*;adjectif:un pot *cassé*,une clé *rouillée*,un chapeau *ridicule*",
+    "complément du nom:une histoire *de pirates*,le bord *du lac*,un bateau *à voiles*;adjectif:une histoire *drôle*,un bord *tranchant*,un bateau *rapide*",
+    "complément du nom:un film *sans paroles*,le chien *du berger*,une bague *en or*;adjectif:un film *muet*,un chien *fidèle*,une bague *précieuse*"
    ]
   }
  ]

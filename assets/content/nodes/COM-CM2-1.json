@@ -37,6 +37,26 @@
       "Qui se reproduit dans la meute ?|un seul couple|tous les loups|les jeunes",
       "Sur quel point les deux documents se complètent-ils ?|la composition de la meute|le prix des moutons|la couleur du loup"
      ]
+    },
+    {
+     "texte": "DOCUMENT 1. La randonnée commence au parking des Pins. On monte jusqu’au refuge, où l’on peut acheter à boire. Puis le sentier longe le lac Bleu avant d’atteindre le sommet. Attention : il n’y a pas d’eau potable après le refuge.\nDOCUMENT 2. LE PLAN. Parking : 900 m d’altitude. Refuge : 1 400 m. Lac Bleu : 1 650 m. Sommet : 2 100 m. Durée de la montée : 4 heures.",
+     "questions": [
+      "Où faut-il remplir sa gourde ?|au refuge|au lac Bleu|au sommet",
+      "Quel document donne la durée de la montée ?|le plan|le texte|aucun",
+      "À quelle altitude peut-on acheter à boire ?|1 400 m|900 m|2 100 m",
+      "Que rencontre-t-on juste avant le sommet ?|le lac Bleu|le refuge|le parking",
+      "De combien de mètres monte-t-on en tout ?|1 200 m|500 m|2 100 m"
+     ]
+    },
+    {
+     "texte": "DOCUMENT 1. Au zoo de Valmont, le repas des animaux est un spectacle. Les loutres attrapent leurs poissons en plein vol. Les girafes, elles, tirent la langue pour cueillir des feuilles. Celle des girafes est bleu-noir et mesure près de 50 centimètres !\nDOCUMENT 2. L’AFFICHE. Repas des loutres : 11 h. Repas des girafes : 14 h 30. Repas des manchots : 16 h. Fermeture : 18 h. Fermé le lundi.",
+     "questions": [
+      "À quelle heure peut-on voir les girafes tirer la langue ?|à 14 h 30|à 11 h|à 16 h",
+      "Quel animal est cité seulement sur l’affiche ?|le manchot|la loutre|la girafe",
+      "Quel jour ne faut-il pas venir ?|le lundi|le dimanche|le samedi",
+      "Quel document décrit la langue des girafes ?|le texte|l’affiche|les deux",
+      "On arrive à midi. Quel repas a-t-on manqué ?|celui des loutres|celui des girafes|celui des manchots"
+     ]
     }
    ]
   },
@@ -66,6 +86,26 @@
       "Les deux documents parlent…|du gaspillage à la cantine|du sport à l’école|des prix en ville",
       "L’étude confirme-t-elle que le bio fait baisser le gaspillage ?|non, c’est le choix de la portion|oui, toujours|oui, dans vingt cantines"
      ]
+    },
+    {
+     "texte": "DOCUMENT 1. Je m’appelle Léna et je suis contre les devoirs le mercredi. C’est le jour de mon cours de danse, et je rentre fatiguée. Je veux bien lire un peu le soir, car la lecture me détend.\nDOCUMENT 2. Je m’appelle Oscar. Pour moi, les devoirs du mercredi sont utiles : on a le temps, et on peut demander de l’aide. Mais il en faudrait moins. Lire dix minutes suffirait.",
+     "questions": [
+      "Sur quoi Léna et Oscar sont-ils d’accord ?|lire un peu est une bonne chose|les devoirs sont inutiles|le mercredi est trop court",
+      "Qui trouve les devoirs du mercredi utiles ?|Oscar|Léna|les deux",
+      "Pourquoi Léna est-elle fatiguée le mercredi ?|elle fait de la danse|elle lit trop|elle se lève tôt",
+      "Que voudrait changer Oscar ?|la quantité de devoirs|le jour des devoirs|le maître",
+      "Quel avantage du mercredi Oscar donne-t-il ?|on a le temps|il y a de la danse|on dort plus"
+     ]
+    },
+    {
+     "texte": "DOCUMENT 1. LETTRE DE LA MAIRE. Chers habitants, un parking de 80 places sera construit sur le terrain des Érables. Les commerçants le demandent depuis longtemps, car leurs clients ne savent plus où se garer.\nDOCUMENT 2. LETTRE DES VOISINS. Madame la maire, il est vrai que l’on se gare mal au centre. Mais le terrain des Érables est le seul endroit où nos enfants jouent. Construisez le parking derrière la gare, à cinq minutes à pied.",
+     "questions": [
+      "Sur quoi les deux lettres sont-elles d’accord ?|on manque de places pour se garer|il faut garder le terrain|la gare est trop loin",
+      "Qui demande le parking depuis longtemps ?|les commerçants|les enfants|les voisins",
+      "Pourquoi les voisins tiennent-ils au terrain ?|les enfants y jouent|ils y garent leur voiture|il y a un marché",
+      "Que proposent les voisins ?|un autre endroit pour le parking|de fermer les commerces|un parking plus grand aux Érables",
+      "Les voisins sont-ils contre tous les parkings ?|non, ils veulent le placer ailleurs|oui, contre tous|ils ne le disent pas"
+     ]
     }
    ]
   },
@@ -94,6 +134,26 @@
       "Qu’a interdit le maire ?|d’arroser les jardins|de se baigner|de sortir",
       "Combien de pluie est tombée en juin et juillet ?|65 mm|45 mm|77 mm",
       "Pour savoir qui a raison sur août, il faut…|vérifier à la station météo|croire l’article|faire la moyenne"
+     ]
+    },
+    {
+     "texte": "DOCUMENT 1. ARTICLE. Le tournoi a réuni quatre équipes. Les Aigles ont gagné avec 12 points, devant les Renards. Les Loups terminent derniers, sans avoir gagné un seul match.\nDOCUMENT 2. TABLEAU (3 points par match gagné, 0 par match perdu). Aigles : 9 points. Renards : 6 points. Ours : 3 points. Loups : 0 point.",
+     "questions": [
+      "Quelle donnée de l’article ne va pas avec le tableau ?|les 12 points des Aigles|la dernière place des Loups|le nombre d’équipes",
+      "Combien de matchs les Renards ont-ils gagnés ?|2|3|6",
+      "Quelle équipe n’est pas nommée dans l’article ?|les Ours|les Loups|les Renards",
+      "Sur quoi les deux documents sont-ils d’accord ?|les Aigles sont premiers|les Aigles ont 12 points|les Ours sont derniers",
+      "Combien de points séparent les Aigles des Ours, d’après le tableau ?|6|3|9"
+     ]
+    },
+    {
+     "texte": "DOCUMENT 1. PUBLICITÉ. Biscuits Croc’Miam : seulement deux ingrédients, de la farine et du beurre ! Sans sucre. 20 biscuits par paquet.\nDOCUMENT 2. ÉTIQUETTE. Ingrédients : farine, sucre, beurre, sel. Poids : 200 g. Nombre de biscuits : 20.",
+     "questions": [
+      "Quelle phrase de la publicité est fausse ?|sans sucre|20 biscuits par paquet|il y a du beurre",
+      "Combien y a-t-il d’ingrédients en réalité ?|quatre|deux|vingt",
+      "Combien pèse un biscuit ?|10 g|20 g|200 g",
+      "À quel document faut-il se fier ?|à l’étiquette|à la publicité|à aucun des deux",
+      "Sur quoi les deux documents sont-ils d’accord ?|le nombre de biscuits|le sucre|le nombre d’ingrédients"
      ]
     }
    ]

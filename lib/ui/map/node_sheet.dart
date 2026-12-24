@@ -198,7 +198,7 @@ class _NodeSheetState extends State<_NodeSheet> {
                     ],
                   ),
                 ),
-                SpeakButton(line: '${node.game}. ${node.notion}.', size: 48),
+                SpeakButton(line: '${node.game}. ${node.notion}.'),
               ],
             ),
             Row(
@@ -236,6 +236,7 @@ class _NodeSheetState extends State<_NodeSheet> {
       button: true,
       selected: chosen,
       enabled: enabled,
+      label: context.texts.nodeLevelButton(level),
       child: Material(
         color: chosen ? color.withValues(alpha: .14) : const Color(0xFFEDF3FA),
         shape: RoundedRectangleBorder(

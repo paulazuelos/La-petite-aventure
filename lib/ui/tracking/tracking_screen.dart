@@ -3,6 +3,7 @@ import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import '../../domain/family/child.dart';
 import '../../domain/session/play.dart';
 import '../../domain/shared/dates.dart';
 import '../../domain/tracking/tracking.dart';
@@ -36,13 +37,19 @@ class TrackingScreen extends StatefulWidget {
 
 class _TrackingScreenState extends State<TrackingScreen> {
   late DateTime _day = context.read<ParentState>().now;
+  List<Child>? _loaded;
 
+  /// Relit le suivi à l'ouverture, puis après chaque ajout ou changement
+  /// d'enfant : cet écran reste ouvert sous les autres pages du parent.
   @override
-  void initState() {
-    super.initState();
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final children = context.watch<FamilyState>().children;
+    if (identical(children, _loaded)) return;
+    _loaded = children;
     WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
       final parent = context.read<ParentState>();
-      final children = context.read<FamilyState>().children;
       parent.load(
         children.where((c) => c.id == parent.child?.id).firstOrNull ??
             children.firstOrNull,
@@ -252,12 +259,16 @@ class _WeekCard extends StatelessWidget {
                     barRods: [
                       BarChartRodData(
                         toY: minutes[i] == 0
-                            ? highest * .015
+                            ? highest * .012
                             : minutes[i].toDouble(),
                         width: 26,
-                        color: i == chosen ? _chosen : _bar,
-                        borderRadius: const BorderRadius.vertical(
-                          top: Radius.circular(8),
+                        color: minutes[i] == 0
+                            ? const Color(0xFFC9D6E4)
+                            : i == chosen
+                            ? _chosen
+                            : _bar,
+                        borderRadius: BorderRadius.vertical(
+                          top: Radius.circular(minutes[i] == 0 ? 1 : 8),
                         ),
                         backDrawRodData: BackgroundBarChartRodData(
                           show: true,

@@ -26,7 +26,10 @@ class StatementText extends StatelessWidget {
     final style = readingStyle.copyWith(fontSize: fontSize);
     final spans = <InlineSpan>[];
     var strong = false;
-    for (final part in splitKeeping(frenchSpaces(text), RegExp('[*_]'))) {
+    for (final part in splitKeeping(
+      _keepTogether(frenchSpaces(text)),
+      RegExp('[*_]'),
+    )) {
       if (part == '*') {
         strong = !strong;
       } else if (part == '_') {
@@ -76,6 +79,12 @@ class StatementText extends StatelessWidget {
     );
   }
 }
+
+/// « a-t-il », « prends-tu » ne se coupent pas en fin de ligne.
+String _keepTogether(String text) => text.replaceAllMapped(
+  RegExp(r'-(t-)?(il|elle|on|ils|elles|tu|vous|je|nous|ce)\b'),
+  (m) => m[0]!.replaceAll('-', '\u2011'),
+);
 
 /// Découpe [text] en gardant les séparateurs.
 List<String> splitKeeping(String text, RegExp separator) {

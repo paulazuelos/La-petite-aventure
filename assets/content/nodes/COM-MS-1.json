@@ -21,7 +21,8 @@
     "Une fleur s’ouvre. L’abeille vient. Elle fait du miel.>img:fleur|img:abeille|img:miel",
     "Léo met sa chaussette, puis sa chaussure. Il prend son vélo.>img:chaussette|img:chaussure|img:velo",
     "Le soleil se couche. La lune se lève. Mia va au lit.>img:soleil|img:lune|img:lit",
-    "On prend des œufs. On fait un gâteau. On le mange.>img:oeuf|img:gateau|img:bouche"
+    "On prend des œufs. On fait un gâteau. On le mange.>img:oeuf|img:gateau|img:bouche",
+    "Mia mange du pain. Elle met son manteau. Elle prend le bus.>img:pain|img:manteau|img:bus"
    ]
   },
   {
@@ -33,7 +34,9 @@
     "Zoé prend un bain. Elle met sa robe. Elle prend son cartable. Elle monte dans le bus.>img:baignoire|img:robe|img:cartable|img:bus",
     "L’œuf éclot. Le poussin sort. Il devient une poule. Elle pond un œuf.>img:oeuf|img:poussin|img:poule|rang:img:poule+img:oeuf",
     "La fleur s’ouvre. L’abeille arrive. Elle fait du miel. On le met sur du pain.>img:fleur|img:abeille|img:miel|rang:img:pain+img:miel",
-    "Le loup a faim. Il voit un lapin. Le lapin se cache derrière l’arbre. Le loup s’endort.>img:loup|img:lapin|img:arbre|img:lit"
+    "Le loup a faim. Il voit un lapin. Le lapin se cache derrière l’arbre. Le loup s’endort.>img:loup|img:lapin|img:arbre|img:lit",
+    "Il neige. Léo met son manteau. Il met ses gants. Il rentre à la maison.>img:neige|img:manteau|img:gants|img:maison",
+    "Le soleil se couche. La lune se lève. Le hibou sort. Le matin, le coq chante.>img:soleil|img:lune|img:hibou|img:coq"
    ]
   },
   {
@@ -45,7 +48,9 @@
     "Le train part. Il passe la montagne. Il arrive à la mer. On voit un bateau. On mange une glace.>img:train|img:montagne|img:poisson|img:bateau|img:glace",
     "Il neige. Léo met son manteau, puis ses gants. Il rentre. Il boit du lait chaud.>img:neige|img:manteau|img:gants|img:maison|img:lait",
     "Le soleil se couche. La lune se lève. Le hibou sort. La souris se cache. Le coq chante.>img:soleil|img:lune|img:hibou|img:souris|img:coq",
-    "Papi prend son seau. Il cueille des pommes. Il prend le vélo. Il rentre à la maison. Il fait un gâteau.>img:seau|img:pomme|img:velo|img:maison|img:gateau"
+    "Papi prend son seau. Il cueille des pommes. Il prend le vélo. Il rentre à la maison. Il fait un gâteau.>img:seau|img:pomme|img:velo|img:maison|img:gateau",
+    "La vache donne du lait. On fait du fromage. Papi le met sur la pizza. Zoé la mange. Puis elle va au lit.>img:vache|img:lait|img:fromage|img:pizza|img:lit",
+    "L’œuf bouge. Le poussin sort. Il a peur du chat. Il court vers la poule. Il s’endort sous la lune.>img:oeuf|img:poussin|img:chat|img:poule|img:lune"
    ]
   }
  ]

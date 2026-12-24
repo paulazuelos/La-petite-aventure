@@ -38,6 +38,20 @@
       "Qui était au fond du puits ?|un chiot|un enfant|un chat",
       "Pourquoi Rose arrête-t-elle Gabin ?|la corde peut casser|il est trop lourd|elle veut descendre"
      ]
+    },
+    {
+     "texte": "La bibliothèque allait fermer quand Jonas découvrit un mot glissé entre deux pages : « Si tu lis ceci, va à la page 40 du livre voisin. » Intrigué, il obéit. À la page 40, un autre papier l’attendait : « Bravo ! Cherche maintenant le plus gros livre du rayon. » De livre en livre, Jonas traversa toute la salle. Le dernier message disait : « Tu as ouvert neuf livres ce soir. Lequel emportes-tu ? » Derrière son bureau, la bibliothécaire rangeait ses crayons avec un drôle de sourire.",
+     "questions": [
+      "Qui a sans doute écrit les messages ?|la bibliothécaire|Jonas|un voleur",
+      "Quel était le but de ce jeu ?|donner envie de lire|ranger les livres|fermer plus tôt"
+     ]
+    },
+    {
+     "texte": "Un volcan peut dormir pendant des siècles. Sous la terre, il fait si chaud que certaines roches fondent : c’est le magma. Il s’accumule dans une sorte de réservoir. Quand la pression devient trop forte, il remonte et jaillit à l’air libre : on l’appelle alors la lave. Certains volcans la laissent couler doucement, comme une rivière. D’autres explosent et projettent des cendres très haut dans le ciel. En refroidissant, la lave devient une roche dure et noire. Des années plus tard, le sol des volcans est souvent très fertile.",
+     "questions": [
+      "Comment appelle-t-on le magma une fois sorti ?|la lave|la cendre|la vapeur",
+      "Que devient la lave en refroidissant ?|une roche|de l’eau|du sable blanc"
+     ]
     }
    ]
   },
@@ -68,6 +82,20 @@
       "Que mangent ces fourmis ?|un champignon|des feuilles|d’autres insectes",
       "Que font-elles des feuilles ?|une pâte pour leur jardin|un toit|un lit pour les œufs"
      ]
+    },
+    {
+     "texte": "La veille du départ, impossible de trouver la tortue. Toute la famille la cherchait. On regarda sous les meubles, derrière la machine à laver, et même dans le lave-vaisselle. Papa proposa de laisser une salade au milieu du salon et d’éteindre la lumière. On attendit en silence. Au bout d’une heure, un froissement se fit entendre. Il venait de la valise de Camille ! La tortue dormait entre deux maillots de bain. « Elle avait déjà fait ses bagages », dit maman. Alors on ajouta une caisse dans la voiture, et la tortue vit la mer pour la première fois de sa vie.",
+     "questions": [
+      "Où se trouvait la tortue ?|dans une valise|sous un meuble|dans le lave-vaisselle",
+      "Que décide finalement la famille ?|d’emmener la tortue|d’annuler le départ|de donner la tortue"
+     ]
+    },
+    {
+     "texte": "On croit souvent que le chameau garde de l’eau dans ses bosses. C’est faux : elles contiennent de la graisse. Quand la nourriture manque, l’animal puise dans cette réserve, et ses bosses deviennent molles. S’il supporte la soif pendant plusieurs jours, c’est parce que son corps perd très peu d’eau. Et quand il trouve enfin un puits, il peut boire une centaine de litres en quelques minutes ! Le chameau a deux bosses et vit en Asie. Son cousin, le dromadaire, n’en a qu’une ; on le rencontre surtout en Afrique et en Arabie.",
+     "questions": [
+      "Que contiennent les bosses du chameau ?|de la graisse|de l’eau|du lait",
+      "Combien de bosses a le dromadaire ?|une|deux|aucune"
+     ]
     }
    ]
   },
@@ -92,6 +120,22 @@
       "Pourquoi les pendules se déréglaient-elles en mer ?|à cause du balancement et de l’humidité|à cause du sel et du vent chaud|parce qu’elles étaient neuves",
       "Quel était le métier de Harrison ?|charpentier|savant|marin",
       "Pourquoi se moquait-on de lui ?|il n’avait pas fait d’études|il avait peur de l’eau|il était trop riche"
+     ]
+    },
+    {
+     "texte": "Dans notre immeuble, l’ascenseur tomba en panne un lundi. Le réparateur annonça dix jours d’attente. Au sixième étage, madame Petit, quatre-vingts ans, regarda les escaliers sans rien dire. Le mardi, Elias, du deuxième, lui monta son pain. Le mercredi, les jumelles du troisième descendirent sa poubelle. Le jeudi, monsieur Diallo lui apporta de la soupe et resta écouter ses souvenirs de théâtre. Le dixième jour, l’ascenseur repartit. On l’essaya, on applaudit. Le lendemain, pourtant, Elias frappa au sixième étage avec une baguette. « Mais l’ascenseur marche ! » s’étonna madame Petit. « Je sais, dit Elias. Et la suite de l’histoire, alors ? »",
+     "questions": [
+      "Pourquoi les voisins aident-ils madame Petit ?|l’ascenseur est en panne|elle a déménagé|elle a perdu ses clés",
+      "Quel métier madame Petit a-t-elle sans doute fait ?|comédienne|boulangère|médecin",
+      "Pourquoi Elias revient-il le lendemain ?|il veut écouter ses histoires|l’ascenseur est encore cassé|il a oublié son pain"
+     ]
+    },
+    {
+     "texte": "La Grande Muraille de Chine n’est pas un seul mur, mais un ensemble de murs construits pendant des siècles. Les premiers datent de plus de deux mille ans. La plus grande partie de ceux que l’on visite aujourd’hui a été bâtie par les empereurs Ming, à partir du quatorzième siècle. Le but était de protéger le pays des attaques venues du nord. Des tours de guet permettaient aux soldats de surveiller l’horizon. En cas de danger, ils allumaient un feu : la fumée, le jour, ou les flammes, la nuit, prévenaient la tour suivante. Le message voyageait ainsi beaucoup plus vite qu’un cheval. On raconte souvent que la muraille se voit depuis la Lune, mais c’est une légende.",
+     "questions": [
+      "À quoi servait la muraille ?|à protéger le pays du nord|à retenir l’eau|à relier deux villes",
+      "Comment les soldats donnaient-ils l’alerte ?|avec du feu|avec des cloches|avec des pigeons",
+      "Que dit le texte sur la Lune ?|on ne voit pas la muraille de là-bas|on y voit très bien la muraille|les soldats la regardaient"
      ]
     }
    ]

@@ -20,7 +20,10 @@
     "fleur:rose,tulipe,marguerite;pas une fleur:sapin,herbe,caillou",
     "couleur:rouge,vert,jaune;pas une couleur:rond,grand,doux",
     "métier:boulanger,pompier,médecin;pas un métier:voisin,cousin,bébé",
-    "boisson:lait,jus,eau;pas une boisson:pain,riz,sel"
+    "boisson:lait,jus,eau;pas une boisson:pain,riz,sel",
+    "légume:carotte,poireau,navet;pas un légume:cerise,fromage,assiette",
+    "animal:cheval,renard,baleine;pas un animal:arbre,rocher,voiture",
+    "jouet:toupie,poupée,cerf-volant;pas un jouet:casserole,radiateur,nuage"
    ]
   },
   {
@@ -32,7 +35,10 @@
     "insectes:fourmi,mouche,abeille;poissons:truite,thon,requin",
     "instruments:piano,flûte,violon;sports:judo,tennis,natation",
     "bâtiments:école,château,immeuble;véhicules:camion,avion,tramway",
-    "jours:lundi,jeudi,samedi;mois:mars,juillet,octobre"
+    "jours:lundi,jeudi,samedi;mois:mars,juillet,octobre",
+    "fruits:banane,fraise,prune;fleurs:rose,tulipe,jonquille",
+    "métiers:boulanger,pompier,maçon;oiseaux:merle,hibou,canard",
+    "saisons:hiver,été,automne;couleurs:rouge,vert,jaune"
    ]
   },
   {

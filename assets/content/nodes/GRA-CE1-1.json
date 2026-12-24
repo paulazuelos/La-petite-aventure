@@ -19,7 +19,10 @@
     "nom:chemise,forêt,crayon,roue;verbe:marcher,bâtir,mettre,arriver",
     "nom:neige,voisin,fenêtre,sable;verbe:trouver,punir,perdre,nager",
     "nom:gâteau,étoile,lampe,cousin;verbe:coller,rougir,attendre,plier",
-    "nom:genou,panier,plage,roi;verbe:grimper,obéir,entendre,cuisiner"
+    "nom:genou,panier,plage,roi;verbe:grimper,obéir,entendre,cuisiner",
+    "nom:bouteille,cheval,jardin,nuit;verbe:sauter,remplir,apprendre,voler",
+    "nom:tigre,couteau,musique,mur;verbe:dessiner,finir,écrire,tomber",
+    "nom:pluie,bureau,sœur,ballon;verbe:chercher,grandir,répondre,laver"
    ]
   },
   {
@@ -30,7 +33,10 @@
     "déterminant:le,cette,ton;adjectif:petit,drôle,vert;nom:lapin,histoire,sac",
     "déterminant:des,sa,un;adjectif:rouges,lourd,douce;nom:bottes,caillou,peau",
     "déterminant:nos,la,cet;adjectif:rapides,froide,géant;nom:chevaux,soupe,arbre",
-    "déterminant:leur,quelques,ma;adjectif:sage,noir,longue;nom:chien,plumes,route"
+    "déterminant:leur,quelques,ma;adjectif:sage,noir,longue;nom:chien,plumes,route",
+    "déterminant:son,les,cette;adjectif:heureux,ronde,blancs;nom:enfant,assiette,nuages",
+    "déterminant:un,vos,la;adjectif:sucré,vieille,gentils;nom:gâteau,maison,voisins",
+    "déterminant:ces,votre,une;adjectif:jaune,propres,étroit;nom:mains,jardin,balle"
    ]
   },
   {
@@ -41,7 +47,10 @@
     "pronom:je,vous,il;nom propre:Zoé,Lyon,Loire;nom commun:fille,rue,fleuve",
     "pronom:tu,elles,on;nom propre:Mia,Alpes,Hugo;nom commun:montagne,ami,jeu",
     "pronom:ils,je,elle;nom propre:Europe,Tom,Seine;nom commun:mer,frère,pont",
-    "pronom:nous,il,tu;nom propre:Nina,Italie,Marseille;nom commun:sœur,port,voyage"
+    "pronom:nous,il,tu;nom propre:Nina,Italie,Marseille;nom commun:sœur,port,voyage",
+    "pronom:vous,elles,je;nom propre:Rhône,Inès,Afrique;nom commun:rivière,cousine,île",
+    "pronom:il,nous,tu;nom propre:Lille,Karim,Espagne;nom commun:village,élève,plage",
+    "pronom:on,elle,ils;nom propre:Bretagne,Lola,Pyrénées;nom commun:région,bébé,colline"
    ]
   }
  ]

@@ -1,44 +1,48 @@
-import 'dart:async';
-
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite/sqflite.dart';
 
 import 'app.dart';
+import 'app_states.dart';
 import 'data/app_database.dart';
-import 'data/family/family_repository.dart';
-import 'data/session/play_repository.dart';
-import 'services/family/pin_service.dart';
+import 'data/content/content_repository.dart';
+import 'services/family/device_service.dart';
 import 'services/session/speech_service.dart';
-import 'state/family/family_state.dart';
-import 'state/session/sound_state.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  LicenseRegistry.addLicense(_fontLicenses);
+  LicenseRegistry.addLicense(_assetLicenses);
 
+  final content = ContentRepository(rootBundle);
   final path = p.join(await getDatabasesPath(), 'petite_aventure.db');
-  final database = await openAppDatabase(databaseFactory, path);
-  final repository = FamilyRepository(database);
-  final family = FamilyState(
-    repository: repository,
-    pin: PinService(repository),
+  final (database, catalogue, voices, _) = await (
+    openAppDatabase(databaseFactory, path),
+    content.load(),
+    content.loadVoices(),
+    initializeDateFormatting('fr'),
+  ).wait;
+  final states = AppStates(
+    database: database,
+    catalogue: catalogue,
+    speech: DeviceSpeechService(),
+    device: PlatformDeviceService(),
+    recordedVoices: voices,
   );
-  await family.load();
-  // Le ménage peut attendre : il ne doit pas retarder le premier écran.
-  unawaited(PlayRepository(database).deleteExpiredAnswers(DateTime.now()));
-
-  final sound = SoundState(DeviceSpeechService())..start();
-  runApp(PetiteAventureApp(family: family, sound: sound));
+  await states.load();
+  states.sound.start();
+  runApp(PetiteAventureApp(states: states));
 }
 
-/// Licences des polices, à côté de celles des paquets.
-Stream<LicenseEntry> _fontLicenses() async* {
-  for (final font in ['Andika', 'Fredoka']) {
-    yield LicenseEntryWithLineBreaks([
-      font,
-    ], await rootBundle.loadString('assets/fonts/LICENCE-$font.txt'));
+/// Licences des polices et des dessins, à côté de celles des paquets.
+Stream<LicenseEntry> _assetLicenses() async* {
+  for (final (name, file) in [
+    ('Andika', 'assets/fonts/LICENCE-Andika.txt'),
+    ('Fredoka', 'assets/fonts/LICENCE-Fredoka.txt'),
+    ('Fluent Emoji', 'assets/images/LICENCE-fluent-emoji.txt'),
+  ]) {
+    yield LicenseEntryWithLineBreaks([name], await rootBundle.loadString(file));
   }
 }

@@ -20,7 +20,9 @@
     "Tu entends « ille »|fille, bille, famille, chenille, béquille|soleil, travail, abeille, paille, réveil",
     "Tu entends « eil »|corbeille, merveille, conseil, sommeil, pareil|quille, maille, vanille, portail, coquille",
     "Tu entends « ail »|détail, portail, écaille, caillou, maillot|billet, orteil, papillon, groseille, gentille",
-    "Tu entends « ille »|coquille, vanille, papillon, quille, gentille|médaille, orteil, conseil, bataille, bouteille"
+    "Tu entends « ille »|coquille, vanille, papillon, quille, gentille|médaille, orteil, conseil, bataille, bouteille",
+    "Tu entends « ail »|rail, corail, maillot, écaille, épouvantail|oreille, chenille, réveil, groseille, bille",
+    "Tu entends « eil »|orteil, groseille, appareil, bouteille, abeille|médaille, cheville, rail, fille, éventail"
    ]
   },
   {
@@ -32,7 +34,9 @@
     "Tu entends « ion »|camion, avion, lion, champion, question|coin, chien, moins, gardien, foin",
     "Tu entends « ien »|musicien, combien, ancien, indien, tien|besoin, espion, témoin, addition, pointu",
     "Tu entends « oin »|besoin, moins, pointu, témoin, coincer|lien, réunion, musicien, passion, combien",
-    "Tu entends « ion »|addition, espion, réunion, potion, passion|besoin, italien, moins, mécanicien, soin"
+    "Tu entends « ion »|addition, espion, réunion, potion, passion|besoin, italien, moins, mécanicien, soin",
+    "Tu entends « ien »|mécanicien, italien, chien, rien, gardien|pointu, camion, foin, potion, loin",
+    "Tu entends « ion »|million, opinion, attention, avion, émotion|bien, soin, musicien, témoin, ancien"
    ]
   },
   {

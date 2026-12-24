@@ -77,6 +77,20 @@
       "Pourquoi le marchand était-il en retard ?|son nuage était en panne|il dormait|il avait perdu son sac",
       "Qu’a fait la petite fille ?|elle a chanté|elle a crié|elle a compté les moutons"
      ]
+    },
+    {
+     "texte": "Dans la cour de l’école, un vieux banc bleu n’intéressait personne. Un matin, la directrice y accrocha une pancarte : « Banc de l’amitié ». Elle expliqua la règle. Celui qui se sent seul s’y assoit, et quelqu’un vient lui proposer un jeu. Le premier jour, Nour y resta à peine une minute : trois élèves arrivèrent en courant. Depuis, le banc est presque toujours vide. Nour trouve que c’est très bon signe.",
+     "questions": [
+      "À quoi sert le banc bleu ?|à trouver quelqu’un avec qui jouer|à attendre ses parents|à punir les élèves",
+      "Pourquoi est-ce bon signe que le banc soit vide ?|personne ne se sent seul|le banc est cassé|tout le monde est puni"
+     ]
+    },
+    {
+     "texte": "Le saumon naît dans une rivière, loin de la mer. Il y grandit pendant un an ou deux, puis il se laisse porter vers l’océan. Là, il mange, voyage et devient fort. Quelques années plus tard, il fait un exploit : il retrouve la rivière où il est né ! On pense qu’il reconnaît son odeur. Il nage contre le courant et saute par-dessus les petites chutes d’eau. Arrivé en haut, il peut enfin pondre ses œufs.",
+     "questions": [
+      "Où naît le saumon ?|dans une rivière|dans l’océan|dans un lac salé",
+      "Comment retrouve-t-il sa rivière ?|grâce à son odeur|grâce aux bateaux|en suivant les oiseaux"
+     ]
     }
    ]
   },
@@ -101,6 +115,22 @@
       "Où poussent les cabosses ?|sur le tronc|dans la terre|sur les feuilles",
       "Que fait-on des fèves au soleil ?|on les fait sécher|on les fait cuire|on les sucre",
       "Comment était le cacao autrefois ?|amer et épicé|très sucré|blanc"
+     ]
+    },
+    {
+     "texte": "Le jour du pique-nique, chacun devait apporter quelque chose à partager. Malo ouvrit son sac et devint tout rouge : il avait pris le sac de sport de sa sœur. Au lieu de la tarte aux abricots, il y avait des chaussettes, une corde à sauter et un sifflet. Les autres éclatèrent de rire. « Et si on s’en servait ? » dit Anaïs. Après le repas, on fit un concours de corde à sauter, avec Malo pour arbitre. Le soir, à la maison, sa sœur l’attendait sur le pas de la porte. « Toute l’équipe de judo te remercie pour la tarte », dit-elle.",
+     "questions": [
+      "Pourquoi Malo devient-il rouge ?|il s’est trompé de sac|il a trop chaud|il a mangé la tarte",
+      "À quoi sert le contenu du sac ?|à faire un concours|à décorer les tables|à rien",
+      "Qui a mangé la tarte ?|l’équipe de judo|la classe de Malo|Anaïs"
+     ]
+    },
+    {
+     "texte": "Avant l’invention du crayon et du papier, les hommes écrivaient déjà. Il y a plus de cinq mille ans, en Mésopotamie, on traçait des signes sur des tablettes d’argile molle avec un roseau taillé. On les laissait ensuite sécher au soleil. Les premières tablettes ne racontaient pas des histoires : elles servaient surtout à compter des moutons, des sacs de grain ou des jarres. Plus tard, on y écrivit aussi des lois, des lettres et des légendes. L’argile a un grand avantage : elle résiste au temps. Voilà pourquoi on peut encore lire ces tablettes dans les musées.",
+     "questions": [
+      "Sur quoi écrivait-on en Mésopotamie ?|sur de l’argile|sur du papier|sur du bois",
+      "À quoi servaient surtout les premières tablettes ?|à compter des biens|à raconter des histoires|à dessiner",
+      "Pourquoi peut-on encore les lire ?|l’argile résiste au temps|on les a recopiées|elles sont en métal"
      ]
     }
    ]

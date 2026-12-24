@@ -97,8 +97,10 @@ class _DragGameState extends State<DragGame> {
       _host.effect(.tap);
       return;
     }
-    if (_question.single && _inside(zone).isNotEmpty) return;
     final item = _items[index];
+    final better = _overlapping(index, zone);
+    if (better != null) return _drop(index, better);
+    if (_question.single && _inside(zone).isNotEmpty) return;
     if (!_accepts(index, zone)) {
       setState(() => _selected = null);
       final label = _question.zones[zone].label;
@@ -124,6 +126,20 @@ class _DragGameState extends State<DragGame> {
     } else {
       _host.effect(.tap);
     }
+  }
+
+  /// Dans un puzzle, une petite pièce est posée sur une grande : le doigt vise
+  /// l'une ou l'autre. On retient celle qui attend [index].
+  int? _overlapping(int index, int zone) {
+    bool free(int z) => _accepts(index, z) && _inside(z).isEmpty;
+    final rect = _question.zones[zone].rect;
+    if (rect == null || free(zone)) return null;
+    Rect area((double, double, double, double) r) =>
+        Rect.fromLTWH(r.$1, r.$2, r.$3, r.$4);
+    for (final (other, data) in _question.zones.indexed) {
+      if (free(other) && area(data.rect!).overlaps(area(rect))) return other;
+    }
+    return null;
   }
 
   void _validate() {
@@ -170,7 +186,7 @@ class _DragGameState extends State<DragGame> {
               ),
             ),
           if (scene)
-            Expanded(flex: 5, child: _scene())
+            Expanded(flex: 5, child: Center(child: _scene()))
           else ...[
             Expanded(flex: 4, child: _poolView(context)),
             Expanded(flex: question.single ? 2 : 5, child: _zones(context)),
@@ -350,25 +366,34 @@ class _DragGameState extends State<DragGame> {
                   ),
                 ),
               if (inside.isNotEmpty) Flexible(flex: 3, child: _content(inside)),
-              if (showLabel && data.label.isNotEmpty)
+              if ((showLabel && data.label.isNotEmpty) || _question.fill)
                 Flexible(
                   child: FittedBox(
                     fit: BoxFit.scaleDown,
-                    child: Text(
-                      expected == null
-                          ? data.label
-                          : context.texts.zoneExpected(data.label, expected),
-                      style: readingStyle.copyWith(
-                        fontSize: 22,
-                        fontWeight: FontWeight.w700,
-                      ),
+                    child: Row(
+                      spacing: 10,
+                      children: [
+                        if (showLabel && data.label.isNotEmpty)
+                          Text(
+                            expected == null
+                                ? data.label
+                                : context.texts.zoneExpected(
+                                    data.label,
+                                    expected,
+                                  ),
+                            style: readingStyle.copyWith(
+                              fontSize: 22,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                        if (_question.fill)
+                          Text(
+                            '${inside.length}',
+                            style: Theme.of(context).textTheme.titleMedium,
+                          ),
+                      ],
                     ),
                   ),
-                ),
-              if (_question.fill)
-                Text(
-                  '${inside.length}',
-                  style: Theme.of(context).textTheme.titleMedium,
                 ),
             ],
           ),
@@ -391,8 +416,9 @@ class _DragGameState extends State<DragGame> {
           children: [
             for (final index in inside)
               GestureDetector(
-                // En mode remplissage, toucher un objet posé le reprend.
-                onTap: _question.fill && !_host.solved
+                // En mode remplissage, toucher un objet posé le reprend, sauf si
+                // un autre attend d'être posé là.
+                onTap: _question.fill && !_host.solved && _selected == null
                     ? () => setState(() => _placed.remove(index))
                     : null,
                 child: switch (_items[index].visual) {
@@ -419,19 +445,46 @@ class _DragGameState extends State<DragGame> {
     ),
   );
 
-  Widget _target(int zone, Widget Function(bool hovering) builder) =>
-      DragTarget<int>(
-        onAcceptWithDetails: (details) => _drop(details.data, zone),
-        builder: (context, candidates, _) => Semantics(
-          button: true,
-          label: _question.zones[zone].label,
-          child: GestureDetector(
-            behavior: HitTestBehavior.opaque,
-            onTap: () => _tapZone(zone),
-            child: builder(candidates.isNotEmpty),
-          ),
-        ),
-      );
+  /// Marge invisible autour d'une petite pièce, pour qu'un doigt la touche.
+  static EdgeInsets _margin(
+    (double, double, double, double) rect,
+    double side,
+  ) => EdgeInsets.symmetric(
+    horizontal: max(0, 48 - rect.$3 * side) / 2,
+    vertical: max(0, 48 - rect.$4 * side) / 2,
+  );
+
+  Widget _place(
+    (double, double, double, double) rect,
+    double side,
+    Widget child,
+  ) {
+    final margin = _margin(rect, side);
+    return Positioned(
+      left: rect.$1 * side - margin.left,
+      top: rect.$2 * side - margin.top,
+      width: rect.$3 * side + margin.horizontal,
+      height: rect.$4 * side + margin.vertical,
+      child: child,
+    );
+  }
+
+  Widget _target(
+    int zone,
+    Widget Function(bool hovering) builder, {
+    EdgeInsets margin = EdgeInsets.zero,
+  }) => DragTarget<int>(
+    onAcceptWithDetails: (details) => _drop(details.data, zone),
+    builder: (context, candidates, _) => Semantics(
+      button: true,
+      label: _question.zones[zone].label,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: () => _tapZone(zone),
+        child: Padding(padding: margin, child: builder(candidates.isNotEmpty)),
+      ),
+    ),
+  );
 
   /// Une scène où chaque zone a sa place : puzzle, position, tableau.
   Widget _scene() => LayoutBuilder(
@@ -447,12 +500,10 @@ class _DragGameState extends State<DragGame> {
           children: [
             if (visual is SceneVisual && !puzzle) SceneView(visual, side: side),
             for (final (zone, data) in _question.zones.indexed)
-              Positioned(
-                left: data.rect!.$1 * side,
-                top: data.rect!.$2 * side,
-                width: data.rect!.$3 * side,
-                height: data.rect!.$4 * side,
-                child: _target(zone, (hovering) {
+              _place(
+                data.rect!,
+                side,
+                _target(zone, margin: _margin(data.rect!, side), (hovering) {
                   final inside = _inside(zone).firstOrNull;
                   if (inside != null) {
                     return puzzle

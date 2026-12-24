@@ -54,12 +54,16 @@ class RuleCard extends StatelessWidget {
     required this.text,
     this.icon = Icons.menu_book_rounded,
     this.color = const Color(0xFFEDF3FA),
+    this.spokenOnly = false,
   });
 
   final String title;
   final String text;
   final IconData icon;
   final Color color;
+
+  /// En maternelle, l'enfant écoute : le texte n'est pas affiché.
+  final bool spokenOnly;
 
   @override
   Widget build(BuildContext context) => Container(
@@ -83,14 +87,15 @@ class RuleCard extends StatelessWidget {
                   Text(title, style: Theme.of(context).textTheme.titleMedium),
                 ],
               ),
-              Text(
-                frenchSpaces(text),
-                style: Theme.of(context).textTheme.bodyLarge,
-              ),
+              if (!spokenOnly)
+                Text(
+                  frenchSpaces(text),
+                  style: Theme.of(context).textTheme.bodyLarge,
+                ),
             ],
           ),
         ),
-        SpeakButton(line: text, size: 48),
+        SpeakButton(line: text),
       ],
     ),
   );

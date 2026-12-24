@@ -254,7 +254,6 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
   void dispose() {
     _feedbackTimer?.cancel();
     _advance?.cancel();
-    unawaited(_sound.stop());
     super.dispose();
   }
 

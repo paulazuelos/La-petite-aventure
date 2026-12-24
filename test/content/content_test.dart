@@ -136,8 +136,9 @@ Iterable<String> check(Question question, Set<String> images) sync* {
     case DragQuestion(:final items, :final zones, :final fill):
       if (zones.isEmpty || items.isEmpty) yield 'rien à déplacer';
       for (final item in items) {
-        if (item.zone case final z? when z >= zones.length)
+        if (item.zone case final z? when z >= zones.length) {
           yield 'zone absente';
+        }
       }
       if (fill) {
         final wanted = zones.fold(0, (s, z) => s + (z.count ?? 0));

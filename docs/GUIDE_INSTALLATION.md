@@ -25,12 +25,17 @@ Pour une version rapide, sans outils de développement :
 
 ```powershell
 flutter build apk --release --target-platform android-arm64
-flutter install --release
+& "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" install -r `
+  build\app\outputs\flutter-apk\app-release.apk
 ```
+
+`install -r` garde la progression des enfants. Ne pas utiliser
+`flutter install` : il désinstalle d'abord l'ancienne version et efface tout.
 
 Sans `android/key.properties`, l'APK est signé avec la clé de debug du PC. Il
 sert aux essais : passer ensuite à la clé définitive oblige à désinstaller
-l'application, ce qui efface la progression.
+l'application, ce qui efface la progression. Avant, la sauvegarder depuis
+Espace parents, Réglages, puis la restaurer à la première ouverture.
 
 ## Réglages pour un PC de 8 Go
 
