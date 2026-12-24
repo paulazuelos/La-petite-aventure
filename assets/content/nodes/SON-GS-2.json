@@ -1,0 +1,81 @@
+{
+ "code": "SON-GS-2",
+ "archipel": "Lecture",
+ "branche": "Sons",
+ "classe": "GS",
+ "rang": 8,
+ "notion": "Localiser un phonème",
+ "jeu": "Où est le son ?",
+ "interaction": "Choisir",
+ "consigne": "Où est le son ? Au début, au milieu ou à la fin ?",
+ "regle": "Un son peut être au début, au milieu ou à la fin du mot.",
+ "astuce": "Avance un doigt pendant que tu dis le mot, et arrête-toi sur le son.",
+ "paliers": [
+  {
+   "description": "Son au début ou à la fin",
+   "generateur": "place-son",
+   "reglages": {
+    "sons": [
+     "a",
+     "i",
+     "o",
+     "u",
+     "é",
+     "ou",
+     "on",
+     "in"
+    ],
+    "places": [
+     "début",
+     "fin"
+    ]
+   }
+  },
+  {
+   "description": "Au début, au milieu ou à la fin",
+   "generateur": "place-son",
+   "reglages": {
+    "sons": [
+     "a",
+     "i",
+     "o",
+     "u",
+     "é",
+     "ou",
+     "on",
+     "an",
+     "in"
+    ],
+    "places": [
+     "début",
+     "milieu",
+     "fin"
+    ]
+   }
+  },
+  {
+   "description": "Consonnes au début, au milieu ou à la fin",
+   "generateur": "place-son",
+   "reglages": {
+    "sons": [
+     "f",
+     "s",
+     "ch",
+     "r",
+     "m",
+     "p",
+     "v",
+     "l",
+     "t",
+     "k",
+     "b"
+    ],
+    "places": [
+     "début",
+     "milieu",
+     "fin"
+    ]
+   }
+  }
+ ]
+}

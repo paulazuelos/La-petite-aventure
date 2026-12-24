@@ -1,0 +1,43 @@
+{
+ "code": "PRB-GS-2",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "GS",
+ "rang": 4,
+ "notion": "Partager équitablement",
+ "jeu": "Le goûter partagé",
+ "interaction": "Glisser",
+ "consigne": "Donne autant de gâteaux à chacun.",
+ "regle": "Partager équitablement, c’est donner autant à chacun.",
+ "astuce": "Distribue un objet à chacun, puis recommence.",
+ "paliers": [
+  {
+   "description": "Partager entre 2",
+   "generateur": "partage",
+   "reglages": {
+    "enfants": 2,
+    "min": 1,
+    "max": 5
+   }
+  },
+  {
+   "description": "Partager entre 3",
+   "generateur": "partage",
+   "reglages": {
+    "enfants": 3,
+    "min": 1,
+    "max": 4
+   }
+  },
+  {
+   "description": "Partager entre 4, avec un reste",
+   "generateur": "partage",
+   "reglages": {
+    "enfants": 4,
+    "min": 1,
+    "max": 2,
+    "reste": true
+   }
+  }
+ ]
+}

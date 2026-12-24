@@ -1,0 +1,37 @@
+{
+ "code": "SON-MS-2",
+ "archipel": "Lecture",
+ "branche": "Sons",
+ "classe": "MS",
+ "rang": 4,
+ "notion": "Repérer les rimes",
+ "jeu": "Les rimes",
+ "interaction": "Choisir",
+ "consigne": "Quelle image rime avec le mot ?",
+ "regle": "Deux mots riment quand ils finissent par le même son : lapin, sapin.",
+ "astuce": "Répète seulement la fin des mots et compare.",
+ "paliers": [
+  {
+   "description": "2 images",
+   "generateur": "rimes",
+   "reglages": {
+    "choix": 2
+   }
+  },
+  {
+   "description": "3 images",
+   "generateur": "rimes",
+   "reglages": {
+    "choix": 3
+   }
+  },
+  {
+   "description": "4 images",
+   "generateur": "rimes",
+   "reglages": {
+    "choix": 4,
+    "piege": true
+   }
+  }
+ ]
+}

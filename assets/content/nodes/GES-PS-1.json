@@ -1,0 +1,61 @@
+{
+ "code": "GES-PS-1",
+ "archipel": "Écriture",
+ "branche": "Geste",
+ "classe": "PS",
+ "rang": 1,
+ "notion": "Tracer des traits, des points et des boucles",
+ "jeu": "Les chemins magiques",
+ "interaction": "Tracer",
+ "consigne": "Suis le chemin avec ton doigt.",
+ "regle": "On suit le chemin du point vert jusqu’au drapeau.",
+ "astuce": "Va doucement et ne lève pas ton doigt.",
+ "paliers": [
+  {
+   "description": "Traits verticaux et horizontaux",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "descendre",
+     "traverser",
+     "descendre-gauche",
+     "traverser-haut",
+     "deux-traits",
+     "deux-routes"
+    ],
+    "chemins": true,
+    "couloir": 64
+   }
+  },
+  {
+   "description": "Points et ronds",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "rond",
+     "petit-rond",
+     "deux-ronds",
+     "grand-rond",
+     "rond-et-point"
+    ],
+    "chemins": true,
+    "couloir": 64
+   }
+  },
+  {
+   "description": "Ponts et boucles",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "ponts",
+     "deux-ponts",
+     "boucles",
+     "vagues",
+     "creux"
+    ],
+    "chemins": true,
+    "couloir": 64
+   }
+  }
+ ]
+}

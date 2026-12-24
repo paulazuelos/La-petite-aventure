@@ -1,0 +1,44 @@
+{
+ "code": "FRA-CM1-1",
+ "archipel": "Nombres",
+ "branche": "Fractions et décimaux",
+ "classe": "CM1",
+ "rang": 5,
+ "notion": "Placer une fraction entre deux entiers",
+ "jeu": "La grenouille sur la ligne",
+ "interaction": "Droite graduée",
+ "consigne": "Place la fraction sur la ligne.",
+ "regle": "7/4, c’est 1 et 3/4 : la fraction est entre 1 et 2.",
+ "astuce": "Cherche combien d’unités entières tu peux former.",
+ "paliers": [
+  {
+   "description": "Demis et quarts",
+   "generateur": "droite-fraction",
+   "reglages": {
+    "denominateurs": [
+     2,
+     4
+    ],
+    "max": 2
+   }
+  },
+  {
+   "description": "Tiers et cinquièmes",
+   "generateur": "droite-fraction",
+   "reglages": {
+    "denominateurs": [
+     3,
+     5
+    ],
+    "max": 4
+   }
+  },
+  {
+   "description": "Dixièmes et centièmes",
+   "generateur": "droite-fraction",
+   "reglages": {
+    "decimal": true
+   }
+  }
+ ]
+}

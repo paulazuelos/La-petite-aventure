@@ -1,0 +1,63 @@
+{
+ "code": "GRA-CP-1",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CP",
+ "rang": 1,
+ "notion": "Construire une phrase, avec majuscule et point",
+ "jeu": "La phrase en désordre",
+ "interaction": "Ordonner",
+ "consigne": "Remets les mots dans l’ordre.",
+ "regle": "Une phrase a un sens, commence par une majuscule et finit par un point.",
+ "astuce": "Le mot avec la majuscule est le premier, celui avec le point est le dernier.",
+ "paliers": [
+  {
+   "description": "3 mots",
+   "generateur": "phrase",
+   "questions": [
+    "Papa/dort/bien.",
+    "Léo/mange/tout.",
+    "Mamie/chante/fort.",
+    "Il/fait/froid.",
+    "Le chat/miaule/encore.",
+    "Tu/es/gentil.",
+    "Le bus/roule/vite.",
+    "Zoé/aime/lire.",
+    "Le soleil/brille/fort.",
+    "Nous/avons/faim."
+   ]
+  },
+  {
+   "description": "4 mots",
+   "generateur": "phrase",
+   "questions": [
+    "Le/chat/boit/du lait.",
+    "La/lune/est/ronde.",
+    "Tom/a/un/vélo.",
+    "Mon/chien/court/vite.",
+    "La/poule/a/pondu.",
+    "Je/mange/une/pomme.",
+    "Le/train/est/parti.",
+    "Maman/lit/une/histoire.",
+    "Le/bébé/a/souri.",
+    "Il/met/son/manteau."
+   ]
+  },
+  {
+   "description": "5 mots, avec la majuscule et le point",
+   "generateur": "phrase",
+   "questions": [
+    "Mon/petit/frère/joue/dehors.",
+    "La/petite/souris/grignote/tout.",
+    "Le/gros/chien/noir/aboie.",
+    "Zoé/range/ses/jouets/bleus.",
+    "Il/y a/un/oiseau/ici.",
+    "Les/enfants/vont/à/l’école.",
+    "Papi/raconte/une/belle/histoire.",
+    "Le/lapin/mange/une/carotte.",
+    "Nous/allons/à/la/plage.",
+    "Mia/a/perdu/son/doudou."
+   ]
+  }
+ ]
+}

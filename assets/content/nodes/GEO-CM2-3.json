@@ -1,0 +1,46 @@
+{
+ "code": "GEO-CM2-3",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CM2",
+ "rang": 22,
+ "notion": "Compléter une symétrie d’axe diagonal",
+ "jeu": "Le miroir",
+ "interaction": "Quadrillage",
+ "consigne": "Complète la figure de l’autre côté du miroir.",
+ "regle": "Avec un axe penché en diagonale, une ligne devient une colonne.",
+ "astuce": "Compte les cases en partant de l’axe, en diagonale.",
+ "paliers": [
+  {
+   "description": "3 cases près de l’axe",
+   "generateur": "miroir",
+   "reglages": {
+    "axes": [
+     "d"
+    ],
+    "cases": 3
+   }
+  },
+  {
+   "description": "5 cases",
+   "generateur": "miroir",
+   "reglages": {
+    "axes": [
+     "d"
+    ],
+    "cases": 5
+   }
+  },
+  {
+   "description": "Figure à cheval sur l’axe",
+   "generateur": "miroir",
+   "reglages": {
+    "axes": [
+     "d"
+    ],
+    "cases": 5,
+    "a_cheval": true
+   }
+  }
+ ]
+}

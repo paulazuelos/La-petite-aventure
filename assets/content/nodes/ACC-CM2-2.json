@@ -1,0 +1,63 @@
+{
+ "code": "ACC-CM2-2",
+ "archipel": "Écriture",
+ "branche": "Accords",
+ "classe": "CM2",
+ "rang": 9,
+ "notion": "Accorder le participe passé avec avoir",
+ "jeu": "Le participe malin",
+ "interaction": "Choisir",
+ "consigne": "Accorde le participe passé.",
+ "regle": "Avec avoir, le participe s’accorde avec le COD placé avant : les pommes que j’ai mangées.",
+ "astuce": "Demande quoi après le verbe. La réponse est avant ? Alors accorde.",
+ "paliers": [
+  {
+   "description": "COD après le verbe",
+   "generateur": "choix",
+   "questions": [
+    "Elle a _ des pommes.|mangé|mangées|mangée",
+    "Ils ont _ la porte.|fermé|fermée|fermés",
+    "Nous avons _ les clés.|trouvé|trouvées|trouvés",
+    "Tu as _ une lettre.|écrit|écrite|écris",
+    "Mia a _ ses gants.|perdu|perdus|perdue",
+    "Elles ont _ une chanson.|chanté|chantée|chantées",
+    "J’ai _ des photos.|pris|prises|prise",
+    "Ils ont _ leurs amies.|invité|invitées|invités",
+    "Papa a _ les fenêtres.|ouvert|ouvertes|ouverte",
+    "Vous avez _ la course.|gagné|gagnée|gagnés"
+   ]
+  },
+  {
+   "description": "COD avant le verbe",
+   "generateur": "choix",
+   "questions": [
+    "Les pommes qu’elle a _|mangées|mangé|mangés",
+    "La lettre que tu as _|écrite|écrit|écrites",
+    "Les fleurs que j’ai _|cueillies|cueilli|cueillis",
+    "Le film qu’ils ont _|vu|vue|vus",
+    "Tes clés ? Je les ai _.|trouvées|trouvé|trouvés",
+    "La maison qu’il a _|construite|construit|construits",
+    "Les gâteaux que Mia a _|préparés|préparé|préparées",
+    "Cette chanson, je l’ai _.|apprise|appris|apprises",
+    "Les livres qu’elle a _|lus|lu|lues",
+    "La porte que tu as _|ouverte|ouvert|ouvertes"
+   ]
+  },
+  {
+   "description": "Être et avoir mélangés",
+   "generateur": "choix",
+   "questions": [
+    "Elles sont _ ; elles ont _ une chanson.|venues, chanté|venu, chantée|venues, chantée",
+    "Ils sont _ ; ils ont _ la mer.|partis, vu|parti, vus|partis, vue",
+    "La tarte est _ ; nous l’avons _.|cuite, mangée|cuit, mangé|cuite, mangé",
+    "Mia est _ ; elle a _ ses bottes.|tombée, perdu|tombé, perdues|tombée, perdues",
+    "Les lettres que j’ai _ sont _.|écrites, arrivées|écrit, arrivées|écrites, arrivés",
+    "Ils ont _ les vélos qu’on avait _.|rendu, prêtés|rendus, prêtés|rendu, prêté",
+    "Zoé est _ quand nous avons _ les lampes.|rentrée, éteint|rentré, éteint|rentrée, éteintes",
+    "Les photos sont _ ; Papi les a _.|belles, prises|belles, pris|beaux, prises",
+    "Nos amis sont _ ; ils ont _ des crêpes.|restés, fait|resté, faites|restés, faites",
+    "La clé que tu as _ était _.|trouvée, rouillée|trouvé, rouillée|trouvée, rouillé"
+   ]
+  }
+ ]
+}

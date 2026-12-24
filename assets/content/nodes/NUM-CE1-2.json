@@ -1,0 +1,40 @@
+{
+ "code": "NUM-CE1-2",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CE1",
+ "rang": 19,
+ "notion": "Lire et écrire les nombres en lettres",
+ "jeu": "Nombres en lettres",
+ "interaction": "Relier",
+ "consigne": "Relie le nombre à son écriture.",
+ "regle": "Soixante-dix, c’est 60 et 10. Quatre-vingt-dix, c’est 80 et 10.",
+ "astuce": "Pense à l’addition cachée : soixante-treize, c’est 60 et 13.",
+ "paliers": [
+  {
+   "description": "Jusqu’à 100",
+   "generateur": "nombres-lettres",
+   "reglages": {
+    "min": 20,
+    "max": 69
+   }
+  },
+  {
+   "description": "Jusqu’à 1 000",
+   "generateur": "nombres-lettres",
+   "reglages": {
+    "min": 101,
+    "max": 999
+   }
+  },
+  {
+   "description": "Nombres avec 70, 80, 90",
+   "generateur": "nombres-lettres",
+   "reglages": {
+    "min": 70,
+    "max": 99,
+    "dizaines_difficiles": true
+   }
+  }
+ ]
+}

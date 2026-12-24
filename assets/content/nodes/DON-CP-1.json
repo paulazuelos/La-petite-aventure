@@ -1,0 +1,36 @@
+{
+ "code": "DON-CP-1",
+ "archipel": "Formes et mesures",
+ "branche": "Données et hasard",
+ "classe": "CP",
+ "rang": 1,
+ "notion": "Remplir un tableau à double entrée",
+ "jeu": "Le tableau à trous",
+ "interaction": "Glisser",
+ "consigne": "Range chaque objet dans la bonne case.",
+ "regle": "Chaque case correspond à une ligne et à une colonne.",
+ "astuce": "Suis la ligne avec un doigt et la colonne avec un autre.",
+ "paliers": [
+  {
+   "description": "2 lignes et 2 colonnes",
+   "generateur": "tableau-formes",
+   "reglages": {
+    "taille": 2
+   }
+  },
+  {
+   "description": "3 lignes et 3 colonnes",
+   "generateur": "tableau-formes",
+   "reglages": {
+    "taille": 3
+   }
+  },
+  {
+   "description": "Compter les objets de chaque case",
+   "generateur": "compter-cases",
+   "reglages": {
+    "consigne": "Compte bien, puis touche le bon nombre."
+   }
+  }
+ ]
+}

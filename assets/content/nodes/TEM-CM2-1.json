@@ -1,0 +1,36 @@
+{
+ "code": "TEM-CM2-1",
+ "archipel": "Formes et mesures",
+ "branche": "Temps",
+ "classe": "CM2",
+ "rang": 8,
+ "notion": "Calculer des durées avec des secondes",
+ "jeu": "Durées",
+ "interaction": "Horloge",
+ "consigne": "Calcule la durée.",
+ "regle": "60 secondes font 1 minute. On regroupe par 60, pas par 100.",
+ "astuce": "Ajoute les secondes ensemble, puis échange 60 contre 1 minute.",
+ "paliers": [
+  {
+   "description": "Minutes et secondes",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "secondes"
+   }
+  },
+  {
+   "description": "Heures, minutes et secondes",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "hms"
+   }
+  },
+  {
+   "description": "Problème avec plusieurs durées",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "tours"
+   }
+  }
+ ]
+}

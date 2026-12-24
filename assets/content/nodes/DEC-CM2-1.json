@@ -1,0 +1,95 @@
+{
+ "code": "DEC-CM2-1",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "CM2",
+ "rang": 12,
+ "notion": "Lire avec fluidité, repère de 120 mots par minute",
+ "jeu": "La course du lecteur",
+ "interaction": "Texte",
+ "consigne": "Lis le texte, puis réponds aux questions.",
+ "regle": "La bonne vitesse est celle qui te permet de tout comprendre.",
+ "astuce": "Si tu perds le fil, reviens au début de la phrase, pas du texte.",
+ "paliers": [
+  {
+   "description": "Texte de 90 mots, 2 questions",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Le courrier du matin contenait une lettre sans timbre ni adresse. Seul un prénom était écrit : Éloi. À l’intérieur, une phrase : « Regarde sous la troisième marche. » Éloi descendit l’escalier du jardin, le cœur battant. Sous la pierre, il trouva une boîte en fer. Elle contenait une photo jaunie : un garçon, assis sur la même marche, avec les mêmes oreilles décollées que lui. Au dos, une date : 1958. Éloi leva les yeux. À la fenêtre, son grand-père l’observait en faisant semblant de lire son journal, qu’il tenait à l’envers.",
+     "questions": [
+      "Qui est sans doute le garçon de la photo ?|son grand-père|son frère|un voisin",
+      "À quoi voit-on que le grand-père fait semblant de lire ?|le journal est à l’envers|il dort|il n’a pas ses lunettes"
+     ]
+    },
+    {
+     "texte": "La nuit du 14 avril 1912, un paquebot géant heurta un iceberg dans l’océan Atlantique. On le disait insubmersible. Le Titanic coula pourtant en moins de trois heures. À bord se trouvaient plus de deux mille deux cents personnes, mais les canots ne pouvaient en accueillir que la moitié. Après ce drame, les règles changèrent. Chaque navire dut emporter assez de canots pour tous. Une patrouille fut aussi créée pour surveiller les glaces ; elle existe encore aujourd’hui. L’épave, elle, ne fut retrouvée qu’en 1985, à près de quatre mille mètres de profondeur.",
+     "questions": [
+      "Que signifie « insubmersible » ?|qui ne peut pas couler|qui va très vite|qui résiste au feu",
+      "Quelle règle a changé après le naufrage ?|assez de canots pour tous|interdiction de naviguer la nuit|des bateaux plus petits"
+     ]
+    },
+    {
+     "texte": "Ma grand-mère prétend que les maisons ont une mémoire. Quand elle entre dans une pièce vide, elle ferme les yeux et respire. « Ici, on a ri », dit-elle, ou bien : « Ici, on a attendu quelqu’un. » Mon frère lève les yeux au ciel. Moi, je n’osais rien dire. Mais hier, dans le grenier de notre nouvelle maison, j’ai fermé les yeux à mon tour. J’ai senti la cire, la pomme et, je crois, un peu de chagrin. En rouvrant les yeux, j’ai vu, gravés sur la poutre, deux prénoms et le mot « adieu ».",
+     "questions": [
+      "Que pense le frère de cette idée ?|il n’y croit pas|il a peur|il l’admire",
+      "Qu’y avait-il sur la poutre ?|deux prénoms et « adieu »|une photo|une date"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 105 mots, 3 questions",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Pourquoi le ciel est-il bleu ? La lumière du soleil nous semble blanche, mais elle est faite de toutes les couleurs de l’arc-en-ciel. Quand elle traverse l’air, elle rencontre de minuscules particules qui la dispersent. Le bleu est beaucoup plus dispersé que le rouge : il part dans toutes les directions et nous arrive de partout à la fois. Voilà pourquoi le ciel entier paraît bleu. Le soir, le soleil est bas et sa lumière traverse une couche d’air bien plus épaisse. Le bleu s’est perdu en chemin ; il ne reste que les teintes orange et rouges. Sur la Lune, où il n’y a pas d’air, le ciel est noir, même en plein jour.",
+     "questions": [
+      "De quoi est faite la lumière blanche ?|de toutes les couleurs|de bleu seulement|de particules d’air",
+      "Pourquoi le ciel est-il rouge le soir ?|la lumière traverse plus d’air|le soleil refroidit|la Lune se lève",
+      "Pourquoi le ciel est-il noir sur la Lune ?|il n’y a pas d’air|il y fait toujours nuit|elle est trop loin du Soleil"
+     ]
+    },
+    {
+     "texte": "Le concours commençait à dix heures. À neuf heures cinquante, Noé n’avait toujours pas retrouvé son robot. Il l’avait laissé sur l’établi, batterie chargée, prêt à partir. « Il ne s’est quand même pas sauvé tout seul ! » s’énerva sa sœur. Noé s’arrêta net. Et s’il s’était sauvé, justement ? La veille, il lui avait appris à suivre la lumière. Il regarda la fenêtre : le soleil entrait en biais et dessinait un long chemin jusqu’à la porte du jardin. Noé suivit le rayon. Le petit robot était là, au milieu des tulipes, immobile, face au soleil. Il ne gagna pas le concours, faute de temps. Mais le jury lui décerna le prix de la curiosité.",
+     "questions": [
+      "Pourquoi le robot est-il parti ?|il suivait la lumière|on l’a volé|il était cassé",
+      "Où Noé le retrouve-t-il ?|dans les tulipes|sur l’établi|sous la porte",
+      "Pourquoi ne gagne-t-il pas le concours ?|il a manqué de temps|son robot est laid|il est arrivé la veille"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 120 mots, 3 questions",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Tout le monde, au village, évitait la maison de madame Vasseur. On disait qu’elle détestait les enfants. Ses volets restaient clos, et son jardin n’était qu’une forêt de ronces. Quand le ballon de Malik passa par-dessus le mur, ses amis se dispersèrent. Lui resta. Il sonna. Longtemps, rien. Puis la porte s’entrouvrit. « Le ballon, je sais », dit une voix. Elle le lui tendit : il était propre, regonflé. Dans l’entrée, Malik aperçut une étagère. Onze ballons y étaient alignés, chacun avec une étiquette et une date. « Personne n’est jamais venu les réclamer », ajouta-t-elle. Malik baissa la tête. Le samedi suivant, onze enfants attendaient devant la grille, avec des sécateurs.",
+     "questions": [
+      "Pourquoi y a-t-il onze ballons ?|les enfants n’osaient pas les réclamer|elle les vend|elle les a volés",
+      "Que vont faire les enfants avec les sécateurs ?|nettoyer son jardin|couper les ballons|cueillir des fleurs pour eux",
+      "Pourquoi Malik baisse-t-il la tête ?|il a honte|il cherche son ballon|il a sommeil"
+     ]
+    },
+    {
+     "texte": "Il y a dix mille ans, les hommes vivaient de chasse et de cueillette. Ils se déplaçaient sans cesse. Puis, dans plusieurs régions du monde, certains commencèrent à semer des graines et à garder des animaux. Ce fut une véritable révolution. Pour surveiller leurs champs, ils s’installèrent dans des villages. Ils inventèrent des poteries pour conserver les récoltes. Mais ce changement n’eut pas que des avantages : leur nourriture devint moins variée, le travail plus dur, et les maladies circulèrent plus facilement entre voisins. Les squelettes de cette époque montrent même que les premiers agriculteurs étaient plus petits que les chasseurs. Pourtant, grâce aux réserves, on put nourrir plus d’enfants, et la population augmenta.",
+     "questions": [
+      "Pourquoi les hommes s’installent-ils dans des villages ?|pour surveiller leurs champs|pour chasser mieux|pour fuir le froid",
+      "Quel est un inconvénient de ce changement ?|une nourriture moins variée|moins d’enfants|plus de voyages",
+      "Qu’est-ce qui permit à la population d’augmenter ?|les réserves|la chasse|les poteries décorées"
+     ]
+    }
+   ]
+  }
+ ]
+}

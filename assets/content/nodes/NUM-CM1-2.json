@@ -1,0 +1,48 @@
+{
+ "code": "NUM-CM1-2",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CM1",
+ "rang": 25,
+ "notion": "Reconnaître les multiples de 2, 5 et 10",
+ "jeu": "Le filet à multiples",
+ "interaction": "Choisir",
+ "consigne": "Attrape les multiples demandés.",
+ "regle": "Un multiple de 5 finit par 0 ou 5, un multiple de 2 par 0, 2, 4, 6 ou 8.",
+ "astuce": "Regarde seulement le dernier chiffre.",
+ "paliers": [
+  {
+   "description": "Multiples de 2 et de 10",
+   "generateur": "multiples",
+   "reglages": {
+    "de": [
+     2,
+     10
+    ],
+    "max": 150
+   }
+  },
+  {
+   "description": "Multiples de 5",
+   "generateur": "multiples",
+   "reglages": {
+    "de": [
+     5
+    ],
+    "max": 120
+   }
+  },
+  {
+   "description": "Multiples de deux nombres à la fois",
+   "generateur": "multiples",
+   "reglages": {
+    "de": [
+     2,
+     5
+    ],
+    "max": 100,
+    "ensemble": true
+   }
+  }
+ ]
+}

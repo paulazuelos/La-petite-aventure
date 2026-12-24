@@ -1,0 +1,40 @@
+{
+ "code": "FRA-CM1-2",
+ "archipel": "Nombres",
+ "branche": "Fractions et décimaux",
+ "classe": "CM1",
+ "rang": 6,
+ "notion": "Comparer des décimaux jusqu’aux centièmes",
+ "jeu": "Ranger",
+ "interaction": "Ordonner",
+ "consigne": "Range du plus petit au plus grand.",
+ "regle": "On compare la partie entière, puis les dixièmes, puis les centièmes.",
+ "astuce": "Ajoute un zéro : 3,5 devient 3,50, plus grand que 3,27.",
+ "paliers": [
+  {
+   "description": "Un chiffre après la virgule",
+   "generateur": "ranger",
+   "reglages": {
+    "decimales": 1,
+    "nombre": 3
+   }
+  },
+  {
+   "description": "Deux chiffres après la virgule",
+   "generateur": "ranger",
+   "reglages": {
+    "decimales": 2,
+    "nombre": 3
+   }
+  },
+  {
+   "description": "Nombre de chiffres différent, comme 3,5 et 3,27",
+   "generateur": "ranger",
+   "reglages": {
+    "decimales": 2,
+    "nombre": 4,
+    "longueurs_melangees": true
+   }
+  }
+ ]
+}

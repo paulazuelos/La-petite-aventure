@@ -1,0 +1,82 @@
+{
+ "code": "MOT-CM2-2",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CM2",
+ "rang": 17,
+ "notion": "Choisir entre -é et -er, leur et leurs, c’est et s’est",
+ "jeu": "Le bon jumeau",
+ "interaction": "Choisir",
+ "consigne": "Choisis la bonne écriture.",
+ "regle": "Après à, de, pour ou le verbe aller, on écrit -er : il va jouer. Après avoir, on écrit -é : il a joué.",
+ "astuce": "Remplace par vendre ou vendu : vendre donne -er, vendu donne -é.",
+ "paliers": [
+  {
+   "description": "-é ou -er",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "é",
+     "er"
+    ],
+    "mot": true
+   },
+   "questions": [
+    "Il va chant_.|er|é",
+    "Il a chant_.|é|er",
+    "Nous devons parl_.|er|é",
+    "La porte est ferm_e.|é|er",
+    "Tu peux entr_.|er|é",
+    "Elle a trouv_ la clé.|é|er",
+    "Pour gagn_, il faut courir.|er|é",
+    "Le gâteau est décor_.|é|er",
+    "Je veux jou_.|er|é",
+    "Ils ont dans_ toute la nuit.|é|er",
+    "Il commence à neig_.|er|é",
+    "Papa a prépar_ le repas.|é|er"
+   ]
+  },
+  {
+   "description": "leur ou leurs",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "Ils rangent _ cahiers.|leurs|leur",
+    "Les oiseaux regagnent _ nid.|leur|leurs",
+    "Je _ parle souvent.|leur|leurs",
+    "Les élèves lisent _ livres.|leurs|leur",
+    "Mes voisins sortent _ chien.|leur|leurs",
+    "Nous _ donnons des bonbons.|leur|leurs",
+    "Elles ont mis _ gants.|leurs|leur",
+    "Ils aiment _ maison.|leur|leurs",
+    "Les fées agitent _ baguettes.|leurs|leur",
+    "Dis-_ de venir.|leur|leurs",
+    "Ils ont fait _ devoirs.|leurs|leur",
+    "Les cyclistes gonflent _ pneus.|leurs|leur"
+   ]
+  },
+  {
+   "description": "c’est ou s’est, puis tous mélangés",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "Il _ trompé.|s’est|c’est",
+    "_ mon anniversaire.|C’est|S’est",
+    "Elle _ endormie.|s’est|c’est",
+    "_ la fin du film.|C’est|S’est",
+    "Le chat _ caché.|s’est|c’est",
+    "_ toi qui as gagné ?|C’est|S’est",
+    "Tom _ blessé au genou.|s’est|c’est",
+    "_ une bonne idée.|C’est|S’est",
+    "Ils prennent _ vélos.|leurs|leur",
+    "Il va _ promener.|se|ce",
+    "Je _ ai écrit.|leur|leurs",
+    "Il faut mang_ des légumes.|er|é"
+   ]
+  }
+ ]
+}

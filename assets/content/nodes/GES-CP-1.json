@@ -1,0 +1,95 @@
+{
+ "code": "GES-CP-1",
+ "archipel": "Écriture",
+ "branche": "Geste",
+ "classe": "CP",
+ "rang": 6,
+ "notion": "Écrire en cursive des lettres et des syllabes",
+ "jeu": "Trace en attaché",
+ "interaction": "Tracer",
+ "consigne": "Écris en attaché, entre les lignes.",
+ "regle": "En cursive, les lettres sont posées sur la ligne et attachées entre elles.",
+ "astuce": "Les boucles du l et du b montent haut, celles du e restent petites.",
+ "paliers": [
+  {
+   "description": "Lettres seules",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e",
+     "f",
+     "g",
+     "h",
+     "i",
+     "j",
+     "k",
+     "l",
+     "m",
+     "n",
+     "o",
+     "p",
+     "q",
+     "r",
+     "s",
+     "t",
+     "u",
+     "v",
+     "w",
+     "x",
+     "y",
+     "z"
+    ],
+    "attache": true,
+    "couloir": 36
+   }
+  },
+  {
+   "description": "Syllabes de deux lettres",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "lu",
+     "ma",
+     "ti",
+     "pe",
+     "ro",
+     "sa",
+     "vi",
+     "no",
+     "bu",
+     "de",
+     "fa",
+     "ju"
+    ],
+    "attache": true,
+    "couloir": 36
+   }
+  },
+  {
+   "description": "Mots courts",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "vélo",
+     "lune",
+     "moto",
+     "papa",
+     "lit",
+     "sac",
+     "robe",
+     "ami",
+     "jupe",
+     "bol",
+     "nid",
+     "pile"
+    ],
+    "attache": true,
+    "couloir": 36
+   }
+  }
+ ]
+}

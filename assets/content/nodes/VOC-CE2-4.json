@@ -1,0 +1,82 @@
+{
+ "code": "VOC-CE2-4",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CE2",
+ "rang": 18,
+ "notion": "Lire un article de dictionnaire",
+ "jeu": "Ouvre le dictionnaire",
+ "interaction": "Choisir",
+ "consigne": "Lis l’article, puis réponds.",
+ "regle": "Un article donne la nature du mot, son genre et ses sens numérotés.",
+ "astuce": "Lis l’exemple en italique : il aide à choisir le sens.",
+ "paliers": [
+  {
+   "description": "Trouver la nature du mot",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "nom",
+     "verbe",
+     "adjectif"
+    ]
+   },
+   "questions": [
+    "bondir : sauter d’un coup. Le chat bondit.|verbe|nom|adjectif",
+    "courageux : qui n’a pas peur. Un pompier courageux.|adjectif|nom|verbe",
+    "cabane : petite maison en bois.|nom|verbe|adjectif",
+    "grignoter : manger petit à petit.|verbe|nom|adjectif",
+    "tiède : ni chaud ni froid.|adjectif|verbe|nom",
+    "marin : personne qui travaille en mer.|nom|verbe|adjectif",
+    "frémir : trembler un peu.|verbe|adjectif|nom",
+    "fragile : qui se casse facilement.|adjectif|nom|verbe",
+    "orage : pluie avec du tonnerre.|nom|adjectif|verbe",
+    "enfouir : cacher dans la terre.|verbe|nom|adjectif"
+   ]
+  },
+  {
+   "description": "Trouver la bonne définition parmi 2",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "sens 1",
+     "sens 2"
+    ]
+   },
+   "questions": [
+    "glace\n1. dessert très froid\n2. miroir\n« une glace à la fraise »|sens 1|sens 2",
+    "glace\n1. dessert très froid\n2. miroir\n« se coiffer devant la glace »|sens 2|sens 1",
+    "feuille\n1. partie plate d’une plante\n2. morceau de papier\n« une feuille de chêne »|sens 1|sens 2",
+    "feuille\n1. partie plate d’une plante\n2. morceau de papier\n« une feuille quadrillée »|sens 2|sens 1",
+    "bouton\n1. pièce qui ferme un vêtement\n2. fleur pas encore ouverte\n« un bouton de rose »|sens 2|sens 1",
+    "bouton\n1. pièce qui ferme un vêtement\n2. fleur pas encore ouverte\n« recoudre un bouton »|sens 1|sens 2",
+    "carte\n1. dessin d’un pays\n2. petit carton pour jouer\n« une carte de France »|sens 1|sens 2",
+    "carte\n1. dessin d’un pays\n2. petit carton pour jouer\n« une carte de pique »|sens 2|sens 1",
+    "lit\n1. meuble pour dormir\n2. endroit où coule une rivière\n« la rivière sort de son lit »|sens 2|sens 1",
+    "lit\n1. meuble pour dormir\n2. endroit où coule une rivière\n« faire son lit »|sens 1|sens 2"
+   ]
+  },
+  {
+   "description": "Trouver la bonne définition parmi 3",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "sens 1",
+     "sens 2",
+     "sens 3"
+    ]
+   },
+   "questions": [
+    "pièce\n1. partie d’une maison\n2. monnaie\n3. spectacle\n« une pièce de théâtre »|sens 3|sens 1|sens 2",
+    "pièce\n1. partie d’une maison\n2. monnaie\n3. spectacle\n« une pièce de 2 euros »|sens 2|sens 1|sens 3",
+    "pièce\n1. partie d’une maison\n2. monnaie\n3. spectacle\n« un logement de trois pièces »|sens 1|sens 2|sens 3",
+    "langue\n1. organe dans la bouche\n2. façon de parler d’un pays\n3. longue bande\n« apprendre une langue »|sens 2|sens 1|sens 3",
+    "langue\n1. organe dans la bouche\n2. façon de parler d’un pays\n3. longue bande\n« une langue de sable »|sens 3|sens 1|sens 2",
+    "langue\n1. organe dans la bouche\n2. façon de parler d’un pays\n3. longue bande\n« tirer la langue »|sens 1|sens 2|sens 3",
+    "tour\n1. bâtiment très haut\n2. promenade\n3. ruse amusante\n« jouer un tour à quelqu’un »|sens 3|sens 1|sens 2",
+    "tour\n1. bâtiment très haut\n2. promenade\n3. ruse amusante\n« faire un tour à vélo »|sens 2|sens 1|sens 3",
+    "tour\n1. bâtiment très haut\n2. promenade\n3. ruse amusante\n« la tour du château »|sens 1|sens 2|sens 3"
+   ]
+  }
+ ]
+}

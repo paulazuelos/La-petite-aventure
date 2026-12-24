@@ -1,0 +1,63 @@
+{
+ "code": "GRA-CE2-1",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CE2",
+ "rang": 7,
+ "notion": "Reconnaître les classes de mots, adverbe compris",
+ "jeu": "Le tri des mots",
+ "interaction": "Glisser",
+ "consigne": "Range chaque mot dans sa boîte.",
+ "regle": "L’adverbe ne s’accorde jamais : vite, demain, souvent.",
+ "astuce": "Mets la phrase au pluriel : l’adverbe ne bouge pas.",
+ "paliers": [
+  {
+   "description": "Cinq classes de mots",
+   "generateur": "tri",
+   "reglages": {
+    "objets": 7
+   },
+   "questions": [
+    "pronom:nous,elle;adjectif:bleu,joyeux;nom propre:Marie,Rome;déterminant:ces,mon;verbe:finir,aller",
+    "pronom:ils,vous;adjectif:grand,rapide;nom propre:Hugo,Espagne;déterminant:une,cette;verbe:dire,sauter",
+    "pronom:tu,elles;adjectif:triste,lourd;nom propre:Nice,Léa;déterminant:des,leur;verbe:prendre,venir",
+    "pronom:je,il;adjectif:propre,vert;nom propre:Rhône,Tom;déterminant:notre,la;verbe:voir,grandir"
+   ]
+  },
+  {
+   "description": "Avec l’adverbe",
+   "generateur": "tri",
+   "reglages": {
+    "objets": 7
+   },
+   "questions": [
+    "adverbe:souvent,doucement,jamais;adjectif:doux,grand,rouge;verbe:courir,parler,tenir",
+    "adverbe:demain,vraiment,trop;adjectif:vrai,petit,calme;nom:jour,ville,main",
+    "adverbe:lentement,toujours,très;adjectif:lent,jaune,neuf;verbe:rire,ouvrir,finir",
+    "adverbe:hier,facilement,encore;adjectif:facile,long,sale;nom:année,pont,oiseau",
+    "adverbe:rapidement,ici,beaucoup;adjectif:rapide,froid,beau;verbe:manger,vouloir,partir"
+   ]
+  },
+  {
+   "description": "Mots pièges dans une phrase",
+   "generateur": "choix",
+   "reglages": {
+    "consigne": "Quelle est la classe du mot en couleur ?"
+   },
+   "questions": [
+    "Il court *vite*.|adverbe|adjectif|nom",
+    "Une *rapide* gazelle bondit.|adjectif|adverbe|verbe",
+    "Elle *porte* un sac.|verbe|nom|adjectif",
+    "La *porte* claque.|nom|verbe|adjectif",
+    "Il chante *fort*.|adverbe|adjectif|nom",
+    "Un homme *fort* arrive.|adjectif|adverbe|verbe",
+    "*Le* chat miaule.|déterminant|pronom|nom",
+    "Je *le* vois.|pronom|déterminant|verbe",
+    "La *ferme* est grande.|nom|verbe|adverbe",
+    "Il *ferme* la fenêtre.|verbe|nom|adjectif",
+    "Le *bleu* du ciel|nom|adjectif|adverbe",
+    "Un pull *bleu*|adjectif|nom|adverbe"
+   ]
+  }
+ ]
+}

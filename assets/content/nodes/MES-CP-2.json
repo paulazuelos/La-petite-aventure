@@ -1,0 +1,66 @@
+{
+ "code": "MES-CP-2",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "CP",
+ "rang": 5,
+ "notion": "Comparer des masses",
+ "jeu": "La balance des animaux",
+ "interaction": "Glisser",
+ "consigne": "Range du plus léger au plus lourd.",
+ "regle": "Sur la balance, le côté qui descend est le plus lourd.",
+ "astuce": "Si A est plus lourd que B, et B que C, alors A est plus lourd que C.",
+ "paliers": [
+  {
+   "description": "2 objets",
+   "generateur": "ordre",
+   "reglages": {
+    "nombre": 2
+   },
+   "questions": [
+    "img:pomme|img:pasteque",
+    "img:cerise|img:melon",
+    "img:souris|img:chien",
+    "img:crayon|img:marteau",
+    "img:fourmi|img:lapin",
+    "img:fraise|img:ananas",
+    "img:chaussette|img:chaise",
+    "img:poussin|img:vache"
+   ]
+  },
+  {
+   "description": "3 objets",
+   "generateur": "ordre",
+   "reglages": {
+    "nombre": 3
+   },
+   "questions": [
+    "img:cerise|img:orange|img:melon",
+    "img:fourmi|img:chat|img:cheval",
+    "img:cle|img:livre|img:chaise",
+    "img:poussin|img:poule|img:mouton",
+    "img:fraise|img:pomme|img:pasteque",
+    "img:velo|img:voiture|img:camion",
+    "img:souris|img:renard|img:ours",
+    "img:crayon|img:marteau|img:canape"
+   ]
+  },
+  {
+   "description": "3 objets, deux pesées à comparer",
+   "generateur": "ordre",
+   "reglages": {
+    "nombre": 3
+   },
+   "questions": [
+    "Le chien est plus lourd que le chat. Le chat est plus lourd que la souris.>img:souris|img:chat|img:chien",
+    "Le lion est plus lourd que le loup. Le loup est plus lourd que le renard.>img:renard|img:loup|img:lion",
+    "La pomme est plus légère que la poire. La poire est plus légère que l’orange.>img:pomme|img:poire|img:orange",
+    "Le livre est plus lourd que la balle. La balle est plus lourde que le crayon.>img:crayon|img:balle|img:livre",
+    "Le singe est plus léger que le cochon. Le cochon est plus léger que l’ours.>img:singe|img:cochon|img:ours",
+    "Le citron est plus lourd que le kiwi. Le kiwi est plus lourd que la fraise.>img:fraise|img:kiwi|img:citron",
+    "Le tambour est plus léger que la guitare. La guitare est plus légère que la télé.>img:tambour|img:guitare|img:tele",
+    "La poule est plus lourde que le hibou. Le hibou est plus lourd que le poussin.>img:poussin|img:hibou|img:poule"
+   ]
+  }
+ ]
+}

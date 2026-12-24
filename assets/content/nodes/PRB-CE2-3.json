@@ -1,0 +1,40 @@
+{
+ "code": "PRB-CE2-3",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "CE2",
+ "rang": 11,
+ "notion": "Compter toutes les combinaisons possibles",
+ "jeu": "Les tenues du pirate",
+ "interaction": "Pavé",
+ "consigne": "Combien de tenues différentes ?",
+ "regle": "Avec 3 chapeaux et 4 vestes, on fait 3 × 4 = 12 tenues.",
+ "astuce": "Range les tenues dans un tableau à double entrée.",
+ "paliers": [
+  {
+   "description": "2 hauts et 2 bas",
+   "generateur": "probleme",
+   "questions": [
+    "2 hauts et {b} bas. Combien de tenues différentes ?|2*b|b:2-3|tenues",
+    "{a} hauts et 2 bas. Combien de tenues différentes ?|2*a|a:2-4|tenues",
+    "2 chapeaux et {b} foulards. Combien de tenues différentes ?|2*b|b:2-4|tenues"
+   ]
+  },
+  {
+   "description": "3 hauts et 4 bas",
+   "generateur": "probleme",
+   "questions": [
+    "{a} hauts et {b} bas. Combien de tenues différentes ?|a*b|a:3-5,b:3-6|tenues",
+    "{a} chapeaux et {b} vestes. Combien de tenues différentes ?|a*b|a:3-5,b:3-6|tenues"
+   ]
+  },
+  {
+   "description": "Trouver le nombre de bas à partir du total",
+   "generateur": "probleme",
+   "questions": [
+    "{a*b} tenues avec {a} hauts. Combien de bas ?|b|a:2-5,b:2-6|bas",
+    "{a*b} tenues avec {b} bas. Combien de hauts ?|a|a:2-6,b:2-5|hauts"
+   ]
+  }
+ ]
+}

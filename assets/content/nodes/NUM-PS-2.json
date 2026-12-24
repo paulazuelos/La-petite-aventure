@@ -1,0 +1,38 @@
+{
+ "code": "NUM-PS-2",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "PS",
+ "rang": 2,
+ "notion": "Reconnaître une petite quantité d’un coup d’œil",
+ "jeu": "Coup d’œil",
+ "interaction": "Choisir",
+ "consigne": "Combien de points as-tu vus ?",
+ "regle": "On peut voir combien il y en a sans compter.",
+ "astuce": "Regarde bien : deux ensemble et encore un, cela fait trois.",
+ "paliers": [
+  {
+   "description": "1 ou 2 points",
+   "generateur": "coup-d-oeil",
+   "reglages": {
+    "max": 2,
+    "choix": 2
+   }
+  },
+  {
+   "description": "De 1 à 3 points du dé",
+   "generateur": "coup-d-oeil",
+   "reglages": {
+    "max": 3
+   }
+  },
+  {
+   "description": "De 1 à 3, points en désordre",
+   "generateur": "coup-d-oeil",
+   "reglages": {
+    "max": 3,
+    "desordre": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "GES-MS-2",
+ "archipel": "Écriture",
+ "branche": "Geste",
+ "classe": "MS",
+ "rang": 3,
+ "notion": "Tracer les chiffres de 1 à 6",
+ "jeu": "Trace les chiffres",
+ "interaction": "Tracer",
+ "consigne": "Trace le chiffre. Commence au point.",
+ "regle": "Chaque chiffre se trace dans un sens précis.",
+ "astuce": "Suis la petite flèche avec ton doigt.",
+ "paliers": [
+  {
+   "description": "1, 2 et 3 avec le modèle",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "1",
+     "2",
+     "3"
+    ]
+   }
+  },
+  {
+   "description": "4, 5 et 6 avec le modèle",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "4",
+     "5",
+     "6"
+    ]
+   }
+  },
+  {
+   "description": "De 1 à 6, sans modèle",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "sans_modele": true
+   }
+  }
+ ]
+}

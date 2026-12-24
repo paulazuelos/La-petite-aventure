@@ -1,0 +1,51 @@
+{
+ "code": "CAL-CE1-1",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CE1",
+ "rang": 8,
+ "notion": "Tables de multiplication",
+ "jeu": "Multiplication",
+ "interaction": "Pavé",
+ "consigne": "Calcule.",
+ "regle": "3 × 4, c’est 4 + 4 + 4, et 3 × 4 = 4 × 3.",
+ "astuce": "Pars d’un résultat que tu connais : 6 × 7, c’est 5 × 7 et encore 7.",
+ "paliers": [
+  {
+   "description": "Tables de 2, 5 et 10",
+   "generateur": "probleme",
+   "questions": [
+    "2 × {b}|2*b|b:2-10",
+    "5 × {b}|5*b|b:2-10",
+    "10 × {b}|10*b|b:2-10",
+    "{b} × 2|2*b|b:2-10",
+    "{b} × 5|5*b|b:2-10",
+    "{b} × 10|10*b|b:2-10"
+   ]
+  },
+  {
+   "description": "Tables de 3 et 4",
+   "generateur": "probleme",
+   "questions": [
+    "3 × {b}|3*b|b:2-10",
+    "4 × {b}|4*b|b:2-10",
+    "{b} × 3|3*b|b:2-10",
+    "{b} × 4|4*b|b:2-10"
+   ]
+  },
+  {
+   "description": "Tables de 6 à 9",
+   "generateur": "probleme",
+   "questions": [
+    "6 × {b}|6*b|b:2-10",
+    "7 × {b}|7*b|b:2-10",
+    "8 × {b}|8*b|b:2-10",
+    "9 × {b}|9*b|b:2-10",
+    "{b} × 6|6*b|b:2-10",
+    "{b} × 7|7*b|b:2-10",
+    "{b} × 8|8*b|b:2-10",
+    "{b} × 9|9*b|b:2-10"
+   ]
+  }
+ ]
+}

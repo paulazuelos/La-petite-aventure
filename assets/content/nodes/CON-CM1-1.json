@@ -1,0 +1,84 @@
+{
+ "code": "CON-CM1-1",
+ "archipel": "Langue",
+ "branche": "Conjugaison",
+ "classe": "CM1",
+ "rang": 6,
+ "notion": "Présent, imparfait et futur des trois groupes",
+ "jeu": "La machine à conjuguer",
+ "interaction": "Choisir",
+ "consigne": "Choisis la bonne forme du verbe.",
+ "regle": "Au 2e groupe, on entend -iss- avec nous : nous finissons.",
+ "astuce": "Pour garder le bon son, écris nous mangeons et nous lançons.",
+ "paliers": [
+  {
+   "description": "1er groupe : -cer, -ger, -yer",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "manger",
+     "nager",
+     "plonger",
+     "ranger",
+     "lancer",
+     "placer",
+     "commencer",
+     "avancer",
+     "nettoyer",
+     "essuyer",
+     "appuyer",
+     "changer"
+    ],
+    "temps": [
+     "present",
+     "imparfait"
+    ],
+    "fautes": true
+   }
+  },
+  {
+   "description": "2e groupe : finir, choisir",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "finir",
+     "choisir",
+     "grandir",
+     "rougir",
+     "remplir",
+     "obéir",
+     "réussir",
+     "applaudir",
+     "bâtir",
+     "punir"
+    ],
+    "temps": [
+     "present",
+     "imparfait",
+     "futur"
+    ]
+   }
+  },
+  {
+   "description": "3e groupe, trois temps mélangés",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "prendre",
+     "venir",
+     "voir",
+     "faire",
+     "dire",
+     "pouvoir",
+     "vouloir",
+     "aller"
+    ],
+    "temps": [
+     "present",
+     "imparfait",
+     "futur"
+    ]
+   }
+  }
+ ]
+}

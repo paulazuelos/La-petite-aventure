@@ -1,0 +1,69 @@
+{
+ "code": "ACC-CM1-2",
+ "archipel": "Écriture",
+ "branche": "Accords",
+ "classe": "CM1",
+ "rang": 7,
+ "notion": "Accorder le participe passé avec être",
+ "jeu": "Le participe malin",
+ "interaction": "Choisir",
+ "consigne": "Accorde le participe passé.",
+ "regle": "Avec être, le participe passé s’accorde avec le sujet : elles sont parties.",
+ "astuce": "Trouve être, puis demande qui.",
+ "paliers": [
+  {
+   "description": "Sujet au singulier",
+   "generateur": "choix",
+   "questions": [
+    "Elle est _.|partie|parti|partis",
+    "Il est _.|tombé|tombée|tombés",
+    "La neige est _.|tombée|tombé|tombées",
+    "Léo est _.|arrivé|arrivée|arrivés",
+    "Ma tante est _.|venue|venu|venus",
+    "Le bus est _.|passé|passée|passés",
+    "La nuit est _.|arrivée|arrivé|arrivées",
+    "Papi est _.|rentré|rentrée|rentrés",
+    "La fusée est _.|montée|monté|montées",
+    "Le lait est _.|renversé|renversée|renversés",
+    "La tasse est _.|cassée|cassé|cassés",
+    "Hugo est _.|resté|restée|restés"
+   ]
+  },
+  {
+   "description": "Sujet au pluriel",
+   "generateur": "choix",
+   "questions": [
+    "Ils sont _.|arrivés|arrivé|arrivées",
+    "Elles sont _.|parties|partis|partie",
+    "Mes sœurs sont _.|rentrées|rentrés|rentrée",
+    "Les garçons sont _.|tombés|tombées|tombé",
+    "Les lettres sont _.|arrivées|arrivés|arrivée",
+    "Mia et Zoé sont _.|venues|venus|venue",
+    "Léo et Mia sont _.|partis|parties|parti",
+    "Les volets sont _.|fermés|fermées|fermé",
+    "Les feuilles sont _.|tombées|tombés|tombée",
+    "Mes cousins sont _.|restés|restées|resté",
+    "Les vaches sont _.|rentrées|rentrés|rentré",
+    "Les trains sont _.|passés|passées|passé"
+   ]
+  },
+  {
+   "description": "Phrases mêlées, être et avoir",
+   "generateur": "choix",
+   "questions": [
+    "Elles ont _.|mangé|mangées|mangés",
+    "Ils sont _.|sortis|sorti|sorties",
+    "Mia a _.|chanté|chantée|chantés",
+    "Les filles sont _.|allées|allé|allés",
+    "Mes amis ont _.|joué|joués|jouer",
+    "La fleur est _.|fanée|fané|faner",
+    "Nous avons _.|dansé|dansés|danser",
+    "Elle est _.|descendue|descendu|descendus",
+    "Ils ont _.|fini|finis|finit",
+    "Les clés sont _.|perdues|perdus|perdu",
+    "Tu as _.|gagné|gagnés|gagner",
+    "Zoé et Léa ont _.|couru|courues|courus"
+   ]
+  }
+ ]
+}

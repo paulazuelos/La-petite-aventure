@@ -1,0 +1,41 @@
+{
+ "code": "MTF-CE1-1",
+ "archipel": "Nombres",
+ "branche": "Motifs et suites",
+ "classe": "CE1",
+ "rang": 5,
+ "notion": "Continuer une suite de 2 en 2, 5 en 5, 10 en 10",
+ "jeu": "Suites logiques",
+ "interaction": "Pavé",
+ "consigne": "Quel nombre vient après ?",
+ "regle": "Il faut trouver le pas : de combien avance-t-on ?",
+ "astuce": "Vérifie le pas sur deux écarts, pas sur un seul.",
+ "paliers": [
+  {
+   "description": "De 2 en 2 et de 5 en 5",
+   "generateur": "probleme",
+   "questions": [
+    "{2*a}, {2*a+2}, {2*a+4}, _|2*a+6|a:20-200",
+    "{5*a}, {5*a+5}, {5*a+10}, _|5*a+15|a:5-90"
+   ]
+  },
+  {
+   "description": "De 10 en 10 en passant une centaine",
+   "generateur": "probleme",
+   "questions": [
+    "{100*a-20}, {100*a-10}, {100*a}, _|100*a+10|a:2-9",
+    "{100*a-30}, {100*a-20}, {100*a-10}, _|100*a|a:2-10",
+    "{100*a+c-20}, {100*a+c-10}, _, {100*a+c+10}|100*a+c|a:2-8,c:1-9"
+   ]
+  },
+  {
+   "description": "En reculant, de 3 en 3",
+   "generateur": "probleme",
+   "questions": [
+    "{3*a}, {3*a-3}, {3*a-6}, _|3*a-9|a:5-30",
+    "{3*a}, _, {3*a-6}, {3*a-9}|3*a-3|a:5-30",
+    "{a}, {a-10}, {a-20}, _|a-30|a:120-400"
+   ]
+  }
+ ]
+}

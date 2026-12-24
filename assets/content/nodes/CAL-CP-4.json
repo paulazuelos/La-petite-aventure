@@ -1,0 +1,49 @@
+{
+ "code": "CAL-CP-4",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CP",
+ "rang": 7,
+ "notion": "Calculer vite : 9 additions en 3 minutes",
+ "jeu": "Contre la montre",
+ "interaction": "Pavé",
+ "consigne": "Calcule à ton rythme, le sablier tourne.",
+ "regle": "Un résultat appris par cœur arrive tout de suite.",
+ "astuce": "Si tu bloques, passe au suivant : tu y reviendras.",
+ "paliers": [
+  {
+   "description": "3 calculs en une minute, jusqu’à 10",
+   "generateur": "probleme",
+   "reglages": {
+    "serie": 3,
+    "chrono": 60
+   },
+   "questions": [
+    "{a} + {b}|a+b|a:1-9,b:1-9||11-a-b"
+   ]
+  },
+  {
+   "description": "3 calculs en une minute, jusqu’à 20",
+   "generateur": "probleme",
+   "reglages": {
+    "serie": 3,
+    "chrono": 60
+   },
+   "questions": [
+    "{a} + {b}|a+b|a:3-10,b:3-10||21-a-b"
+   ]
+  },
+  {
+   "description": "9 calculs en trois minutes",
+   "generateur": "probleme",
+   "reglages": {
+    "serie": 9,
+    "chrono": 180,
+    "reussite": 7
+   },
+   "questions": [
+    "{a} + {b}|a+b|a:3-10,b:3-10||21-a-b"
+   ]
+  }
+ ]
+}

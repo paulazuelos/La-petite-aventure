@@ -1,0 +1,42 @@
+{
+ "code": "OPE-CE2-1",
+ "archipel": "Calcul",
+ "branche": "Opérations posées",
+ "classe": "CE2",
+ "rang": 3,
+ "notion": "Poser une addition ou une soustraction jusqu’à 10 000",
+ "jeu": "L’atelier des colonnes",
+ "interaction": "Colonnes",
+ "consigne": "Pose et calcule.",
+ "regle": "Chaque chiffre se place sous un chiffre du même rang.",
+ "astuce": "Estime d’abord le résultat avec des nombres ronds.",
+ "paliers": [
+  {
+   "description": "Addition de trois nombres",
+   "generateur": "addition-posee",
+   "reglages": {
+    "min": 300,
+    "max": 3000,
+    "nombres": 3
+   }
+  },
+  {
+   "description": "Soustraction avec une retenue",
+   "generateur": "soustraction-posee",
+   "reglages": {
+    "min": 3000,
+    "max": 9999,
+    "retenue": "une"
+   }
+  },
+  {
+   "description": "Soustraction avec des zéros",
+   "generateur": "soustraction-posee",
+   "reglages": {
+    "min": 3000,
+    "max": 9999,
+    "zeros": true
+   }
+  }
+ ]
+}

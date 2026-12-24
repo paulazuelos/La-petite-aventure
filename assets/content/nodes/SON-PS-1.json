@@ -1,0 +1,63 @@
+{
+ "code": "SON-PS-1",
+ "archipel": "Lecture",
+ "branche": "Sons",
+ "classe": "PS",
+ "rang": 1,
+ "notion": "Reconnaître et comparer des sons",
+ "jeu": "Qui fait ce bruit ?",
+ "interaction": "Choisir",
+ "consigne": "Écoute bien. Qui fait ce bruit ?",
+ "regle": "Chaque animal et chaque objet a son bruit. Le chien aboie, la cloche sonne.",
+ "astuce": "Ferme les yeux pour mieux écouter.",
+ "paliers": [
+  {
+   "description": "2 bruits très différents",
+   "generateur": "choix",
+   "questions": [
+    "Miaou !|img:chat|img:camion",
+    "Ouaf ! Ouaf !|img:chien|img:fleur",
+    "Meuh !|img:vache|img:chaise",
+    "Tchou-tchou !|img:train|img:pomme",
+    "Boum ! Boum ! Boum !|img:tambour|img:lapin",
+    "Vroum ! Vroum !|img:voiture|img:arbre",
+    "Cocorico !|img:coq|img:bateau",
+    "Bêêê !|img:mouton|img:velo",
+    "Dring ! Dring !|img:telephone|img:banane",
+    "Bzzz… Bzzz…|img:abeille|img:lit"
+   ]
+  },
+  {
+   "description": "3 bruits d’animaux ou d’objets",
+   "generateur": "choix",
+   "questions": [
+    "Meuh !|img:vache|img:chien|img:guitare",
+    "Coin-coin !|img:canard|img:chat|img:train",
+    "Vroum ! Vroum !|img:moto|img:mouton|img:telephone",
+    "Ouaf ! Ouaf !|img:chien|img:poule|img:tambour",
+    "Miaou !|img:chat|img:cheval|img:voiture",
+    "Cocorico !|img:coq|img:vache|img:bus",
+    "Hihihi !|img:cheval|img:poussin|img:moto",
+    "Pouet ! Pouet !|img:trompette|img:lion|img:chat",
+    "Bzzz… Bzzz…|img:abeille|img:cochon|img:camion",
+    "Plic ! Ploc ! Plic !|img:pluie|img:soleil|img:chien"
+   ]
+  },
+  {
+   "description": "4 bruits proches",
+   "generateur": "choix",
+   "questions": [
+    "Coin-coin !|img:canard|img:poule|img:coq|img:poussin",
+    "Cocorico !|img:coq|img:canard|img:poule|img:hibou",
+    "Cot-cot-cot !|img:poule|img:coq|img:canard|img:poussin",
+    "Hou… Hou…|img:hibou|img:coq|img:canard|img:loup",
+    "Bêêê !|img:mouton|img:vache|img:cheval|img:cochon",
+    "Meuh !|img:vache|img:mouton|img:cochon|img:cheval",
+    "Groin ! Groin !|img:cochon|img:vache|img:mouton|img:chien",
+    "Piou-piou !|img:poussin|img:canard|img:coq|img:poule",
+    "Ahouuu !|img:loup|img:chien|img:lion|img:chat",
+    "Hihihi !|img:cheval|img:vache|img:mouton|img:cochon"
+   ]
+  }
+ ]
+}

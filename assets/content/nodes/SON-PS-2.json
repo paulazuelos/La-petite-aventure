@@ -1,0 +1,38 @@
+{
+ "code": "SON-PS-2",
+ "archipel": "Lecture",
+ "branche": "Sons",
+ "classe": "PS",
+ "rang": 2,
+ "notion": "Scander les syllabes d’un mot",
+ "jeu": "Frappe les syllabes",
+ "interaction": "Rythmer",
+ "consigne": "Frappe le tambour en disant le mot.",
+ "regle": "Un mot se découpe en morceaux. Pour cha-peau, je frappe deux fois.",
+ "astuce": "Dis le mot lentement, comme un robot.",
+ "paliers": [
+  {
+   "description": "Mots de 1 ou 2 syllabes, le compagnon frappe avec l’enfant",
+   "generateur": "syllabes",
+   "reglages": {
+    "max": 2,
+    "montrer": true
+   }
+  },
+  {
+   "description": "Mots de 2 syllabes",
+   "generateur": "syllabes",
+   "reglages": {
+    "min": 2,
+    "max": 2
+   }
+  },
+  {
+   "description": "Mots de 1 à 3 syllabes",
+   "generateur": "syllabes",
+   "reglages": {
+    "max": 3
+   }
+  }
+ ]
+}

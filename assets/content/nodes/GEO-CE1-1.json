@@ -1,0 +1,65 @@
+{
+ "code": "GEO-CE1-1",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CE1",
+ "rang": 9,
+ "notion": "Reconnaître le triangle rectangle, le cercle et la pyramide",
+ "jeu": "La chasse aux formes",
+ "interaction": "Choisir",
+ "consigne": "Touche la bonne figure.",
+ "regle": "Un triangle rectangle a un angle droit, comme le coin d’une feuille.",
+ "astuce": "Cherche le coin bien carré.",
+ "paliers": [
+  {
+   "description": "Triangle et triangle rectangle",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "triangle-rectangle",
+     "equilateral",
+     "quelconque",
+     "carre",
+     "rectangle"
+    ],
+    "cibles": [
+     "triangle-rectangle"
+    ],
+    "tourne": true
+   }
+  },
+  {
+   "description": "Carré, rectangle, cercle",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "carre",
+     "rectangle",
+     "disque",
+     "ovale",
+     "triangle"
+    ],
+    "cibles": [
+     "carre",
+     "rectangle",
+     "disque"
+    ],
+    "tourne": true
+   }
+  },
+  {
+   "description": "Pyramide et autres solides",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "pyramide",
+     "cube",
+     "cone",
+     "cylindre",
+     "boule",
+     "pave"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "code": "EUR-CP-1",
+ "archipel": "Formes et mesures",
+ "branche": "Monnaie",
+ "classe": "CP",
+ "rang": 1,
+ "notion": "Faire une somme en euros",
+ "jeu": "La petite marchande",
+ "interaction": "Pièces",
+ "consigne": "Donne la somme exacte.",
+ "regle": "On ajoute la valeur des pièces, pas leur nombre.",
+ "astuce": "Commence par le plus gros billet.",
+ "paliers": [
+  {
+   "description": "Pièces de 1 et 2 €",
+   "generateur": "payer",
+   "reglages": {
+    "pieces": [
+     100,
+     200
+    ],
+    "min": 300,
+    "max": 1000
+   }
+  },
+  {
+   "description": "Avec des billets de 5 et 10 €",
+   "generateur": "payer",
+   "reglages": {
+    "pieces": [
+     100,
+     200,
+     500,
+     1000
+    ],
+    "min": 600,
+    "max": 2900
+   }
+  },
+  {
+   "description": "Somme exacte avec le moins de pièces",
+   "generateur": "payer",
+   "reglages": {
+    "pieces": [
+     100,
+     200,
+     500,
+     1000
+    ],
+    "min": 600,
+    "max": 2900,
+    "moins_de_pieces": true
+   }
+  }
+ ]
+}

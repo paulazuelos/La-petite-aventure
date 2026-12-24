@@ -1,0 +1,58 @@
+{
+ "code": "FRA-CE2-1",
+ "archipel": "Nombres",
+ "branche": "Fractions et décimaux",
+ "classe": "CE2",
+ "rang": 3,
+ "notion": "Reconnaître des fractions égales",
+ "jeu": "Les barres de fractions",
+ "interaction": "Choisir",
+ "consigne": "Trouve la fraction égale.",
+ "regle": "1/2 et 2/4 représentent la même quantité.",
+ "astuce": "Compare les longueurs des barres colorées.",
+ "paliers": [
+  {
+   "description": "Demi, quart, huitième",
+   "generateur": "fractions",
+   "reglages": {
+    "mode": "egale",
+    "denominateurs": [
+     2,
+     4
+    ],
+    "facteurs": [
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "description": "Tiers, sixième, douzième",
+   "generateur": "fractions",
+   "reglages": {
+    "mode": "egale",
+    "denominateurs": [
+     3,
+     6
+    ],
+    "facteurs": [
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "description": "Compléter une égalité",
+   "generateur": "fractions",
+   "reglages": {
+    "mode": "completer",
+    "denominateurs": [
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  }
+ ]
+}

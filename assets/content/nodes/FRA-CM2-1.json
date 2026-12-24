@@ -1,0 +1,39 @@
+{
+ "code": "FRA-CM2-1",
+ "archipel": "Nombres",
+ "branche": "Fractions et décimaux",
+ "classe": "CM2",
+ "rang": 8,
+ "notion": "Comparer fractions et décimaux jusqu’aux millièmes",
+ "jeu": "Ranger",
+ "interaction": "Ordonner",
+ "consigne": "Range du plus petit au plus grand.",
+ "regle": "On peut écrire une fraction décimale avec une virgule : 3/10 = 0,3.",
+ "astuce": "Mets tout sous la même forme avant de comparer.",
+ "paliers": [
+  {
+   "description": "Décimaux jusqu’aux millièmes",
+   "generateur": "ranger",
+   "reglages": {
+    "decimales": 3,
+    "nombre": 3,
+    "longueurs_melangees": true
+   }
+  },
+  {
+   "description": "Fractions entre elles",
+   "generateur": "ranger-fractions",
+   "reglages": {
+    "nombre": 3
+   }
+  },
+  {
+   "description": "Fractions et décimaux mêlés",
+   "generateur": "ranger-fractions",
+   "reglages": {
+    "nombre": 3,
+    "melange": true
+   }
+  }
+ ]
+}

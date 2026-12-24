@@ -1,0 +1,78 @@
+{
+ "code": "MOT-CE1-2",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CE1",
+ "rang": 8,
+ "notion": "Choisir la valeur de s, c et g",
+ "jeu": "La bonne graphie",
+ "interaction": "Choisir",
+ "consigne": "Quelle lettre faut-il ?",
+ "regle": "Entre deux voyelles, s se lit « z ». Pour entendre « s », on met ss : poison, poisson.",
+ "astuce": "Lis le mot à voix haute avec chaque graphie : l’une sonne faux.",
+ "paliers": [
+  {
+   "description": "s ou ss",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "un poi_on, qui nage|ss|s",
+    "un poi_on, qui rend malade|s|ss",
+    "une ro_e, la fleur|s|ss",
+    "la ta_e de café|ss|s",
+    "le de_ert, sans eau|s|ss",
+    "le de_ert, après le repas|ss|s",
+    "la chau_ure|ss|s",
+    "la mai_on|s|ss",
+    "le cou_in, dans la famille|s|ss",
+    "le cou_in, pour s’asseoir|ss|s",
+    "un vi_age, dans le miroir|s|ss",
+    "une bro_e à dents|ss|s"
+   ]
+  },
+  {
+   "description": "c ou ç",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "un gar_on|ç|c",
+    "une _itrouille|c|ç",
+    "la fa_ade de la maison|ç|c",
+    "une gla_e à la fraise|c|ç",
+    "il a re_u un cadeau|ç|c",
+    "le _inéma|c|ç",
+    "un gla_on|ç|c",
+    "mer_i !|c|ç",
+    "la le_on|ç|c",
+    "une balan_oire|ç|c",
+    "la pla_e du village|c|ç",
+    "un hame_on|ç|c"
+   ]
+  },
+  {
+   "description": "g, ge ou gu",
+   "generateur": "choix",
+   "reglages": {
+    "mot": true
+   },
+   "questions": [
+    "une _itare|gu|g|ge",
+    "un pi_on|ge|g|gu",
+    "la _irafe|g|gu|ge",
+    "une ba_e au doigt|gu|g|ge",
+    "un plon_on|ge|g|gu",
+    "la ma_ie du sorcier|g|ge|gu",
+    "une va_e de la mer|gu|g|ge",
+    "un _âteau|g|gu|ge",
+    "un bour_on sur la branche|ge|g|gu",
+    "une lon_e route|gu|g|ge",
+    "il man_ait|ge|g|gu",
+    "le _épard|gu|g|ge"
+   ]
+  }
+ ]
+}

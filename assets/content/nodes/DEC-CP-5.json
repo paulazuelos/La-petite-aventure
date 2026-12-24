@@ -1,0 +1,63 @@
+{
+ "code": "DEC-CP-5",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "CP",
+ "rang": 6,
+ "notion": "Lire une phrase",
+ "jeu": "La phrase et l’image",
+ "interaction": "Choisir",
+ "consigne": "Lis la phrase, puis touche la bonne image.",
+ "regle": "Une phrase commence par une majuscule et finit par un point.",
+ "astuce": "Lis toute la phrase avant de choisir, puis vérifie chaque détail.",
+ "paliers": [
+  {
+   "description": "Phrase de 3 ou 4 mots, 2 images",
+   "generateur": "choix",
+   "questions": [
+    "Le chat boit du lait.|rang:img:chat+img:lait|rang:img:chat+img:poisson",
+    "Le chien a un ballon.|rang:img:chien+img:ballon|rang:img:chien+img:chapeau",
+    "La souris mange du fromage.|rang:img:souris+img:fromage|rang:img:souris+img:pomme",
+    "Le lapin aime les carottes.|rang:img:lapin+img:carotte|rang:img:mouton+img:carotte",
+    "La poule a pondu.|rang:img:poule+img:oeuf|rang:img:poule+img:poussin",
+    "Il pleut.|rang:img:pluie+img:parapluie|rang:img:soleil+img:lunettes",
+    "L’ours a du miel.|rang:img:ours+img:miel|rang:img:singe+img:miel",
+    "Le singe mange une banane.|rang:img:singe+img:banane|rang:img:singe+img:poire",
+    "La lune brille.|rang:img:lune+img:etoile|rang:img:soleil+img:nuage",
+    "Le loup dort.|rang:img:loup+img:lit|rang:img:loup+img:velo"
+   ]
+  },
+  {
+   "description": "Phrase de 5 ou 6 mots, 3 images",
+   "generateur": "choix",
+   "questions": [
+    "Le chien joue avec un ballon.|rang:img:chien+img:ballon|rang:img:chat+img:ballon|rang:img:chien+img:livre",
+    "Papi met son grand chapeau.|img:chapeau|img:casquette|img:manteau",
+    "La vache est près de l’arbre.|rang:img:vache+img:arbre|rang:img:vache+img:maison|rang:img:cheval+img:arbre",
+    "Léo mange une pomme et du pain.|rang:img:pomme+img:pain|rang:img:pomme+img:gateau|rang:img:poire+img:pain",
+    "Le bateau passe devant la baleine.|rang:img:bateau+img:baleine|rang:img:avion+img:baleine|rang:img:bateau+img:crabe",
+    "Mia prend son cartable et son vélo.|rang:img:cartable+img:velo|rang:img:cartable+img:bus|rang:img:ballon+img:velo",
+    "Le hibou regarde la lune ronde.|rang:img:hibou+img:lune|rang:img:coq+img:lune|rang:img:hibou+img:soleil",
+    "La grenouille saute sous la pluie.|rang:img:grenouille+img:pluie|rang:img:grenouille+img:soleil|rang:img:canard+img:pluie",
+    "Tom offre une fleur à maman.|rang:img:cadeau+img:fleur|rang:img:cadeau+img:livre|rang:img:chat+img:fleur",
+    "L’abeille va vers la fleur rouge.|rang:img:abeille+img:fleur|rang:img:papillon+img:fleur|rang:img:abeille+img:arbre"
+   ]
+  },
+  {
+   "description": "Deux phrases, 3 images proches",
+   "generateur": "choix",
+   "questions": [
+    "Il pleut. Mia ouvre son parapluie.|rang:img:pluie+img:parapluie|rang:img:soleil+img:parapluie|rang:img:pluie+img:casquette",
+    "Il neige. Léo met son écharpe.|rang:img:neige+img:echarpe|rang:img:neige+img:tee-shirt|rang:img:soleil+img:echarpe",
+    "Le renard a faim. Il voit une poule.|rang:img:renard+img:poule|rang:img:loup+img:poule|rang:img:renard+img:canard",
+    "C’est la nuit. Le chat est sur le lit.|rang:img:lune+img:chat+img:lit|rang:img:soleil+img:chat+img:lit|rang:img:lune+img:chien+img:lit",
+    "Zoé a soif. Elle boit du lait au chocolat.|rang:img:lait+img:chocolat|rang:img:lait+img:fraise|rang:img:glace+img:chocolat",
+    "Le train arrive. Papa a deux cadeaux.|rang:img:train+img:cadeau+img:cadeau|rang:img:train+img:cadeau|rang:img:avion+img:cadeau+img:cadeau",
+    "Il fait beau. Le chien est près du vélo.|rang:img:soleil+img:chien+img:velo|rang:img:pluie+img:chien+img:velo|rang:img:soleil+img:chien+img:moto",
+    "L’escargot sort. Il mange une salade.|rang:img:escargot+img:salade|rang:img:escargot+img:fraise|rang:img:tortue+img:salade",
+    "Papi fait un gâteau. Il prend des œufs et une pomme.|rang:img:oeuf+img:pomme+img:gateau|rang:img:oeuf+img:poire+img:gateau|rang:img:lait+img:pomme+img:gateau",
+    "Le roi a perdu sa couronne. Elle est au château.|rang:img:couronne+img:chateau|rang:img:chapeau+img:chateau|rang:img:couronne+img:maison"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "code": "GEO-CM1-3",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CM1",
+ "rang": 17,
+ "notion": "Programmer un déplacement",
+ "jeu": "Le robot jardinier",
+ "interaction": "Quadrillage",
+ "consigne": "Programme le robot.",
+ "regle": "Tourner à droite dépend du sens où regarde le robot.",
+ "astuce": "Tourne la tête, ou l’écran, comme le robot.",
+ "paliers": [
+  {
+   "description": "Suivre un programme de 6 pas",
+   "generateur": "robot",
+   "reglages": {
+    "taille": 7,
+    "pas": 5,
+    "tortue": true
+   }
+  },
+  {
+   "description": "Écrire un programme de 8 pas",
+   "generateur": "programme",
+   "reglages": {
+    "taille": 6,
+    "rochers": 3,
+    "tortue": true,
+    "pas_max": 14
+   }
+  },
+  {
+   "description": "Utiliser une répétition",
+   "generateur": "choix",
+   "questions": [
+    "Répète 4 fois : avance de 2, tourne à droite.|un carré|un rectangle|un triangle",
+    "Répète 2 fois : avance de 4, tourne à droite, avance de 2, tourne à droite.|un rectangle|un carré|une ligne droite",
+    "Répète 4 fois : avance de 1.|une ligne droite|un carré|un rectangle",
+    "Répète 4 fois : avance de 3, tourne à gauche.|un carré|un triangle|un rectangle",
+    "Répète 3 fois : avance de 1, tourne à droite, avance de 1, tourne à gauche.|un escalier|un carré|un rectangle",
+    "Répète 2 fois : avance de 1, tourne à gauche, avance de 5, tourne à gauche.|un rectangle|un carré|un escalier",
+    "Combien de pas en tout ? Répète 4 fois : avance de 3.|12|7|4",
+    "Combien de pas en tout ? Répète 5 fois : avance de 2, tourne à droite.|10|7|15"
+   ]
+  }
+ ]
+}

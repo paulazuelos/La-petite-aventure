@@ -1,0 +1,60 @@
+{
+ "code": "GEO-CM2-1",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CM2",
+ "rang": 20,
+ "notion": "Reconnaître cercle, trapèze, pentagone et hexagone",
+ "jeu": "La chasse aux formes",
+ "interaction": "Choisir",
+ "consigne": "Touche la bonne figure.",
+ "regle": "Le trapèze a deux côtés parallèles. Le pentagone a 5 côtés, l’hexagone 6.",
+ "astuce": "Compte les côtés, puis cherche les côtés parallèles.",
+ "paliers": [
+  {
+   "description": "Cercle, trapèze, parallélogramme",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "disque",
+     "trapeze",
+     "parallelogramme",
+     "losange",
+     "ovale"
+    ],
+    "cibles": [
+     "disque",
+     "trapeze",
+     "parallelogramme"
+    ],
+    "tourne": true
+   }
+  },
+  {
+   "description": "Pentagone et hexagone",
+   "generateur": "figure",
+   "reglages": {
+    "figures": [
+     "pentagone",
+     "hexagone",
+     "octogone"
+    ],
+    "tourne": true
+   }
+  },
+  {
+   "description": "D’après une description",
+   "generateur": "choix",
+   "questions": [
+    "Deux côtés parallèles seulement|forme:trapeze|forme:losange|forme:pentagone",
+    "Côtés opposés parallèles, sans angle droit, côtés inégaux|forme:parallelogramme|forme:rectangle|forme:trapeze",
+    "Tous ses points sont à la même distance du centre|forme:disque|forme:ovale|forme:hexagone",
+    "8 côtés|forme:octogone|forme:hexagone|forme:pentagone",
+    "6 côtés|forme:hexagone|forme:octogone|forme:pentagone",
+    "4 côtés égaux et 4 angles droits|forme:carre|forme:losange|forme:rectangle",
+    "2 côtés égaux et un angle droit|forme:rectangle-isocele|forme:equilateral|forme:quelconque",
+    "5 côtés|forme:pentagone|forme:hexagone|forme:octogone"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "code": "NUM-MS-3",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "MS",
+ "rang": 8,
+ "notion": "Associer quantité, doigts et chiffre jusqu’à 6",
+ "jeu": "Les paires",
+ "interaction": "Choisir",
+ "consigne": "Trouve ce qui montre le même nombre.",
+ "regle": "Trois points, trois doigts et le chiffre 3 disent la même chose.",
+ "astuce": "Montre le nombre avec tes doigts avant de choisir.",
+ "paliers": [
+  {
+   "description": "Points et chiffres, jusqu’à 4",
+   "generateur": "meme-nombre",
+   "reglages": {
+    "max": 4,
+    "formes": [
+     "points",
+     "chiffres"
+    ]
+   }
+  },
+  {
+   "description": "Doigts et chiffres, jusqu’à 6",
+   "generateur": "meme-nombre",
+   "reglages": {
+    "max": 6,
+    "formes": [
+     "doigts",
+     "chiffres"
+    ]
+   }
+  },
+  {
+   "description": "Points, doigts et chiffres mêlés",
+   "generateur": "meme-nombre",
+   "reglages": {
+    "max": 6,
+    "formes": [
+     "points",
+     "doigts",
+     "chiffres"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "code": "COM-CM2-1",
+ "archipel": "Lecture",
+ "branche": "Comprendre",
+ "classe": "CM2",
+ "rang": 11,
+ "notion": "Comparer les informations de deux documents",
+ "jeu": "L’enquête du jour",
+ "interaction": "Texte",
+ "consigne": "Compare les deux documents, puis réponds.",
+ "regle": "Pour comparer deux documents, on cherche la même information dans chacun.",
+ "astuce": "Regarde d’abord le titre, la date et l’auteur de chaque document.",
+ "paliers": [
+  {
+   "description": "Un texte et une image",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "DOCUMENT 1. Les trois ports de l’île sont reliés par une seule route. Kermor est le plus grand ; on y trouve le marché aux poissons. Les ferries partent de Lannig, à la pointe. Portzic, abrité du vent, n’accueille que de petits voiliers.\nDOCUMENT 2. LA CARTE. Au nord : Lannig. Au centre, sur la côte est : Kermor. Au sud : Portzic. Phare : à 2 km de Lannig. Distance de Lannig à Portzic : 14 km.",
+     "questions": [
+      "Quel port est au nord ?|Lannig|Kermor|Portzic",
+      "Où prendre le ferry ?|au nord de l’île|au sud de l’île|au centre",
+      "Quel document donne la distance entre les ports ?|la carte|le texte|aucun",
+      "Où trouve-t-on de petits voiliers ?|au sud|au nord|au centre",
+      "Que trouve-t-on près du port des ferries ?|le phare|le marché|une forêt"
+     ]
+    },
+    {
+     "texte": "DOCUMENT 1. Le loup est revenu en France en 1992, depuis l’Italie. Il vit en meute de quatre à huit animaux et se nourrit surtout de cerfs, de chevreuils et de sangliers.\nDOCUMENT 2. LE SCHÉMA. Une meute : 1 couple qui se reproduit, 2 à 3 jeunes de l’année passée, 2 à 4 louveteaux. Territoire : environ 200 km². Naissances : en mai.",
+     "questions": [
+      "D’où venaient les loups en 1992 ?|d’Italie|d’Espagne|de Suisse",
+      "Quand naissent les louveteaux ?|en mai|en hiver|en 1992",
+      "Quel document parle de la nourriture ?|le document 1|le document 2|les deux",
+      "Qui se reproduit dans la meute ?|un seul couple|tous les loups|les jeunes",
+      "Sur quel point les deux documents se complètent-ils ?|la composition de la meute|le prix des moutons|la couleur du loup"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Deux textes courts sur le même sujet",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "DOCUMENT 1. Je suis bergère. Le loup a attaqué mon troupeau trois fois cet été. Je dors mal et mes chiens sont épuisés. Je ne veux pas qu’on fasse disparaître le loup, mais il faut nous aider à protéger nos bêtes : des clôtures, des chiens, des bergers en plus.\nDOCUMENT 2. Je suis naturaliste. Le loup est utile : il limite les cerfs, qui abîment les jeunes arbres. Les éleveurs ont pourtant de vraies difficultés. L’État doit payer des clôtures et des chiens de protection.",
+     "questions": [
+      "Sur quoi sont-ils d’accord ?|il faut aider les éleveurs|il faut chasser le loup|le loup est inutile",
+      "Qui dit que le loup est utile à la forêt ?|le naturaliste|la bergère|les deux",
+      "La bergère veut-elle faire disparaître le loup ?|non|oui|elle ne le dit pas",
+      "Quel problème la bergère raconte-t-elle ?|des attaques du troupeau|des arbres abîmés|une clôture volée",
+      "Quelle solution est citée dans les deux textes ?|des chiens et des clôtures|des pièges|un zoo"
+     ]
+    },
+    {
+     "texte": "DOCUMENT 1. À l’école Jean-Moulin, les élèves mangent bio depuis un an. « C’est meilleur, et on gaspille moins », affirme Inès, 10 ans. Mais le repas coûte 40 centimes de plus.\nDOCUMENT 2. Une étude sur vingt cantines montre que le gaspillage baisse quand les élèves choisissent la taille de leur portion, que les repas soient bio ou non.",
+     "questions": [
+      "Que dit Inès sur le gaspillage ?|il a baissé|il a augmenté|elle n’en parle pas",
+      "Quel est l’inconvénient cité ?|le prix|le goût|le bruit",
+      "D’après l’étude, qu’est-ce qui fait baisser le gaspillage ?|choisir sa portion|manger bio|payer plus",
+      "Les deux documents parlent…|du gaspillage à la cantine|du sport à l’école|des prix en ville",
+      "L’étude confirme-t-elle que le bio fait baisser le gaspillage ?|non, c’est le choix de la portion|oui, toujours|oui, dans vingt cantines"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Un texte et un tableau qui se contredisent en partie",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "DOCUMENT 1. ARTICLE. Le club de lecture a battu son record : 48 livres lus en mars ! Depuis janvier, le nombre de livres augmente chaque mois.\nDOCUMENT 2. TABLEAU. Janvier : 30 livres. Février : 26 livres. Mars : 48 livres.",
+     "questions": [
+      "Quelle phrase de l’article est fausse ?|le nombre augmente chaque mois|48 livres lus en mars|le club a battu son record",
+      "Quel mois a-t-on lu le moins ?|février|janvier|mars",
+      "Combien de livres en janvier et février ensemble ?|56|48|78",
+      "Sur quoi les deux documents sont-ils d’accord ?|les 48 livres de mars|la baisse de février|le nombre de janvier",
+      "Combien de livres de plus en mars qu’en février ?|22|18|26"
+     ]
+    },
+    {
+     "texte": "DOCUMENT 1. ARTICLE. L’été dernier fut le plus sec depuis dix ans : il n’est tombé que 20 mm de pluie en juillet et aucune goutte en août. Le maire a interdit d’arroser les jardins en août.\nDOCUMENT 2. TABLEAU DES PLUIES. Juin : 45 mm. Juillet : 20 mm. Août : 12 mm. Septembre : 60 mm.",
+     "questions": [
+      "Quelle donnée ne va pas ?|la pluie d’août|la pluie de juillet|la pluie de juin",
+      "Quel mois a été le plus pluvieux ?|septembre|juin|juillet",
+      "Qu’a interdit le maire ?|d’arroser les jardins|de se baigner|de sortir",
+      "Combien de pluie est tombée en juin et juillet ?|65 mm|45 mm|77 mm",
+      "Pour savoir qui a raison sur août, il faut…|vérifier à la station météo|croire l’article|faire la moyenne"
+     ]
+    }
+   ]
+  }
+ ]
+}

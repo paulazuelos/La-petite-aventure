@@ -1,0 +1,51 @@
+{
+ "code": "PRB-CP-2",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "CP",
+ "rang": 6,
+ "notion": "Grouper et partager jusqu’à 30",
+ "jeu": "Le goûter partagé",
+ "interaction": "Glisser",
+ "consigne": "Fais des groupes, ou partage.",
+ "regle": "3 groupes de 4, cela fait 4 + 4 + 4 = 12.",
+ "astuce": "Entoure les objets par paquets.",
+ "paliers": [
+  {
+   "description": "Faire des groupes de 2 ou de 5",
+   "generateur": "groupes",
+   "reglages": {
+    "tailles": [
+     2,
+     5
+    ],
+    "max": 4
+   }
+  },
+  {
+   "description": "Partager entre 2 ou 3",
+   "generateur": "groupes",
+   "reglages": {
+    "tailles": [
+     2,
+     3
+    ],
+    "max": 5,
+    "partage": true
+   }
+  },
+  {
+   "description": "Nombre de groupes ou taille des groupes, jusqu’à 30",
+   "generateur": "groupes",
+   "reglages": {
+    "tailles": [
+     3,
+     4,
+     5
+    ],
+    "max": 5,
+    "melange": true
+   }
+  }
+ ]
+}

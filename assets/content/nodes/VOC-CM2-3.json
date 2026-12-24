@@ -1,0 +1,84 @@
+{
+ "code": "VOC-CM2-3",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CM2",
+ "rang": 23,
+ "notion": "Choisir la bonne définition dans un dictionnaire",
+ "jeu": "Ouvre le dictionnaire",
+ "interaction": "Choisir",
+ "consigne": "Quelle définition convient ?",
+ "regle": "Un même mot peut être un nom ou un verbe : le rire, rire.",
+ "astuce": "Trouve la nature du mot dans la phrase, puis cherche le bon numéro.",
+ "paliers": [
+  {
+   "description": "Deux sens numérotés",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "sens 1",
+     "sens 2"
+    ]
+   },
+   "questions": [
+    "opération\n1. calcul\n2. acte du chirurgien\n« une opération à l’hôpital »|sens 2|sens 1",
+    "opération\n1. calcul\n2. acte du chirurgien\n« poser une opération »|sens 1|sens 2",
+    "rayon\n1. ligne de lumière\n2. partie d’un magasin\n« le rayon des jouets »|sens 2|sens 1",
+    "rayon\n1. ligne de lumière\n2. partie d’un magasin\n« un rayon de soleil »|sens 1|sens 2",
+    "timbre\n1. vignette d’une lettre\n2. qualité d’un son\n« le timbre de sa voix »|sens 2|sens 1",
+    "timbre\n1. vignette d’une lettre\n2. qualité d’un son\n« coller un timbre »|sens 1|sens 2",
+    "volume\n1. force du son\n2. livre\n« baisser le volume »|sens 1|sens 2",
+    "volume\n1. force du son\n2. livre\n« une série en trois volumes »|sens 2|sens 1",
+    "mine\n1. air du visage\n2. lieu d’où l’on tire du charbon\n« avoir bonne mine »|sens 1|sens 2",
+    "mine\n1. air du visage\n2. lieu d’où l’on tire du charbon\n« descendre dans la mine »|sens 2|sens 1"
+   ]
+  },
+  {
+   "description": "Trois sens numérotés",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "sens 1",
+     "sens 2",
+     "sens 3"
+    ]
+   },
+   "questions": [
+    "table\n1. meuble\n2. liste d’un livre\n3. suite de produits\n« apprendre ses tables »|sens 3|sens 1|sens 2",
+    "table\n1. meuble\n2. liste d’un livre\n3. suite de produits\n« la table des matières »|sens 2|sens 1|sens 3",
+    "table\n1. meuble\n2. liste d’un livre\n3. suite de produits\n« débarrasser la table »|sens 1|sens 2|sens 3",
+    "pied\n1. partie du corps\n2. partie d’un meuble\n3. bas d’une montagne\n« le pied de la chaise »|sens 2|sens 1|sens 3",
+    "pied\n1. partie du corps\n2. partie d’un meuble\n3. bas d’une montagne\n« un village au pied du mont »|sens 3|sens 1|sens 2",
+    "pied\n1. partie du corps\n2. partie d’un meuble\n3. bas d’une montagne\n« se tordre le pied »|sens 1|sens 2|sens 3",
+    "bande\n1. groupe de personnes\n2. long morceau étroit\n3. dessins d’une histoire\n« lire une bande dessinée »|sens 3|sens 1|sens 2",
+    "bande\n1. groupe de personnes\n2. long morceau étroit\n3. dessins d’une histoire\n« une bande de copains »|sens 1|sens 2|sens 3",
+    "bande\n1. groupe de personnes\n2. long morceau étroit\n3. dessins d’une histoire\n« une bande de tissu »|sens 2|sens 1|sens 3"
+   ]
+  },
+  {
+   "description": "Sens et nature différents",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "nom",
+     "verbe"
+    ],
+    "consigne": "Dans cette phrase, est-ce un nom ou un verbe ?"
+   },
+   "questions": [
+    "Son *rire* est joyeux.|nom|verbe",
+    "Il aime *rire*.|verbe|nom",
+    "Le *dîner* est prêt.|nom|verbe",
+    "Nous allons *dîner*.|verbe|nom",
+    "Je *porte* un sac.|verbe|nom",
+    "La *porte* grince.|nom|verbe",
+    "Il *montre* le chemin.|verbe|nom",
+    "Ma *montre* retarde.|nom|verbe",
+    "La *marche* est haute.|nom|verbe",
+    "Elle *marche* vite.|verbe|nom",
+    "Tu *joues* bien.|verbe|nom",
+    "Il a les *joues* rouges.|nom|verbe"
+   ]
+  }
+ ]
+}

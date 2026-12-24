@@ -1,0 +1,52 @@
+{
+ "code": "DEC-CP-3",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "CP",
+ "rang": 4,
+ "notion": "Lire des mots",
+ "jeu": "Le mot et l’image",
+ "interaction": "Choisir",
+ "consigne": "Lis le mot, puis touche son image.",
+ "regle": "Pour lire un mot, on lit ses syllabes l’une après l’autre.",
+ "astuce": "Cache la fin du mot avec ton doigt et découvre-la peu à peu.",
+ "paliers": [
+  {
+   "description": "Mots courts, 3 images",
+   "generateur": "mot-image",
+   "reglages": {
+    "lettres_max": 4
+   }
+  },
+  {
+   "description": "Mots de 2 ou 3 syllabes",
+   "generateur": "mot-image",
+   "reglages": {
+    "lettres_min": 5,
+    "lettres_max": 8
+   }
+  },
+  {
+   "description": "Mots avec sons complexes, sans image",
+   "generateur": "choix",
+   "reglages": {
+    "dicte": true,
+    "consigne": "Touche le mot que tu entends."
+   },
+   "questions": [
+    "|chaise|chasse|chose",
+    "|poisson|poison|prison",
+    "|feuille|fille|famille",
+    "|jardin|jambon|lardin",
+    "|cloche|clochette|poche",
+    "|bouton|mouton|bâton",
+    "|train|trois|tronc",
+    "|oiseau|oiselet|réseau",
+    "|montagne|montage|campagne",
+    "|genou|gentil|jaloux",
+    "|chemin|chemise|cheminée",
+    "|voiture|voilure|toiture"
+   ]
+  }
+ ]
+}

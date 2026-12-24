@@ -1,0 +1,96 @@
+{
+ "code": "COM-CE2-1",
+ "archipel": "Lecture",
+ "branche": "Comprendre",
+ "classe": "CE2",
+ "rang": 8,
+ "notion": "Déduire une information d’un texte",
+ "jeu": "L’enquête du jour",
+ "interaction": "Texte",
+ "consigne": "Lis, puis touche l’indice qui te fait répondre.",
+ "regle": "Le texte ne dit pas tout. Si Tom prend son parapluie, c’est qu’il pleut.",
+ "astuce": "Cherche les indices, puis dis : je le sais parce que…",
+ "paliers": [
+  {
+   "description": "Un seul indice à comprendre",
+   "generateur": "texte",
+   "questions": [
+    "Tom rentre à la maison. Il {ferme son parapluie}. Puis il s’assied près de sa mère.|Il pleut dehors. Touche l’indice.",
+    "Léa pose son livre. Elle {bâille et se frotte les yeux}. Sa lampe est encore allumée.|Léa a sommeil. Touche l’indice.",
+    "Dans la cuisine, Papi {souffle sur sa soupe}. Il regarde par la fenêtre.|La soupe est chaude. Touche l’indice.",
+    "Mia sort de la voiture. Elle {marche dans le sable}, son seau à la main.|Mia est à la plage. Touche l’indice.",
+    "Le chat {fait le gros dos et crache}. Un chien vient d’entrer.|Le chat a peur. Touche l’indice.",
+    "Hugo descend du train. Il {traîne une grosse valise}. Sa tante l’attend.|Hugo vient pour plusieurs jours. Touche l’indice.",
+    "Les élèves entrent en classe. {Leurs joues sont rouges et leurs mains gelées}. Ils sourient.|Il fait très froid. Touche l’indice."
+   ]
+  },
+  {
+   "description": "Deux indices à relier",
+   "generateur": "texte-choix",
+   "questions": [
+    {
+     "texte": "On éteint la lumière. Les bougies brillent sur le gâteau. Tout le monde chante pour Zoé.",
+     "questions": [
+      "Que se passe-t-il ?|c’est un anniversaire|c’est une panne|c’est Noël",
+      "Pourquoi éteint-on la lumière ?|pour voir les bougies|pour dormir|pour jouer à cache-cache"
+     ]
+    },
+    {
+     "texte": "Les valises sont près de la porte. Papa vérifie les billets. Léo n’a pas dormi de la nuit.",
+     "questions": [
+      "Que va faire la famille ?|partir en voyage|déménager l’école|aller au lit",
+      "Pourquoi Léo n’a-t-il pas dormi ?|il est impatient|il est malade|il travaillait"
+     ]
+    },
+    {
+     "texte": "Mia a mis un tablier. La table est pleine de farine. Une bonne odeur sort du four.",
+     "questions": [
+      "Que fait Mia ?|elle cuisine|elle peint|elle jardine",
+      "Pourquoi la table est-elle pleine de farine ?|elle a fait de la pâte|il a neigé|elle a renversé du sable"
+     ]
+    },
+    {
+     "texte": "Le maire coupe un ruban. Les gens applaudissent. Derrière lui, les livres sont bien rangés.",
+     "questions": [
+      "Où est-on ?|à l’ouverture d’une bibliothèque|dans une ferme|à un mariage",
+      "Pourquoi applaudit-on ?|la bibliothèque ouvre|le maire a perdu|il fait froid"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Indices et idée qu’on se fait soi-même",
+   "generateur": "texte-choix",
+   "questions": [
+    {
+     "texte": "Le maître pose sa craie et sourit. Les cartables se ferment. Dehors, les parents attendent.",
+     "questions": [
+      "Que se passe-t-il ?|la classe se termine|la classe commence|le maître est fâché",
+      "Que vont faire les élèves ?|rentrer chez eux|écrire une dictée|dormir"
+     ]
+    },
+    {
+     "texte": "Nino regarde ses pieds. Le vase est en morceaux. Sa mère l’appelle, il ne répond pas.",
+     "questions": [
+      "Pourquoi Nino ne répond-il pas ?|il a peur d’être grondé|il dort|il n’entend rien",
+      "Qui a sans doute cassé le vase ?|Nino|sa mère|le chat du voisin"
+     ]
+    },
+    {
+     "texte": "Dans la tente, personne ne parle. On entend un hurlement au loin. Tom serre sa lampe très fort.",
+     "questions": [
+      "Que ressent Tom ?|il a peur|il s’ennuie|il est fier",
+      "Où sont les enfants ?|en camping|à l’école|au cinéma"
+     ]
+    },
+    {
+     "texte": "Lola a mis ses chaussures neuves. Elle répète son texte à voix basse. Derrière le rideau, la salle se remplit.",
+     "questions": [
+      "Que va faire Lola ?|jouer une pièce|faire du sport|acheter des chaussures",
+      "Comment se sent-elle ?|elle a le trac|elle s’ennuie|elle a sommeil"
+     ]
+    }
+   ]
+  }
+ ]
+}

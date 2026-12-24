@@ -1,0 +1,75 @@
+{
+ "code": "VOC-CE1-4",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CE1",
+ "rang": 14,
+ "notion": "Chercher un mot dans le dictionnaire",
+ "jeu": "Ouvre le dictionnaire",
+ "interaction": "Choisir",
+ "consigne": "Où se trouve ce mot dans le dictionnaire ?",
+ "regle": "Dans un dictionnaire, les mots suivent l’ordre alphabétique.",
+ "astuce": "Compare les lettres une à une, jusqu’à la première différente.",
+ "paliers": [
+  {
+   "description": "Première lettre",
+   "generateur": "choix",
+   "questions": [
+    "lune|à la lettre L|à la lettre K|à la lettre M",
+    "école|à la lettre E|à la lettre D|à la lettre F",
+    "hibou|à la lettre H|à la lettre I|à la lettre G",
+    "sapin|à la lettre S|à la lettre R|à la lettre T",
+    "jardin|à la lettre J|à la lettre G|à la lettre I",
+    "phare|à la lettre P|à la lettre F|à la lettre R",
+    "chaise|à la lettre C|à la lettre S|à la lettre D",
+    "œuf|à la lettre O|à la lettre E|à la lettre U",
+    "neige|à la lettre N|à la lettre M|à la lettre O",
+    "wagon|à la lettre W|à la lettre V|à la lettre X"
+   ]
+  },
+  {
+   "description": "Deuxième lettre",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "avant",
+     "après"
+    ]
+   },
+   "questions": [
+    "bras : avant ou après « bol » ?|après|avant",
+    "bec : avant ou après « bol » ?|avant|après",
+    "lit : avant ou après « loup » ?|avant|après",
+    "rue : avant ou après « robe » ?|après|avant",
+    "crabe : avant ou après « cerise » ?|après|avant",
+    "main : avant ou après « mer » ?|avant|après",
+    "porte : avant ou après « pluie » ?|après|avant",
+    "dame : avant ou après « doigt » ?|avant|après",
+    "sucre : avant ou après « soupe » ?|après|avant",
+    "fable : avant ou après « ferme » ?|avant|après"
+   ]
+  },
+  {
+   "description": "Mots repères en haut de la page",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "oui",
+     "non"
+    ]
+   },
+   "questions": [
+    "Page « café – canard » : y trouve-t-on « cahier » ?|oui|non",
+    "Page « café – canard » : y trouve-t-on « cube » ?|non|oui",
+    "Page « lampe – lapin » : y trouve-t-on « lance » ?|oui|non",
+    "Page « lampe – lapin » : y trouve-t-on « lac » ?|non|oui",
+    "Page « mardi – masque » : y trouve-t-on « marin » ?|oui|non",
+    "Page « mardi – masque » : y trouve-t-on « matin » ?|non|oui",
+    "Page « porte – poule » : y trouve-t-on « pot » ?|oui|non",
+    "Page « porte – poule » : y trouve-t-on « pomme » ?|non|oui",
+    "Page « tente – terre » : y trouve-t-on « terrain » ?|oui|non",
+    "Page « tente – terre » : y trouve-t-on « tapis » ?|non|oui"
+   ]
+  }
+ ]
+}

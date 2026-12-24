@@ -1,0 +1,83 @@
+{
+ "code": "MOT-CP-2",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CP",
+ "rang": 5,
+ "notion": "Mémoriser des mots fréquents",
+ "jeu": "Écris le mot",
+ "interaction": "Lettres mobiles",
+ "consigne": "Regarde le mot, puis écris-le.",
+ "regle": "Certains mots fréquents s’apprennent par cœur : dans, avec, chez.",
+ "astuce": "Photographie le mot, ferme les yeux et épelle-le.",
+ "paliers": [
+  {
+   "description": "Copie du mot",
+   "generateur": "lettres",
+   "reglages": {
+    "modele": "visible",
+    "en_trop": 1
+   },
+   "questions": [
+    "avec",
+    "dans",
+    "pour",
+    "elle",
+    "mais",
+    "sous",
+    "plus",
+    "tout",
+    "sans",
+    "chez",
+    "vous",
+    "nous"
+   ]
+  },
+  {
+   "description": "Le modèle se cache",
+   "generateur": "lettres",
+   "reglages": {
+    "modele": "bref",
+    "en_trop": 2
+   },
+   "questions": [
+    "dans",
+    "avec",
+    "après",
+    "petit",
+    "grand",
+    "notre",
+    "votre",
+    "comme",
+    "aussi",
+    "matin",
+    "jour",
+    "bien"
+   ]
+  },
+  {
+   "description": "De mémoire",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "pour",
+    "avec",
+    "dans",
+    "elle",
+    "sous",
+    "très",
+    "bien",
+    "plus",
+    "nous",
+    "vous",
+    "mais",
+    "chez",
+    "sur",
+    "non",
+    "oui"
+   ]
+  }
+ ]
+}

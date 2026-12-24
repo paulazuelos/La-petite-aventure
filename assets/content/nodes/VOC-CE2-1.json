@@ -1,0 +1,68 @@
+{
+ "code": "VOC-CE2-1",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CE2",
+ "rang": 15,
+ "notion": "Utiliser les préfixes négatifs et les familles de mots",
+ "jeu": "Le labo des mots",
+ "interaction": "Glisser",
+ "consigne": "Construis le mot ou range la famille.",
+ "regle": "in- devient im- devant m, b, p, et ir- ou il- devant r ou l : impossible.",
+ "astuce": "Enlève le préfixe : le mot qui reste doit exister.",
+ "paliers": [
+  {
+   "description": "Préfixes dé- et in-",
+   "generateur": "pieces-de-mot",
+   "questions": [
+    "pas visible|in+visible|im,dé",
+    "pas possible|im+possible|in,dé",
+    "le contraire de couvrir|dé+couvrir|in,im",
+    "pas connu|in+connu|im,dé",
+    "pas mobile|im+mobile|in,dé",
+    "le contraire de charger|dé+charger|in,im",
+    "pas correct|in+correct|im,dé",
+    "pas prudent|im+prudent|in,dé",
+    "pas buvable|im+buvable|in,dé",
+    "le contraire de placer|dé+placer|in,im"
+   ]
+  },
+  {
+   "description": "Préfixe mal- et ses pièges",
+   "generateur": "pieces-de-mot",
+   "questions": [
+    "pas honnête|mal+honnête|in,dé",
+    "pas adroit|mal+adroit|im,dé",
+    "pas heureux|mal+heureux|in,im",
+    "pas poli|im+poli|mal,dé",
+    "pas habile|mal+habile|im,dé",
+    "pas juste|in+juste|mal,im",
+    "pas chanceux|mal+chanceux|in,im",
+    "pas complet|in+complet|mal,im",
+    "pas sain|mal+sain|dé,im",
+    "pas utile|in+utile|mal,im"
+   ]
+  },
+  {
+   "description": "Familles de mots : port, portuaire, aéroport",
+   "generateur": "tri",
+   "reglages": {
+    "objets": 4
+   },
+   "questions": [
+    "le port:portuaire,aéroport,port;l’intrus:portion",
+    "la terre:enterrer,terrien,terrestre;l’intrus:terreur",
+    "le jour:ajourner,journalier,séjour;l’intrus:jongler",
+    "le champ:champêtre,champ,campagne;l’intrus:champion",
+    "la dent:édenté,dentaire,dentier;l’intrus:dense",
+    "le lait:laitier,allaiter,laitage;l’intrus:laid",
+    "la grandeur:agrandir,grandir,grandiose;l’intrus:grange",
+    "le sel:salière,saler,salin;l’intrus:sale",
+    "le vol des oiseaux:voler,envol,volière;l’intrus:volet",
+    "la mer:marin,marée,sous-marin;l’intrus:mairie",
+    "le bras:embrasser,brassard,bracelet;l’intrus:braise",
+    "le fil:filer,enfiler,filament;l’intrus:fille"
+   ]
+  }
+ ]
+}

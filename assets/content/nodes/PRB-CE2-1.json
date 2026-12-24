@@ -1,0 +1,51 @@
+{
+ "code": "PRB-CE2-1",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "CE2",
+ "rang": 9,
+ "notion": "Problèmes en deux ou trois étapes",
+ "jeu": "Problèmes",
+ "interaction": "Pavé",
+ "consigne": "Lis le problème, puis réponds.",
+ "regle": "Il faut parfois trouver un résultat caché avant de répondre.",
+ "astuce": "Demande-toi : que puis-je calculer tout de suite ?",
+ "paliers": [
+  {
+   "description": "Deux étapes, additions et soustractions",
+   "generateur": "probleme",
+   "questions": [
+    "Une bibliothèque a {a} livres. {b} sont prêtés, {c} sont rendus. Combien en a-t-elle ?|a-b+c|a:200-400,b:25-60,c:8-22|livres",
+    "Un car fait {a} km le matin, {b} km l’après-midi et doit faire {c} km en tout. Combien reste-t-il ?|c-a-b|a:85-140,b:60-120,c:300-400|km",
+    "Un théâtre a {a} places. {b} sont vendues lundi et {c} mardi. Combien en reste-t-il ?|a-b-c|a:350-500,b:90-160,c:60-140|places",
+    "Un élevage a {a} poissons. Il en naît {b} et on en vend {c}. Combien en reste-t-il ?|a+b-c|a:150-300,b:40-90,c:55-120|poissons",
+    "Zoé a {a} points. Elle en gagne {b}, puis en perd {c}. Combien en a-t-elle ?|a+b-c|a:120-300,b:35-95,c:20-70|points",
+    "Un camion porte {a} kg. On décharge {b} kg, puis {c} kg. Combien reste-t-il ?|a-b-c|a:600-900,b:120-250,c:80-220|kg"
+   ]
+  },
+  {
+   "description": "Deux étapes, avec une multiplication",
+   "generateur": "probleme",
+   "questions": [
+    "{a} livres à {b} € et un sac à {c} €. Combien paie-t-on ?|a*b+c|a:3-6,b:5-9,c:12-25|€",
+    "{a} paquets de {b} biscuits. On en mange {c}. Combien en reste-t-il ?|a*b-c|a:4-8,b:6-12,c:5-20|biscuits",
+    "Tom achète {a} cahiers à {b} €. Il donne 50 €. Combien lui rend-on ?|50-a*b|a:3-6,b:2-7|€",
+    "{a} rangées de {b} chaises, et {c} chaises au fond. Combien de chaises ?|a*b+c|a:5-9,b:8-12,c:4-15|chaises",
+    "Lina a {c} €. Elle gagne {b} € par semaine pendant {a} semaines. Combien a-t-elle ?|c+a*b|a:3-8,b:4-9,c:15-40|€",
+    "{a} boîtes de 12 œufs. {c} œufs sont cassés. Combien d’œufs entiers ?|12*a-c|a:3-6,c:3-9|œufs"
+   ]
+  },
+  {
+   "description": "Trois étapes, avec une donnée inutile",
+   "generateur": "probleme",
+   "questions": [
+    "{a} boîtes de 12 œufs à {b} € la boîte. {c} œufs sont cassés. Combien d’œufs entiers ?|12*a-c|a:3-6,b:2-4,c:3-9|œufs",
+    "Un car de 54 places part à 8 h avec {a} enfants et {b} adultes. Combien de places libres ?|54-a-b|a:24-40,b:3-9|places",
+    "Max a 9 ans. Il achète {a} jeux à {b} € et une balle à {c} €. Combien paie-t-il ?|a*b+c|a:2-4,b:11-19,c:3-8|€",
+    "Un sac de {a} kg contient {b} paquets de {c} pommes. Combien de pommes ?|b*c|a:4-9,b:4-9,c:6-12|pommes",
+    "La classe a 26 élèves. {a} groupes de {b} élèves vont au musée, à 3 km. Combien restent à l’école ?|26-a*b|a:3-4,b:4-5|élèves",
+    "{a} cagettes de {b} melons. On en vend {c} à 3 € l’un. Combien de melons reste-t-il ?|a*b-c|a:5-8,b:8-12,c:12-30|melons"
+   ]
+  }
+ ]
+}

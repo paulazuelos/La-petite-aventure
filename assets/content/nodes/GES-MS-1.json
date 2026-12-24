@@ -1,0 +1,63 @@
+{
+ "code": "GES-MS-1",
+ "archipel": "Écriture",
+ "branche": "Geste",
+ "classe": "MS",
+ "rang": 2,
+ "notion": "Tracer les lettres capitales",
+ "jeu": "Trace les lettres",
+ "interaction": "Tracer",
+ "consigne": "Trace la lettre. Commence au point.",
+ "regle": "Une capitale se trace de haut en bas et de gauche à droite.",
+ "astuce": "Commence toujours par le point vert, tout en haut.",
+ "paliers": [
+  {
+   "description": "I, L, T, E, F, H",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "I",
+     "L",
+     "T",
+     "E",
+     "F",
+     "H"
+    ]
+   }
+  },
+  {
+   "description": "A, V, N, M, K, X, Z",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "A",
+     "V",
+     "N",
+     "M",
+     "K",
+     "X",
+     "Z"
+    ]
+   }
+  },
+  {
+   "description": "O, C, D, P, B, R, G, J, Q, S, U",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "O",
+     "C",
+     "D",
+     "P",
+     "B",
+     "R",
+     "G",
+     "J",
+     "Q",
+     "S",
+     "U"
+    ]
+   }
+  }
+ ]
+}

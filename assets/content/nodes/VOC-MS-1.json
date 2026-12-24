@@ -1,0 +1,54 @@
+{
+ "code": "VOC-MS-1",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "MS",
+ "rang": 3,
+ "notion": "Trouver l’intrus dans une catégorie",
+ "jeu": "Chasse à l’intrus",
+ "interaction": "Choisir",
+ "consigne": "Trouve l’intrus.",
+ "regle": "L’intrus est celui qui ne va pas avec les autres.",
+ "astuce": "Trouve d’abord ce que les autres ont en commun.",
+ "paliers": [
+  {
+   "description": "Intrus évident parmi 3",
+   "generateur": "intrus",
+   "reglages": {
+    "familles": [
+     "animaux",
+     "véhicules",
+     "fruits",
+     "vêtements"
+    ],
+    "choix": 3
+   }
+  },
+  {
+   "description": "Intrus parmi 4",
+   "generateur": "intrus",
+   "reglages": {
+    "familles": [
+     "animaux",
+     "véhicules",
+     "fruits",
+     "vêtements",
+     "la maison"
+    ],
+    "choix": 4
+   }
+  },
+  {
+   "description": "Intrus proche parmi 4",
+   "generateur": "intrus",
+   "reglages": {
+    "familles": [
+     "animaux de la ferme",
+     "animaux sauvages",
+     "animaux de la mer"
+    ],
+    "choix": 4
+   }
+  }
+ ]
+}

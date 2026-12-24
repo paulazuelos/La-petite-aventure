@@ -1,0 +1,30 @@
+{
+ "code": "GEO-CE2-3",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CE2",
+ "rang": 14,
+ "notion": "Reconnaître le patron d’un cube",
+ "jeu": "Plie la boîte",
+ "interaction": "Choisir",
+ "consigne": "Peut-on plier ce patron en cube ?",
+ "regle": "Un cube a six faces carrées.",
+ "astuce": "Plie le patron dans ta tête : deux faces ne doivent pas se recouvrir.",
+ "paliers": [
+  {
+   "description": "Patron ou non, 2 choix",
+   "generateur": "patron-cube",
+   "reglages": {
+    "simples": true
+   }
+  },
+  {
+   "description": "Patrons en croix et en escalier",
+   "generateur": "patron-cube"
+  },
+  {
+   "description": "Trouver la face opposée",
+   "generateur": "face-opposee"
+  }
+ ]
+}

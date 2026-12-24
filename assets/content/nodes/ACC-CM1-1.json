@@ -1,0 +1,67 @@
+{
+ "code": "ACC-CM1-1",
+ "archipel": "Écriture",
+ "branche": "Accords",
+ "classe": "CM1",
+ "rang": 6,
+ "notion": "Accorder dans la phrase",
+ "jeu": "Accorde la phrase",
+ "interaction": "Choisir",
+ "consigne": "Accorde la phrase.",
+ "regle": "Dans une phrase, chaque mot suit son chef : le nom ou le sujet.",
+ "astuce": "Fais une flèche dans ta tête, du chef vers les mots qui le suivent.",
+ "paliers": [
+  {
+   "description": "Sujet et verbe",
+   "generateur": "choix",
+   "questions": [
+    "Mes amis et moi _.|partons|partent|partez",
+    "Toi et Léo _ bien.|jouez|jouent|jouons",
+    "Mia et Zoé _ tard.|arrivent|arrive|arrivons",
+    "Tom et moi _ un film.|regardons|regardent|regardez",
+    "Tes parents et toi _ demain.|venez|viennent|venons",
+    "C’est nous qui _.|chantons|chantent|chantez",
+    "Le chat et le chien _.|dorment|dort|dormons",
+    "Vous et moi _ gagner.|pouvons|pouvez|peuvent",
+    "C’est toi qui _ raison.|as|a|ont",
+    "Ma sœur et ses amies _.|dansent|danse|dansons",
+    "C’est moi qui _ fini.|ai|a|as",
+    "Papa et toi _ pareils.|êtes|sont|sommes"
+   ]
+  },
+  {
+   "description": "Groupe nominal avec plusieurs adjectifs",
+   "generateur": "choix",
+   "questions": [
+    "de grandes maisons _|blanches|blancs|blanche",
+    "une petite fille _|souriante|souriant|souriantes",
+    "des jeux et des livres _|neufs|neuf|neuves",
+    "une robe et une jupe _|bleues|bleus|bleue",
+    "un pull et une veste _|verts|vertes|vert",
+    "de vieux chênes _|tordus|tordues|tordu",
+    "de longues histoires _|passionnantes|passionnants|passionnante",
+    "deux gros chiens _|gentils|gentilles|gentil",
+    "les premières neiges _|froides|froids|froide",
+    "une belle nuit _|étoilée|étoilé|étoilées",
+    "des fruits et des pommes _|mûrs|mûres|mûr",
+    "de nombreux pays _|voisins|voisines|voisin"
+   ]
+  },
+  {
+   "description": "Phrase entière, plusieurs accords",
+   "generateur": "choix",
+   "questions": [
+    "Les fleur_ rouge_ fan_.|s, s, ent|s, s, es|s, –, ent",
+    "Mes ami_ mang_ des pomme_.|s, ent, s|s, es, s|s, ent, –",
+    "Le_ petite_ fille_ dansent.|s, s, s|s, –, s|s, s, –",
+    "Le chat des voisin_ miaul_ souvent.|s, e|s, ent|–, e",
+    "Tu port_ deux sac_ lourd_.|es, s, s|e, s, s|es, s, –",
+    "Les grand_ arbre_ pli_ sous le vent.|s, s, ent|s, s, es|s, –, ent",
+    "Nous aim_ les histoire_ drôle_.|ons, s, s|ons, s, –|ont, s, s",
+    "Les oiseau_ quitt_ leurs nid_.|x, ent, s|s, ent, s|x, es, s",
+    "Une dame et un homme_ parl_.|–, ent|s, ent|–, e",
+    "Ces beau_ cheva_ galop_.|x, ux, ent|s, ls, ent|x, ux, es"
+   ]
+  }
+ ]
+}

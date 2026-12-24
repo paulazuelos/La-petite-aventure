@@ -1,0 +1,39 @@
+{
+ "code": "CAL-CE1-3",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CE1",
+ "rang": 10,
+ "notion": "Ajouter ou retirer des dizaines et des centaines",
+ "jeu": "Addition et soustraction",
+ "interaction": "Pavé",
+ "consigne": "Calcule.",
+ "regle": "50 + 30, c’est 5 dizaines et 3 dizaines : 80.",
+ "astuce": "Cache le zéro, calcule, puis remets-le.",
+ "paliers": [
+  {
+   "description": "Dizaines, sans retenue",
+   "generateur": "probleme",
+   "questions": [
+    "{100*a+10*b} + {10*c}|100*a+10*b+10*c|a:1-9,b:1-8,c:1-8||10-b-c",
+    "{100*a+10*b+d} − {10*c}|100*a+10*b+d-10*c|a:1-9,b:2-9,c:1-8,d:1-9||b-c+1"
+   ]
+  },
+  {
+   "description": "Centaines, sans retenue",
+   "generateur": "probleme",
+   "questions": [
+    "{100*a+b} + {100*c}|100*a+b+100*c|a:1-7,b:5-99,c:1-7||10-a-c",
+    "{100*a+b} − {100*c}|100*a+b-100*c|a:3-9,b:5-99,c:1-8||a-c"
+   ]
+  },
+  {
+   "description": "Avec passage à la centaine",
+   "generateur": "probleme",
+   "questions": [
+    "{100*a+10*b} + {10*c}|100*a+10*b+10*c|a:1-8,b:3-9,c:3-9||b+c-10",
+    "{100*a+10*b} − {10*c}|100*a+10*b-10*c|a:2-9,b:1-6,c:3-9||c-b"
+   ]
+  }
+ ]
+}

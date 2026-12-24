@@ -1,0 +1,66 @@
+{
+ "code": "VOC-CM2-2",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CM2",
+ "rang": 22,
+ "notion": "Jouer avec les sens d’un mot",
+ "jeu": "Pris au mot",
+ "interaction": "Choisir",
+ "consigne": "Quel sens a le mot dans cette phrase ?",
+ "regle": "Une devinette joue souvent sur les deux sens d’un même mot.",
+ "astuce": "Cherche tous les sens que tu connais avant de répondre.",
+ "paliers": [
+  {
+   "description": "Deux sens d’un mot",
+   "generateur": "choix",
+   "questions": [
+    "Il prend sa carte à la caisse.|pour payer|pour se repérer",
+    "Perdue en forêt, elle déplie sa carte.|pour se repérer|pour payer",
+    "Le voleur a filé.|il est parti vite|il a fait du fil",
+    "Grand-mère file la laine.|elle fait du fil|elle part vite",
+    "Le juge tranche.|il décide|il coupe du pain",
+    "Il a dévoré ce roman.|il l’a lu très vite|il l’a mangé",
+    "La mer monte.|la marée arrive|elle grimpe un escalier",
+    "Son cœur se serre.|il est triste|il fait du sport",
+    "Le chien est attaché à son maître.|il l’aime|il a une laisse",
+    "La bouteille est attachée au vélo.|elle est fixée|elle l’aime"
+   ]
+  },
+  {
+   "description": "Trois sens d’un mot",
+   "generateur": "choix",
+   "questions": [
+    "Un cours d’eau traverse la ville.|une rivière|une leçon|un verbe",
+    "Le cours de musique commence.|une leçon|une rivière|un verbe",
+    "Tu cours trop vite.|un verbe|une rivière|une leçon",
+    "Le vol des oies|un déplacement dans l’air|un délit|un avion",
+    "Le vol du tableau|un délit|un déplacement dans l’air|un musée",
+    "Le vol pour Rome part à midi.|un voyage en avion|un délit|un oiseau",
+    "Elle a perdu son sang-froid.|son calme|du sang|sa chaleur",
+    "L’opération a duré deux heures.|à l’hôpital|en calcul|à la guerre",
+    "Pose l’opération.|en calcul|à l’hôpital|à la guerre",
+    "La baguette du chef d’orchestre|un bâton fin|un pain|un objet magique",
+    "Une baguette bien cuite|un pain|un bâton fin|un objet magique"
+   ]
+  },
+  {
+   "description": "Jeux de mots et devinettes",
+   "generateur": "choix",
+   "questions": [
+    "Je suis toujours devant toi mais tu ne me vois pas.|l’avenir|l’ombre|le vent",
+    "Plus je sèche, plus je suis mouillée.|la serviette|l’éponge neuve|la pluie",
+    "J’ai des dents mais je ne mords pas.|le peigne|le loup|le lit",
+    "Je monte et je descends sans bouger.|l’escalier|l’avion|le ballon",
+    "On me casse pour se servir de moi.|l’œuf|le verre|la chaise",
+    "J’ai un chapeau mais pas de tête.|le champignon|le clown|le roi",
+    "Je parle toutes les langues sans avoir appris.|l’écho|le livre|le perroquet",
+    "Plus on m’enlève, plus je grandis.|le trou|l’arbre|le gâteau",
+    "Je fais le tour de la maison sans bouger.|le mur|le chat|le vent",
+    "J’ai des aiguilles mais je ne couds pas.|l’horloge|la couturière|le fil",
+    "On m’ouvre quand il pleut.|le parapluie|la fenêtre|le soleil",
+    "J’ai quatre pattes le jour et la nuit, mais je ne marche pas.|la table|le chat|la tortue"
+   ]
+  }
+ ]
+}

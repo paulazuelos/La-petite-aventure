@@ -1,0 +1,55 @@
+{
+ "code": "PRB-CE1-2",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "CE1",
+ "rang": 8,
+ "notion": "Problèmes de groupements et de partages",
+ "jeu": "Division",
+ "interaction": "Pavé",
+ "consigne": "Lis le problème, puis réponds.",
+ "regle": "Des groupes égaux annoncent une multiplication ou une division.",
+ "astuce": "Écris : combien de groupes ? combien dans chaque groupe ?",
+ "paliers": [
+  {
+   "description": "Trouver le total de plusieurs groupes",
+   "generateur": "probleme",
+   "questions": [
+    "{a} paquets de {b} gâteaux. Combien de gâteaux ?|a*b|a:3-9,b:2-6|gâteaux",
+    "{a} boîtes de {b} crayons. Combien de crayons ?|a*b|a:2-6,b:4-10|crayons",
+    "{a} vases avec {b} fleurs dans chacun. Combien de fleurs ?|a*b|a:3-6,b:3-5|fleurs",
+    "Un livre coûte {a} €. Combien coûtent {b} livres ?|a*b|a:3-9,b:2-5|€",
+    "{a} équipes de {b} joueurs. Combien de joueurs ?|a*b|a:3-6,b:4-6|joueurs",
+    "Une araignée a 8 pattes. Combien de pattes pour {a} araignées ?|8*a|a:2-5|pattes",
+    "{a} rangées de {b} chaises. Combien de chaises ?|a*b|a:3-6,b:4-10|chaises",
+    "Un paquet a {b} yaourts. Combien de yaourts dans {a} paquets ?|a*b|a:3-8,b:4-5|yaourts"
+   ]
+  },
+  {
+   "description": "Trouver la part de chacun",
+   "generateur": "probleme",
+   "questions": [
+    "{a*b} billes pour {b} enfants. Combien chacun ?|a|a:2-9,b:2-5|billes",
+    "On partage {a*b} fraises entre {b} amis. Combien chacun ?|a|a:3-9,b:3-5|fraises",
+    "{a*b} élèves font {b} équipes égales. Combien d’élèves par équipe ?|a|a:3-6,b:3-5|élèves",
+    "{a*b} fleurs dans {b} vases, autant dans chacun. Combien par vase ?|a|a:3-9,b:2-5|fleurs",
+    "{b} places coûtent {a*b} €. Combien coûte une place ?|a|a:3-9,b:2-5|€",
+    "{a*b} œufs dans {b} boîtes pareilles. Combien par boîte ?|a|a:4-9,b:2-5|œufs",
+    "On range {a*b} livres sur {b} étagères, autant sur chacune. Combien par étagère ?|a|a:4-9,b:3-5|livres"
+   ]
+  },
+  {
+   "description": "Trouver le nombre de groupes",
+   "generateur": "probleme",
+   "questions": [
+    "{a*b} élèves font des équipes de {b}. Combien d’équipes ?|a|a:3-8,b:3-6|équipes",
+    "{a*b} œufs dans des boîtes de 6. Combien de boîtes ?|a|a:2-9,b:6-6|boîtes",
+    "{a*b} fleurs en bouquets de {b}. Combien de bouquets ?|a|a:3-9,b:3-5|bouquets",
+    "Un ticket coûte {b} €. Combien de tickets avec {a*b} € ?|a|a:3-9,b:2-5|tickets",
+    "{a*b} photos, {b} par page. Combien de pages ?|a|a:3-9,b:4-5|pages",
+    "{a*b} roues de vélo. Combien de vélos ?|a|a:3-10,b:2-2|vélos",
+    "{a*b} bonbons en sachets de {b}. Combien de sachets ?|a|a:3-8,b:4-10|sachets"
+   ]
+  }
+ ]
+}

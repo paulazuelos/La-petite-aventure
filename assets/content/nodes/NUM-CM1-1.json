@@ -1,0 +1,42 @@
+{
+ "code": "NUM-CM1-1",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CM1",
+ "rang": 24,
+ "notion": "Lire et écrire les nombres jusqu’à 999 999",
+ "jeu": "Écrire les grands nombres",
+ "interaction": "Relier",
+ "consigne": "Relie le nombre à son écriture.",
+ "regle": "On lit d’abord la classe des mille, puis le reste : 245 310.",
+ "astuce": "Laisse un espace tous les trois chiffres en partant de la droite.",
+ "paliers": [
+  {
+   "description": "Jusqu’à 99 999",
+   "generateur": "nombres-lettres",
+   "reglages": {
+    "min": 10000,
+    "max": 99999,
+    "ronds": true
+   }
+  },
+  {
+   "description": "Jusqu’à 999 999",
+   "generateur": "nombres-lettres",
+   "reglages": {
+    "min": 100000,
+    "max": 999999,
+    "ronds": true
+   }
+  },
+  {
+   "description": "Nombres avec des zéros",
+   "generateur": "nombres-lettres",
+   "reglages": {
+    "min": 100000,
+    "max": 999999,
+    "zeros": true
+   }
+  }
+ ]
+}

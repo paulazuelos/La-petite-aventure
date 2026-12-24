@@ -1,0 +1,48 @@
+{
+ "code": "GRA-CE1-1",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CE1",
+ "rang": 4,
+ "notion": "Reconnaître nom, verbe, déterminant, adjectif et pronom",
+ "jeu": "Le tri des mots",
+ "interaction": "Glisser",
+ "consigne": "Range chaque mot dans sa boîte.",
+ "regle": "L’adjectif dit comment est le nom : un chat noir.",
+ "astuce": "Essaie d’enlever le mot : l’adjectif peut souvent disparaître.",
+ "paliers": [
+  {
+   "description": "Nom et verbe",
+   "generateur": "tri",
+   "questions": [
+    "nom:table,oiseau,ville,cahier;verbe:parler,choisir,vendre,porter",
+    "nom:chemise,forêt,crayon,roue;verbe:marcher,bâtir,mettre,arriver",
+    "nom:neige,voisin,fenêtre,sable;verbe:trouver,punir,perdre,nager",
+    "nom:gâteau,étoile,lampe,cousin;verbe:coller,rougir,attendre,plier",
+    "nom:genou,panier,plage,roi;verbe:grimper,obéir,entendre,cuisiner"
+   ]
+  },
+  {
+   "description": "Avec déterminant et adjectif",
+   "generateur": "tri",
+   "questions": [
+    "déterminant:une,ce,mes;adjectif:grande,joli,bleus;nom:maison,ami,yeux",
+    "déterminant:le,cette,ton;adjectif:petit,drôle,vert;nom:lapin,histoire,sac",
+    "déterminant:des,sa,un;adjectif:rouges,lourd,douce;nom:bottes,caillou,peau",
+    "déterminant:nos,la,cet;adjectif:rapides,froide,géant;nom:chevaux,soupe,arbre",
+    "déterminant:leur,quelques,ma;adjectif:sage,noir,longue;nom:chien,plumes,route"
+   ]
+  },
+  {
+   "description": "Avec pronom et nom propre",
+   "generateur": "tri",
+   "questions": [
+    "pronom:elle,nous,ils;nom propre:Paris,Léo,France;nom commun:ville,garçon,pays",
+    "pronom:je,vous,il;nom propre:Zoé,Lyon,Loire;nom commun:fille,rue,fleuve",
+    "pronom:tu,elles,on;nom propre:Mia,Alpes,Hugo;nom commun:montagne,ami,jeu",
+    "pronom:ils,je,elle;nom propre:Europe,Tom,Seine;nom commun:mer,frère,pont",
+    "pronom:nous,il,tu;nom propre:Nina,Italie,Marseille;nom commun:sœur,port,voyage"
+   ]
+  }
+ ]
+}

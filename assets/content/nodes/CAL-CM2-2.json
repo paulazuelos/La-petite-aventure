@@ -1,0 +1,33 @@
+{
+ "code": "CAL-CM2-2",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CM2",
+ "rang": 20,
+ "notion": "Combiner des opérations avec parenthèses",
+ "jeu": "Le compte est bon",
+ "interaction": "Choisir",
+ "consigne": "Atteins le nombre cible.",
+ "regle": "On calcule d’abord ce qui est entre parenthèses.",
+ "astuce": "Cherche une multiplication qui t’approche de la cible.",
+ "paliers": [
+  {
+   "description": "Un calcul avec parenthèses",
+   "generateur": "cible"
+  },
+  {
+   "description": "Placer les parenthèses",
+   "generateur": "cible",
+   "reglages": {
+    "mode": "parentheses"
+   }
+  },
+  {
+   "description": "Atteindre la cible avec 4 nombres",
+   "generateur": "cible",
+   "reglages": {
+    "mode": "quatre"
+   }
+  }
+ ]
+}

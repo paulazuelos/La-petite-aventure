@@ -1,0 +1,81 @@
+{
+ "code": "GRA-CM2-2",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CM2",
+ "rang": 16,
+ "notion": "Distinguer phrase simple et phrase complexe",
+ "jeu": "Simple ou complexe ?",
+ "interaction": "Choisir",
+ "consigne": "Phrase simple ou phrase complexe ?",
+ "regle": "Une phrase simple a un seul verbe conjugué, une phrase complexe en a plusieurs.",
+ "astuce": "Souligne les verbes conjugués et compte-les.",
+ "paliers": [
+  {
+   "description": "Un ou deux verbes",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "phrase simple",
+     "phrase complexe"
+    ]
+   },
+   "questions": [
+    "Il pleut et je rentre.|phrase complexe|phrase simple",
+    "Le chat dort.|phrase simple|phrase complexe",
+    "Tom lit pendant que Mia dessine.|phrase complexe|phrase simple",
+    "Nous partons demain matin.|phrase simple|phrase complexe",
+    "Je crois que tu as raison.|phrase complexe|phrase simple",
+    "La cloche sonne, les élèves sortent.|phrase complexe|phrase simple",
+    "Mon frère aime les fraises.|phrase simple|phrase complexe",
+    "Quand il neige, on fait de la luge.|phrase complexe|phrase simple",
+    "Le bus arrive à l’heure.|phrase simple|phrase complexe",
+    "Il court mais il est en retard.|phrase complexe|phrase simple"
+   ]
+  },
+  {
+   "description": "Phrases longues à un seul verbe",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "phrase simple",
+     "phrase complexe"
+    ]
+   },
+   "questions": [
+    "Hier soir, près du port, un chat miaulait.|phrase simple|phrase complexe",
+    "Au bout du chemin, derrière la haie, se trouve une vieille cabane.|phrase simple|phrase complexe",
+    "Le vent souffle, la mer se lève.|phrase complexe|phrase simple",
+    "Mes cousins, mes tantes et mes grands-parents arrivent samedi.|phrase simple|phrase complexe",
+    "Le livre que tu lis est à moi.|phrase complexe|phrase simple",
+    "Pendant toute la nuit, les chiens du village ont aboyé.|phrase simple|phrase complexe",
+    "Il ferme la porte et éteint la lumière.|phrase complexe|phrase simple",
+    "À la fin de l’été, les hirondelles quittent notre région.|phrase simple|phrase complexe",
+    "Si tu veux, nous irons à la piscine.|phrase complexe|phrase simple",
+    "Avec ses bottes rouges, la fillette traverse la grande flaque.|phrase simple|phrase complexe"
+   ]
+  },
+  {
+   "description": "Phrases avec infinitifs pièges",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "phrase simple",
+     "phrase complexe"
+    ]
+   },
+   "questions": [
+    "Il veut partir demain.|phrase simple|phrase complexe",
+    "Il veut que tu partes demain.|phrase complexe|phrase simple",
+    "Elle sait nager et plonger.|phrase simple|phrase complexe",
+    "Elle sait que tu nages bien.|phrase complexe|phrase simple",
+    "Avant de sortir, Tom doit ranger sa chambre.|phrase simple|phrase complexe",
+    "Avant que Tom sorte, il range sa chambre.|phrase complexe|phrase simple",
+    "Nous allons visiter le château.|phrase simple|phrase complexe",
+    "Je lis pour apprendre.|phrase simple|phrase complexe",
+    "Je lis parce que j’aime cela.|phrase complexe|phrase simple",
+    "Il commence à pleuvoir.|phrase simple|phrase complexe"
+   ]
+  }
+ ]
+}

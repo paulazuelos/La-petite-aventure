@@ -1,0 +1,133 @@
+{
+ "code": "COM-CP-1",
+ "archipel": "Lecture",
+ "branche": "Comprendre",
+ "classe": "CP",
+ "rang": 4,
+ "notion": "Comprendre un texte court",
+ "jeu": "L’enquête du jour",
+ "interaction": "Choisir",
+ "consigne": "Lis l’histoire, puis réponds.",
+ "regle": "La réponse à la question se trouve dans le texte.",
+ "astuce": "Lis la question d’abord : tu sauras quoi chercher.",
+ "paliers": [
+  {
+   "description": "2 phrases, réponse visible dans le texte",
+   "generateur": "texte-choix",
+   "questions": [
+    {
+     "texte": "Le chien est noir. Il dort.",
+     "questions": [
+      "De quelle couleur est le chien ?|noir|blanc|roux"
+     ]
+    },
+    {
+     "texte": "Papi a un âne. L’âne est gris.",
+     "questions": [
+      "Qui est gris ?|l’âne|Papi|le chat"
+     ]
+    },
+    {
+     "texte": "Lili a une jupe. La jupe est rouge.",
+     "questions": [
+      "De quelle couleur est la jupe ?|rouge|bleue|verte"
+     ]
+    },
+    {
+     "texte": "Tom a vu un loup. Le loup est parti.",
+     "questions": [
+      "Qui est parti ?|le loup|Tom|le lapin"
+     ]
+    },
+    {
+     "texte": "Le bébé pleure. Il a faim.",
+     "questions": [
+      "Qui a faim ?|le bébé|le papa|le chat"
+     ]
+    },
+    {
+     "texte": "La moto est sale. Papa la lave.",
+     "questions": [
+      "Que lave papa ?|la moto|le vélo|la tasse"
+     ]
+    },
+    {
+     "texte": "Zoé a un ami. Il se nomme Hugo.",
+     "questions": [
+      "Comment se nomme l’ami ?|Hugo|Zoé|Léo"
+     ]
+    },
+    {
+     "texte": "Le rat est sur le mur. Il voit le chat.",
+     "questions": [
+      "Où est le rat ?|sur le mur|sous le lit|dans le sac"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "3 ou 4 phrases, qui et où",
+   "generateur": "texte-choix",
+   "questions": [
+    {
+     "texte": "Nina va au marché. Elle achète des pommes. Elle voit son ami Léo. Il achète du pain.",
+     "questions": [
+      "Où est Nina ?|au marché|à l’école|à la mer",
+      "Qui achète du pain ?|Léo|Nina|Papa"
+     ]
+    },
+    {
+     "texte": "Le renard sort du bois. Il va à la ferme. Le chien aboie. Le renard se sauve.",
+     "questions": [
+      "Où va le renard ?|à la ferme|à l’école|au marché",
+      "Qui aboie ?|le chien|le renard|le loup"
+     ]
+    },
+    {
+     "texte": "Tom est à la plage. Il fait un château de sable. Une vague arrive. Le château est cassé.",
+     "questions": [
+      "Où est Tom ?|à la plage|au parc|à la maison",
+      "Que fait Tom ?|un château|un gâteau|un dessin"
+     ]
+    },
+    {
+     "texte": "Mamie est dans le jardin. Elle coupe des fleurs. Elle les met dans un vase.",
+     "questions": [
+      "Où est Mamie ?|dans le jardin|dans la rue|au lit",
+      "Que coupe Mamie ?|des fleurs|du pain|du bois"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "5 phrases, qui, où, quand et pourquoi",
+   "generateur": "texte-choix",
+   "questions": [
+    {
+     "texte": "Ce matin, Paul court dans la rue. Son sac est ouvert. Un livre tombe. La cloche sonne déjà. Paul est en retard.",
+     "questions": [
+      "Pourquoi Paul court-il ?|il est en retard|il a froid|il joue",
+      "Quand cela se passe-t-il ?|ce matin|ce soir|dimanche",
+      "Que fait la cloche ?|elle sonne|elle tombe|elle dort"
+     ]
+    },
+    {
+     "texte": "Lundi, Mia est restée au lit. Elle avait de la fièvre. Le docteur est venu. Il a donné un sirop. Mardi, elle va mieux.",
+     "questions": [
+      "Pourquoi Mia reste-t-elle au lit ?|elle est malade|il pleut|elle boude",
+      "Qui est venu ?|le docteur|le maître|Papi",
+      "Quand va-t-elle mieux ?|mardi|lundi|dimanche"
+     ]
+    },
+    {
+     "texte": "La nuit tombe. Le petit chat est seul dehors. Il miaule devant la porte. Lola l’entend et ouvre. Le chat saute dans ses bras.",
+     "questions": [
+      "Pourquoi le chat miaule-t-il ?|il veut entrer|il a mangé|il joue",
+      "Qui ouvre la porte ?|Lola|Papa|le chat",
+      "Où est le petit chat au début ?|dehors|dans un lit|dans un sac"
+     ]
+    }
+   ]
+  }
+ ]
+}

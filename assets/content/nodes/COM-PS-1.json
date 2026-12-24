@@ -1,0 +1,186 @@
+{
+ "code": "COM-PS-1",
+ "archipel": "Lecture",
+ "branche": "Comprendre",
+ "classe": "PS",
+ "rang": 1,
+ "notion": "Comprendre une histoire courte entendue",
+ "jeu": "L’histoire du soir",
+ "interaction": "Choisir",
+ "consigne": "Écoute l’histoire, puis touche la bonne image.",
+ "regle": "Dans une histoire, il y a quelqu’un à qui il arrive quelque chose.",
+ "astuce": "Demande-toi : de qui parle l’histoire ?",
+ "paliers": [
+  {
+   "description": "Histoire de 2 phrases, 2 images",
+   "generateur": "texte-choix",
+   "reglages": {
+    "dire": true
+   },
+   "questions": [
+    {
+     "texte": "Le chat a faim. Il boit son lait.",
+     "questions": [
+      "Que boit le chat ?|img:lait|img:pluie"
+     ]
+    },
+    {
+     "texte": "Il pleut. Le lapin prend son parapluie.",
+     "questions": [
+      "Que prend le lapin ?|img:parapluie|img:velo"
+     ]
+    },
+    {
+     "texte": "L’ours a sommeil. Il va dans son lit.",
+     "questions": [
+      "Où va l’ours ?|img:lit|img:baignoire"
+     ]
+    },
+    {
+     "texte": "Léa a froid. Elle met son écharpe.",
+     "questions": [
+      "Que met Léa ?|img:echarpe|img:chapeau"
+     ]
+    },
+    {
+     "texte": "Le singe grimpe à l’arbre. Il mange une banane.",
+     "questions": [
+      "Que mange le singe ?|img:banane|img:fromage"
+     ]
+    },
+    {
+     "texte": "Papi a un cadeau. C’est un ballon.",
+     "questions": [
+      "Quel est le cadeau ?|img:ballon|img:livre"
+     ]
+    },
+    {
+     "texte": "La poule est contente. Elle a fait un œuf.",
+     "questions": [
+      "Qu’a fait la poule ?|img:oeuf|img:gateau"
+     ]
+    },
+    {
+     "texte": "Tom va à l’école. Il prend le bus.",
+     "questions": [
+      "Que prend Tom ?|img:bus|img:bateau"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Histoire de 3 phrases, 2 images",
+   "generateur": "texte-choix",
+   "reglages": {
+    "dire": true
+   },
+   "questions": [
+    {
+     "texte": "Tout est calme. Quelqu’un est caché derrière l’arbre. C’est le lapin !",
+     "questions": [
+      "Qui est caché ?|img:lapin|img:ours"
+     ]
+    },
+    {
+     "texte": "La lune brille. Le hibou se réveille. La souris a peur et se sauve.",
+     "questions": [
+      "Qui se réveille ?|img:hibou|img:coq"
+     ]
+    },
+    {
+     "texte": "Mia prépare un gâteau. Elle casse les œufs. Puis elle ajoute du chocolat.",
+     "questions": [
+      "Qu’ajoute Mia ?|img:chocolat|img:carotte"
+     ]
+    },
+    {
+     "texte": "Le petit train part. Il passe sous la montagne. Il arrive à la mer.",
+     "questions": [
+      "Sous quoi passe le train ?|img:montagne|img:maison"
+     ]
+    },
+    {
+     "texte": "Le loup a perdu sa chaussette. Il cherche partout. Elle est sur la chaise !",
+     "questions": [
+      "Où est la chaussette ?|img:chaise|img:lit"
+     ]
+    },
+    {
+     "texte": "Zoé plante une graine. Elle l’arrose tous les jours. Une fleur pousse.",
+     "questions": [
+      "Qu’est-ce qui pousse ?|img:fleur|img:sapin"
+     ]
+    },
+    {
+     "texte": "Le canard nage. Il rencontre une grenouille. Ils jouent ensemble.",
+     "questions": [
+      "Qui rencontre le canard ?|img:grenouille|img:chat"
+     ]
+    },
+    {
+     "texte": "Il neige. Hugo met ses gants. Il va faire un bonhomme.",
+     "questions": [
+      "Que met Hugo ?|img:gants|img:lunettes"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Histoire de 4 phrases, 3 images",
+   "generateur": "texte-choix",
+   "reglages": {
+    "dire": true
+   },
+   "questions": [
+    {
+     "texte": "L’ours cherche où dormir. L’arbre est trop haut. Le bateau bouge trop. Il s’endort dans la maison.",
+     "questions": [
+      "Où dort l’ours ?|img:maison|img:arbre|img:bateau"
+     ]
+    },
+    {
+     "texte": "Le renard a faim. Il voit une poule, mais elle s’envole. Il trouve une pomme. Il la croque.",
+     "questions": [
+      "Que mange le renard ?|img:pomme|img:poule|img:poisson"
+     ]
+    },
+    {
+     "texte": "Léo se prépare. Il met son pantalon. Il met son manteau. Il oublie sa casquette !",
+     "questions": [
+      "Qu’oublie Léo ?|img:casquette|img:manteau|img:pantalon"
+     ]
+    },
+    {
+     "texte": "La souris veut voyager. Le bus est plein. L’avion est parti. Elle prend le train.",
+     "questions": [
+      "Que prend la souris ?|img:train|img:bus|img:avion"
+     ]
+    },
+    {
+     "texte": "C’est l’anniversaire de Lina. Papi offre un livre. Mamie offre un puzzle. Tom offre une fleur.",
+     "questions": [
+      "Qu’offre Mamie ?|img:puzzle|img:livre|img:fleur"
+     ]
+    },
+    {
+     "texte": "Le mouton a perdu ses amis. Il demande à la vache, puis au cheval. Le chien lui montre le chemin.",
+     "questions": [
+      "Qui montre le chemin ?|img:chien|img:vache|img:cheval"
+     ]
+    },
+    {
+     "texte": "Il fait nuit. Nino entend un bruit. Ce n’est pas un loup. C’est son chat qui ronronne.",
+     "questions": [
+      "Qui fait du bruit ?|img:chat|img:loup|img:chien"
+     ]
+    },
+    {
+     "texte": "Le marchand vend des fruits. Il n’a plus de poires. Il lui reste des fraises. Maman en achète.",
+     "questions": [
+      "Qu’achète maman ?|img:fraise|img:poire|img:banane"
+     ]
+    }
+   ]
+  }
+ ]
+}

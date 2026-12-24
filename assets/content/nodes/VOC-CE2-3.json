@@ -1,0 +1,61 @@
+{
+ "code": "VOC-CE2-3",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CE2",
+ "rang": 17,
+ "notion": "Adapter son langage à la situation",
+ "jeu": "Le bon ton",
+ "interaction": "Choisir",
+ "consigne": "Choisis ce qui convient à la situation.",
+ "regle": "On choisit ses mots selon la personne et la situation.",
+ "astuce": "Cherche les mots que tu n’écrirais pas à ton maître ou à ta maîtresse.",
+ "paliers": [
+  {
+   "description": "Choisir le bon mot",
+   "generateur": "choix",
+   "questions": [
+    "Lettre au maire|automobile|bagnole",
+    "Message à un copain|vélo|bicyclette, cher ami",
+    "Exposé en classe|enfants|gosses",
+    "Lettre à la directrice|professeur|prof",
+    "Rédaction|se nourrir|bouffer",
+    "Panneau du musée|vêtements anciens|vieilles fringues",
+    "Lettre à un auteur|votre livre|ton bouquin",
+    "Affiche de l’école|travail|boulot",
+    "Discours du maire|nos amis|nos potes",
+    "Article de journal|un policier|un flic"
+   ]
+  },
+  {
+   "description": "Choisir la bonne phrase",
+   "generateur": "choix",
+   "questions": [
+    "à la bibliothécaire|Pourriez-vous m’aider ?|Hé, aide-moi !",
+    "à ton petit frère|Tu veux un coup de main ?|Souhaitez-vous mon aide, monsieur ?",
+    "au facteur|Merci beaucoup, bonne journée.|C’est bon, salut.",
+    "au directeur, par écrit|Je vous remercie de votre réponse.|Merci, à plus !",
+    "à un copain, par message|On se voit à 14 h ?|Je vous prie de venir à 14 h.",
+    "au médecin|J’ai mal au ventre depuis hier.|J’suis patraque, mec.",
+    "à un inconnu|Excusez-moi, où est la gare ?|C’est où, la gare ?",
+    "à l’entraîneur|Est-ce que je peux boire ?|Je me casse boire.",
+    "au maire|Nous aimerions un parc.|On veut un parc, et vite !",
+    "à une dame âgée|Voulez-vous vous asseoir ?|Tu t’assois ?"
+   ]
+  },
+  {
+   "description": "Réparer un message mal adapté",
+   "generateur": "choix",
+   "questions": [
+    "« File-moi le livre. »|Peux-tu me donner le livre ?|Passe le bouquin.|Livre !",
+    "« T’as pas l’heure ? »|Avez-vous l’heure, s’il vous plaît ?|Il est quelle heure, là ?|L’heure !",
+    "« J’comprends rien ! »|Je n’ai pas bien compris.|C’est nul.|Quoi ?",
+    "« Pousse-toi ! »|Pardon, puis-je passer ?|Dégage !|Bouge de là.",
+    "« C’est quoi ton nom ? »|Comment vous appelez-vous ?|T’es qui ?|Ton nom ?",
+    "« Je veux de l’eau. »|Pourrais-je avoir de l’eau ?|De l’eau, vite !|J’ai soif, moi.",
+    "« Tais-toi ! »|Peux-tu parler moins fort ?|La ferme !|Chut, toi !",
+    "« Attends ! »|Pouvez-vous patienter un instant ?|Bouge pas !|Deux secondes, hein."
+   ]
+  }
+ ]
+}

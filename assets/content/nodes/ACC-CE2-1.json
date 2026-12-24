@@ -1,0 +1,69 @@
+{
+ "code": "ACC-CE2-1",
+ "archipel": "Écriture",
+ "branche": "Accords",
+ "classe": "CE2",
+ "rang": 4,
+ "notion": "Accorder le groupe nominal, pluriels irréguliers compris",
+ "jeu": "Accorde le groupe",
+ "interaction": "Choisir",
+ "consigne": "Accorde le groupe.",
+ "regle": "Un cheval, des chevaux ; un gâteau, des gâteaux.",
+ "astuce": "Si le nom finit par -al au singulier, pense à -aux au pluriel.",
+ "paliers": [
+  {
+   "description": "Pluriels en -s et en -x",
+   "generateur": "choix",
+   "questions": [
+    "un bijou, des _|bijoux|bijous|bijou",
+    "un cou, des _|cous|coux|cou",
+    "un genou, des _|genoux|genous|genou",
+    "un clou, des _|clous|cloux|clou",
+    "un caillou, des _|cailloux|caillous|caillou",
+    "un trou, des _|trous|troux|trou",
+    "un hibou, des _|hiboux|hibous|hibou",
+    "un feu, des _|feux|feus|feu",
+    "un chou, des _|choux|chous|chou",
+    "un nez, des _|nez|nezs|nezx",
+    "une souris, des _|souris|souriss|souri",
+    "un jeu, des _|jeux|jeus|jeu"
+   ]
+  },
+  {
+   "description": "-al et -aux, -eau et -eaux",
+   "generateur": "choix",
+   "questions": [
+    "un journal, des _|journaux|journals|journal",
+    "un bateau, des _|bateaux|bateaus|bateau",
+    "un cheval, des _|chevaux|chevals|cheval",
+    "un animal, des _|animaux|animals|animal",
+    "un gâteau, des _|gâteaux|gâteaus|gâteau",
+    "un bal, des _|bals|baux|bal",
+    "un oiseau, des _|oiseaux|oiseaus|oiseau",
+    "un hôpital, des _|hôpitaux|hôpitals|hôpital",
+    "un carnaval, des _|carnavals|carnavaux|carnaval",
+    "un château, des _|châteaux|châteaus|château",
+    "un signal, des _|signaux|signals|signal",
+    "un festival, des _|festivals|festivaux|festival"
+   ]
+  },
+  {
+   "description": "Féminins comme joyeux et joyeuse",
+   "generateur": "choix",
+   "questions": [
+    "un garçon joyeux, une fille _|joyeuse|joyeux|joyeure",
+    "un chat blanc, une souris _|blanche|blanc|blance",
+    "un sac neuf, une robe _|neuve|neuf|neufe",
+    "un air doux, une peau _|douce|doux|douse",
+    "un long jour, une _ nuit|longue|long|longe",
+    "un vieux livre, une _ maison|vieille|vieux|vieuse",
+    "un beau chien, une _ image|belle|beau|beaue",
+    "un garçon sportif, une fille _|sportive|sportif|sportife",
+    "un nouveau jeu, une _ amie|nouvelle|nouveau|nouvele",
+    "un gros melon, une _ pomme|grosse|gros|grose",
+    "un gentil chien, une _ dame|gentille|gentil|gentile",
+    "un premier jour, la _ fois|première|premier|premiere"
+   ]
+  }
+ ]
+}

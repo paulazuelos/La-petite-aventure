@@ -1,0 +1,68 @@
+{
+ "code": "GES-CE1-1",
+ "archipel": "Écriture",
+ "branche": "Geste",
+ "classe": "CE1",
+ "rang": 7,
+ "notion": "Tracer les majuscules cursives",
+ "jeu": "Trace en attaché",
+ "interaction": "Tracer",
+ "consigne": "Trace la grande lettre attachée.",
+ "regle": "Une majuscule commence les phrases et les noms propres.",
+ "astuce": "Regarde le tracé animé une fois avant de commencer.",
+ "paliers": [
+  {
+   "description": "A, C, E, L, M, N",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "A",
+     "C",
+     "E",
+     "L",
+     "M",
+     "N"
+    ],
+    "couloir": 36
+   }
+  },
+  {
+   "description": "B, D, I, P, R, S, T",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "B",
+     "D",
+     "I",
+     "P",
+     "R",
+     "S",
+     "T"
+    ],
+    "couloir": 36
+   }
+  },
+  {
+   "description": "F, G, H, J, K, O, Q, U à Z",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "F",
+     "G",
+     "H",
+     "J",
+     "K",
+     "O",
+     "Q",
+     "U",
+     "V",
+     "W",
+     "X",
+     "Y",
+     "Z"
+    ],
+    "couloir": 36
+   }
+  }
+ ]
+}

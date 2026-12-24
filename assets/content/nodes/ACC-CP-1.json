@@ -1,0 +1,68 @@
+{
+ "code": "ACC-CP-1",
+ "archipel": "Écriture",
+ "branche": "Accords",
+ "classe": "CP",
+ "rang": 1,
+ "notion": "Distinguer singulier et pluriel, masculin et féminin",
+ "jeu": "Accorde le groupe",
+ "interaction": "Choisir",
+ "consigne": "Choisis le mot qui va bien.",
+ "regle": "Au pluriel, le nom prend souvent un s : un chat, des chats.",
+ "astuce": "Regarde le petit mot devant : les et des annoncent le pluriel.",
+ "paliers": [
+  {
+   "description": "un ou une, le ou la",
+   "generateur": "choix",
+   "questions": [
+    "[img:lune] _ lune|la|le",
+    "[img:velo] _ vélo|le|la",
+    "[img:pomme] _ pomme|une|un",
+    "[img:chat] _ chat|un|une",
+    "[img:robe] _ robe|la|le",
+    "[img:livre] _ livre|un|une",
+    "[img:maison] _ maison|une|un",
+    "[img:soleil] _ soleil|le|la",
+    "[img:poule] _ poule|une|un",
+    "[img:train] _ train|le|la",
+    "[img:chaise] _ chaise|la|le",
+    "[img:cadeau] _ cadeau|un|une"
+   ]
+  },
+  {
+   "description": "un ou des, avec -s",
+   "generateur": "choix",
+   "questions": [
+    "[rang:img:chat+img:chat] _ chats|des|un",
+    "[img:chien] _ chien|un|des",
+    "[rang:img:fleur+img:fleur+img:fleur] _ fleurs|des|une",
+    "[img:pomme] _ pomme|une|des",
+    "[rang:img:ballon+img:ballon] des _|ballons|ballon",
+    "[img:etoile] une _|étoile|étoiles",
+    "[rang:img:cle+img:cle] des _|clés|clé",
+    "[img:lapin] un _|lapin|lapins",
+    "[rang:img:poire+img:poire] _ poires|des|une",
+    "[rang:img:vache+img:vache] des _|vaches|vache",
+    "[img:moto] une _|moto|motos"
+   ]
+  },
+  {
+   "description": "Groupe de trois mots : les petits chats",
+   "generateur": "choix",
+   "questions": [
+    "les petits _|chats|chat",
+    "une grande _|maison|maisons",
+    "le petit _|lapin|lapins",
+    "des fleurs _|rouges|rouge",
+    "un ballon _|bleu|bleue",
+    "une robe _|verte|vert",
+    "les grands _|arbres|arbre",
+    "la belle _|image|images",
+    "mes jolis _|livres|livre",
+    "un chien _|noir|noire",
+    "une pomme _|verte|vert",
+    "les petites _|filles|fille"
+   ]
+  }
+ ]
+}

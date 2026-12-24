@@ -1,0 +1,37 @@
+{
+ "code": "NUM-GS-4",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "GS",
+ "rang": 14,
+ "notion": "Repérer un rang jusqu’au dixième",
+ "jeu": "La course des escargots",
+ "interaction": "Choisir",
+ "consigne": "Touche le bon escargot.",
+ "regle": "Le cinquième a quatre coureurs devant lui.",
+ "astuce": "Compte à partir du premier, pas à partir du dernier.",
+ "paliers": [
+  {
+   "description": "Jusqu’au cinquième",
+   "generateur": "escargots",
+   "reglages": {
+    "max": 5
+   }
+  },
+  {
+   "description": "Jusqu’au dixième",
+   "generateur": "escargots",
+   "reglages": {
+    "max": 10
+   }
+  },
+  {
+   "description": "Avec un coureur qui en double un autre",
+   "generateur": "escargots",
+   "reglages": {
+    "max": 7,
+    "depassement": true
+   }
+  }
+ ]
+}

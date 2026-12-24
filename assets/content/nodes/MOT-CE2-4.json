@@ -1,0 +1,61 @@
+{
+ "code": "MOT-CE2-4",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CE2",
+ "rang": 13,
+ "notion": "Copier un court texte sans erreur",
+ "jeu": "La copie fantôme",
+ "interaction": "Ordonner",
+ "consigne": "Lis, puis refais le texte de mémoire.",
+ "regle": "Une bonne copie garde les accents, les majuscules et les points.",
+ "astuce": "Relis à la fin en partant du dernier mot.",
+ "paliers": [
+  {
+   "description": "Deux phrases courtes",
+   "generateur": "phrase",
+   "reglages": {
+    "fantome": true
+   },
+   "questions": [
+    "Le vent/souffle./Les feuilles/volent.",
+    "Il fait/nuit./La chouette/chante.",
+    "Tom/a froid./Il met/son manteau.",
+    "Le bus/arrive./Les élèves/montent.",
+    "La pluie/tombe./Les escargots/sortent.",
+    "Papi/jardine./Il plante/des salades.",
+    "Le chat/guette./La souris/reste cachée.",
+    "Il neige/fort./On fait/un bonhomme."
+   ]
+  },
+  {
+   "description": "Trois phrases, avec virgules",
+   "generateur": "phrase",
+   "reglages": {
+    "fantome": true
+   },
+   "questions": [
+    "Le matin,/je me lève./Je mange,/puis je pars./Il fait beau.",
+    "Dans la forêt,/tout est calme./Un renard passe,/sans bruit./Il a faim.",
+    "Le soir,/la ville s’allume./Les rues brillent,/même sous la pluie./C’est joli.",
+    "À midi,/nous mangeons./Il y a du riz,/du poisson./J’adore cela !",
+    "Ce jour-là,/la mer est haute./Les bateaux rentrent,/un par un./Le port s’endort.",
+    "Mon frère rit,/ma sœur chante./Papa cuisine,/maman lit./Je dessine."
+   ]
+  },
+  {
+   "description": "Quatre phrases, avec mots pièges",
+   "generateur": "phrase",
+   "reglages": {
+    "fantome": true
+   },
+   "questions": [
+    "Il était tard./Les lampes/s’éteignaient./Un chien/aboyait au loin./Puis,/plus rien.",
+    "Mes cousins/sont arrivés./Ils ont/une tente./Nous dormons/dehors./On a peur !",
+    "Le clown/est entré./Son nez/est rouge./Il a/un petit chien./Tout le monde rit.",
+    "Le chevalier/a perdu/son épée./Il est/dans la forêt./Il cherche./Le dragon arrive !",
+    "Ce matin,/la neige/est tombée./On a sorti/les luges./Les joues/sont rouges."
+   ]
+  }
+ ]
+}

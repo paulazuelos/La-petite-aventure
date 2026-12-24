@@ -1,0 +1,48 @@
+{
+ "code": "PRB-PS-1",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "PS",
+ "rang": 1,
+ "notion": "Trouver le tout ou une partie, jusqu’à 3",
+ "jeu": "La boîte magique",
+ "interaction": "Choisir",
+ "consigne": "Combien d’animaux dans la boîte ?",
+ "regle": "Quand on ajoute, il y en a plus. Quand on enlève, il y en a moins.",
+ "astuce": "Garde la quantité dans ta tête ou sur tes doigts.",
+ "paliers": [
+  {
+   "description": "On ajoute 1",
+   "generateur": "boite",
+   "reglages": {
+    "modes": [
+     "ajoute"
+    ],
+    "max": 3,
+    "pas_max": 1
+   }
+  },
+  {
+   "description": "On ajoute 1 ou 2",
+   "generateur": "boite",
+   "reglages": {
+    "modes": [
+     "ajoute"
+    ],
+    "max": 4,
+    "pas_max": 2
+   }
+  },
+  {
+   "description": "On enlève 1 ou 2",
+   "generateur": "boite",
+   "reglages": {
+    "modes": [
+     "enleve"
+    ],
+    "max": 4,
+    "pas_max": 2
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "code": "DEC-GS-1",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "GS",
+ "rang": 1,
+ "notion": "Reconnaître des mots familiers",
+ "jeu": "Le mot et l’image",
+ "interaction": "Choisir",
+ "consigne": "Touche l’image du mot écrit.",
+ "regle": "Un mot écrit veut toujours dire la même chose.",
+ "astuce": "Regarde la première lettre et la longueur du mot.",
+ "paliers": [
+  {
+   "description": "10 mots, 2 images",
+   "generateur": "mot-image",
+   "reglages": {
+    "capitales": true,
+    "lettres_max": 5,
+    "mots": 10,
+    "choix": 2
+   }
+  },
+  {
+   "description": "10 mots, 3 images",
+   "generateur": "mot-image",
+   "reglages": {
+    "capitales": true,
+    "lettres_max": 5,
+    "mots": 10
+   }
+  },
+  {
+   "description": "30 mots, 3 images",
+   "generateur": "mot-image",
+   "reglages": {
+    "capitales": true,
+    "lettres_max": 5,
+    "mots": 30
+   }
+  }
+ ]
+}

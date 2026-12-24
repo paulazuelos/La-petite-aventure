@@ -1,0 +1,51 @@
+{
+ "code": "GRA-CP-3",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CP",
+ "rang": 3,
+ "notion": "Reconnaître le nom, le verbe et le déterminant",
+ "jeu": "Le tri des mots",
+ "interaction": "Glisser",
+ "consigne": "Range chaque mot dans sa boîte.",
+ "regle": "Le nom désigne une personne, un animal ou une chose. Le verbe dit souvent ce qu’on fait.",
+ "astuce": "Mets un ou une devant : si cela marche, c’est un nom.",
+ "paliers": [
+  {
+   "description": "Nom ou verbe",
+   "generateur": "tri",
+   "questions": [
+    "nom:chat,maison,vélo,arbre;verbe:manger,courir,dormir,chanter",
+    "nom:livre,poule,jardin,lune;verbe:sauter,lire,boire,parler",
+    "nom:sapin,robe,chien,école;verbe:jouer,écrire,nager,rire",
+    "nom:train,pomme,lapin,table;verbe:tomber,grandir,partir,laver",
+    "nom:bateau,fleur,nez,lit;verbe:dessiner,venir,crier,finir"
+   ]
+  },
+  {
+   "description": "Nom, verbe ou déterminant",
+   "generateur": "tri",
+   "questions": [
+    "nom:vélo,sac,lune;verbe:courir,dire,voir;déterminant:le,un,des",
+    "nom:chien,bol,main;verbe:lire,rêver,partir;déterminant:la,une,les",
+    "nom:roi,jupe,pain;verbe:danser,ouvrir,tenir;déterminant:mon,ces,une",
+    "nom:mur,oiseau,clé;verbe:prendre,aimer,monter;déterminant:ma,cette,des",
+    "nom:ami,forêt,bus;verbe:parler,sauter,mettre;déterminant:un,ses,les"
+   ]
+  },
+  {
+   "description": "Mots dans une phrase",
+   "generateur": "tri",
+   "questions": [
+    "Le lapin saute.>déterminant:Le;nom:lapin;verbe:saute",
+    "Une poule picore.>déterminant:Une;nom:poule;verbe:picore",
+    "Mon frère dort.>déterminant:Mon;nom:frère;verbe:dort",
+    "Les oiseaux chantent.>déterminant:Les;nom:oiseaux;verbe:chantent",
+    "Ce chien aboie.>déterminant:Ce;nom:chien;verbe:aboie",
+    "La fille lit un livre.>déterminant:La,un;nom:fille,livre;verbe:lit",
+    "Des enfants jouent.>déterminant:Des;nom:enfants;verbe:jouent",
+    "Ta sœur mange une poire.>déterminant:Ta,une;nom:sœur,poire;verbe:mange"
+   ]
+  }
+ ]
+}

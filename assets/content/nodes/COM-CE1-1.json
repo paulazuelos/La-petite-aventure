@@ -1,0 +1,55 @@
+{
+ "code": "COM-CE1-1",
+ "archipel": "Lecture",
+ "branche": "Comprendre",
+ "classe": "CE1",
+ "rang": 6,
+ "notion": "Trouver qui, où et quand dans un texte",
+ "jeu": "L’enquête du jour",
+ "interaction": "Texte",
+ "consigne": "Touche dans le texte les mots qui répondent.",
+ "regle": "Qui dit la personne, où dit le lieu, quand dit le moment.",
+ "astuce": "Surligne le nom des personnes et des lieux pendant ta lecture.",
+ "paliers": [
+  {
+   "description": "Une seule information à trouver",
+   "generateur": "texte",
+   "questions": [
+    "Le hérisson a mangé. Maintenant, il dort {sous les feuilles}.|Où dort le hérisson ?",
+    "Ce soir, Léa mange {une soupe de légumes} avec son frère.|Que mange Léa ?",
+    "Le facteur a laissé {un gros paquet} devant la porte.|Qu’a laissé le facteur ?",
+    "{Papi} répare le vélo de Tom dans le garage.|Qui répare le vélo ?",
+    "La petite chouette se cache {dans le grenier} de la ferme.|Où se cache la chouette ?",
+    "Dans son sac, Hugo a trouvé {une vieille clé}.|Qu’a trouvé Hugo ?",
+    "Le bateau de Lola navigue {sur le lac}.|Où navigue le bateau ?",
+    "À la fête, {les pompiers} ont montré leur camion.|Qui a montré un camion ?"
+   ]
+  },
+  {
+   "description": "Qui, où et quand",
+   "generateur": "texte",
+   "questions": [
+    "{Dimanche matin}, Lola part à la montagne avec sa tante.|Quand part Lola ?",
+    "Dimanche matin, Lola part {à la montagne} avec sa tante.|Où part Lola ?",
+    "Hier soir, {un renard} est entré dans le poulailler.|Qui est entré ?",
+    "{Hier soir}, un renard est entré dans le poulailler.|Quand est-il entré ?",
+    "{Après la pluie}, les escargots sortent dans le jardin.|Quand sortent les escargots ?",
+    "Après la pluie, les escargots sortent {dans le jardin}.|Où sortent-ils ?",
+    "{Chaque été}, mes cousins dorment sous la tente.|Quand dorment-ils sous la tente ?",
+    "Chaque été, {mes cousins} dorment sous la tente.|Qui dort sous la tente ?"
+   ]
+  },
+  {
+   "description": "Informations réparties dans tout le texte",
+   "generateur": "texte",
+   "questions": [
+    "La porte était fermée. Tout le monde attendait dehors, sous la pluie. Enfin, {le gardien} est arrivé avec la clé. Il a ouvert et nous sommes entrés.|Qui a ouvert la porte ?",
+    "Zoé cherche son chat. Il n’est ni sous le lit, ni dans l’armoire. Elle entend un bruit. Le chat dort {dans le panier à linge} !|Où est le chat ?",
+    "Le roi avait perdu sa couronne. La reine l’a cherchée tout le jour. C’est {une pie} qui l’avait volée, car elle aime ce qui brille.|Qui a volé la couronne ?",
+    "Tom a planté des radis au printemps. Il les a arrosés chaque soir. {En juin}, il a pu les manger avec du beurre.|Quand Tom a-t-il mangé ses radis ?",
+    "Le bus est tombé en panne. Le chauffeur a appelé à l’aide. En attendant, les élèves ont chanté {des chansons de marins}.|Qu’ont chanté les élèves ?",
+    "Mamie n’aime pas la mer. Elle préfère la forêt. Pourtant, cette année, elle est partie {sur une île} avec ses amies.|Où est partie Mamie ?"
+   ]
+  }
+ ]
+}

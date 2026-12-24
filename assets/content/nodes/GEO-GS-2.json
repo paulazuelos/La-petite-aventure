@@ -1,0 +1,36 @@
+{
+ "code": "GEO-GS-2",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "GS",
+ "rang": 5,
+ "notion": "Reproduire un assemblage de 8 formes",
+ "jeu": "Le puzzle de formes",
+ "interaction": "Glisser",
+ "consigne": "Refais le même assemblage.",
+ "regle": "Les formes se touchent sans se chevaucher.",
+ "astuce": "Repère d’abord les coins du modèle.",
+ "paliers": [
+  {
+   "description": "4 formes",
+   "generateur": "puzzle",
+   "reglages": {
+    "pieces": 4
+   }
+  },
+  {
+   "description": "6 formes",
+   "generateur": "puzzle",
+   "reglages": {
+    "pieces": 6
+   }
+  },
+  {
+   "description": "8 formes, dont certaines à tourner",
+   "generateur": "puzzle",
+   "reglages": {
+    "pieces": 8
+   }
+  }
+ ]
+}

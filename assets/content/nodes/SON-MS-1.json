@@ -1,0 +1,36 @@
+{
+ "code": "SON-MS-1",
+ "archipel": "Lecture",
+ "branche": "Sons",
+ "classe": "MS",
+ "rang": 3,
+ "notion": "Compter les syllabes d’un mot",
+ "jeu": "Frappe les syllabes",
+ "interaction": "Rythmer",
+ "consigne": "Combien de syllabes ? Frappe-les.",
+ "regle": "On frappe une fois pour chaque syllabe. É-lé-phant : trois syllabes.",
+ "astuce": "Pose ta main sous ton menton : il descend à chaque syllabe.",
+ "paliers": [
+  {
+   "description": "Mots de 1 ou 2 syllabes",
+   "generateur": "syllabes",
+   "reglages": {
+    "max": 2
+   }
+  },
+  {
+   "description": "Jusqu’à 3 syllabes",
+   "generateur": "syllabes",
+   "reglages": {
+    "max": 3
+   }
+  },
+  {
+   "description": "Jusqu’à 4 syllabes",
+   "generateur": "syllabes",
+   "reglages": {
+    "max": 4
+   }
+  }
+ ]
+}

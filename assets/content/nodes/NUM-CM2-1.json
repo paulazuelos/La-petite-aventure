@@ -1,0 +1,42 @@
+{
+ "code": "NUM-CM2-1",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CM2",
+ "rang": 26,
+ "notion": "Lire et écrire les nombres jusqu’à 999 999 999",
+ "jeu": "Écrire les grands nombres",
+ "interaction": "Relier",
+ "consigne": "Relie le nombre à son écriture.",
+ "regle": "Trois classes : les millions, les mille, puis les unités.",
+ "astuce": "Lis chaque classe comme un petit nombre, puis dis son nom.",
+ "paliers": [
+  {
+   "description": "Jusqu’à 9 999 999",
+   "generateur": "nombres-lettres",
+   "reglages": {
+    "min": 1000000,
+    "max": 9999999,
+    "zeros": true
+   }
+  },
+  {
+   "description": "Jusqu’à 999 999 999",
+   "generateur": "nombres-lettres",
+   "reglages": {
+    "min": 10000000,
+    "max": 999999999,
+    "zeros": true
+   }
+  },
+  {
+   "description": "Nombres avec des zéros à l’intérieur",
+   "generateur": "nombres-lettres",
+   "reglages": {
+    "min": 100000000,
+    "max": 999999999,
+    "zeros": true
+   }
+  }
+ ]
+}

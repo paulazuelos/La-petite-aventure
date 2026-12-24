@@ -1,0 +1,114 @@
+{
+ "code": "DEC-CE1-2",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "CE1",
+ "rang": 9,
+ "notion": "Lire avec fluidité, repère de 70 mots par minute",
+ "jeu": "La course du lecteur",
+ "interaction": "Texte",
+ "consigne": "Lis le texte, puis réponds à la question.",
+ "regle": "Bien lire, c’est lire sans s’arrêter à chaque mot, et comprendre.",
+ "astuce": "Lis par petits groupes de mots, pas mot par mot.",
+ "paliers": [
+  {
+   "description": "Texte de 40 mots, 1 question",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Ce matin, Zoé cherche partout. Elle a perdu la clé de la maison. Elle regarde sous le tapis, dans ses poches et dans son sac. Son frère Hugo rit. La clé pend autour du cou de Zoé !",
+     "questions": [
+      "Qui a perdu la clé ?|Zoé|Hugo|la maîtresse"
+     ]
+    },
+    {
+     "texte": "Dans le jardin de Papi vit un hérisson. Le jour, il dort sous un tas de feuilles. La nuit, il mange les limaces. Papi est ravi : ses salades ne sont plus grignotées.",
+     "questions": [
+      "Que mange le hérisson ?|des limaces|des salades|des pommes"
+     ]
+    },
+    {
+     "texte": "Tom et Léo construisent une cabane dans le grand chêne. Tom monte les planches avec une corde. Léo plante les clous. À quatre heures, leur mère leur apporte des crêpes dans la cabane.",
+     "questions": [
+      "Qui plante les clous ?|Léo|Tom|leur mère"
+     ]
+    },
+    {
+     "texte": "Une goutte de pluie tombe sur le nez de Lina. Puis une autre. Bientôt, il pleut très fort. Lina court se cacher sous le toit de l’école. Elle regarde les flaques grandir en attendant sa tante.",
+     "questions": [
+      "Où Lina se cache-t-elle ?|sous le toit de l’école|sous un arbre|dans un bus"
+     ]
+    },
+    {
+     "texte": "Le vieux phare ne brillait plus. Un soir de tempête, Marin, le fils du pêcheur, monta les cent marches. Il ralluma la lampe. Au loin, le bateau de son père vira et rentra au port.",
+     "questions": [
+      "Qui ralluma la lampe ?|Marin|son père|un pêcheur voisin"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 55 mots, 2 questions",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "La classe de Mia élève des escargots dans une grande boîte. Chaque lundi, deux élèves changent la salade et mouillent la terre. Vendredi, surprise : il y a de petites boules blanches dans un coin. « Ce sont des œufs ! » dit le maître. Dans trois semaines, des bébés escargots sortiront. Mia veut déjà leur trouver des noms.",
+     "questions": [
+      "Que trouve-t-on vendredi ?|des œufs|des cailloux|de la salade",
+      "Quand les bébés sortiront-ils ?|dans trois semaines|lundi|demain"
+     ]
+    },
+    {
+     "texte": "Mon voisin, monsieur Paulin, fabrique des cerfs-volants. Il coupe le tissu, coud les bords et attache une longue queue. Hier, il m’en a donné un en forme de dragon. Je suis allé sur la colline. Le vent était si fort que le dragon a tiré la ficelle. J’ai dû appeler mon père pour le tenir avec moi.",
+     "questions": [
+      "Que fabrique monsieur Paulin ?|des cerfs-volants|des robes|des ballons",
+      "Quelle forme a le cadeau ?|un dragon|un oiseau|un poisson"
+     ]
+    },
+    {
+     "texte": "Lucie a peur des araignées. Un matin, elle en trouve une dans la baignoire. Elle veut crier. Mais l’araignée glisse, glisse, et ne peut pas remonter. Lucie a pitié d’elle. Elle prend un verre et une feuille de papier. Tout doucement, elle porte la petite bête dehors, sur le mur du jardin.",
+     "questions": [
+      "Où est l’araignée au début ?|dans la baignoire|sur le mur|dans un verre",
+      "Que fait Lucie ?|elle la porte dehors|elle l’écrase|elle s’enfuit"
+     ]
+    }
+   ]
+  },
+  {
+   "description": "Texte de 70 mots, 2 questions",
+   "generateur": "texte-choix",
+   "reglages": {
+    "suivi": true
+   },
+   "questions": [
+    {
+     "texte": "Au village, la fontaine ne coule plus. Les habitants sont inquiets. Le maire regarde dans le tuyau : rien. Le plombier tape dessus : rien. Alors la petite Rose met son oreille contre la pierre. « J’entends un coâ », dit-elle. On démonte le tuyau. Une énorme grenouille verte en sort et saute dans le bassin. L’eau jaillit aussitôt. Depuis, la fontaine porte un nouveau nom : la fontaine de la Grenouille. Rose en est très fière.",
+     "questions": [
+      "Pourquoi la fontaine ne coulait-elle plus ?|une grenouille la bouchait|il faisait trop chaud|le maire l’avait fermée",
+      "Qui a trouvé la solution ?|Rose|le plombier|le maire"
+     ]
+    },
+    {
+     "texte": "Autrefois, il n’y avait pas de réfrigérateur. L’hiver, des hommes sciaient la glace des lacs en gros blocs. Ils les portaient sur des traîneaux jusqu’à une maison sans fenêtres, à moitié sous la terre : la glacière. Ils couvraient les blocs de paille. Ainsi, la glace tenait jusqu’à l’été ! On s’en servait pour garder le poisson et pour faire des sorbets.",
+     "questions": [
+      "Où prenait-on la glace ?|dans les lacs|à la mer|dans une usine",
+      "De quoi couvrait-on les blocs ?|de paille|de neige|de terre"
+     ]
+    },
+    {
+     "texte": "Samir participe à sa première course. Au départ, il part trop vite. Bientôt, il est essoufflé et tout le monde le double. Il a envie de s’arrêter. Au bord de la route, sa grand-mère agite un foulard jaune. Samir respire, ralentit et trouve son rythme. À l’arrivée, il est quinzième sur trente. Il n’a pas de médaille, mais il a le plus grand sourire.",
+     "questions": [
+      "Pourquoi Samir est-il essoufflé ?|il est parti trop vite|il est malade|il a trop mangé",
+      "À quelle place arrive-t-il ?|quinzième|premier|trentième"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "code": "MTF-CP-1",
+ "archipel": "Nombres",
+ "branche": "Motifs et suites",
+ "classe": "CP",
+ "rang": 4,
+ "notion": "Continuer une suite de nombres",
+ "jeu": "Suites logiques",
+ "interaction": "Pavé",
+ "consigne": "Quel nombre vient après ?",
+ "regle": "Dans une suite, on ajoute ou on enlève toujours la même chose.",
+ "astuce": "Calcule l’écart entre deux nombres voisins.",
+ "paliers": [
+  {
+   "description": "De 1 en 1 ou de 2 en 2",
+   "generateur": "probleme",
+   "questions": [
+    "{a}, {a+1}, {a+2}, _|a+3|a:5-90",
+    "{a}, {a+2}, {a+4}, _|a+6|a:2-80"
+   ]
+  },
+  {
+   "description": "De 10 en 10",
+   "generateur": "probleme",
+   "questions": [
+    "{a}, {a+10}, {a+20}, _|a+30|a:3-65"
+   ]
+  },
+  {
+   "description": "En reculant, ou de 5 en 5",
+   "generateur": "probleme",
+   "questions": [
+    "{5*a}, {5*a-5}, {5*a-10}, _|5*a-15|a:4-19",
+    "{5*a}, {5*a+5}, _, {5*a+15}|5*a+10|a:1-16",
+    "{a}, _, {a-2}, {a-3}|a-1|a:8-80",
+    "{a}, _, {a-4}, {a-6}|a-2|a:8-60"
+   ]
+  }
+ ]
+}

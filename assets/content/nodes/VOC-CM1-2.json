@@ -1,0 +1,67 @@
+{
+ "code": "VOC-CM1-2",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CM1",
+ "rang": 20,
+ "notion": "Synonymes, contraires et mots à plusieurs sens",
+ "jeu": "Pris au mot",
+ "interaction": "Choisir",
+ "consigne": "Trouve le mot demandé.",
+ "regle": "Un mot peut avoir plusieurs sens : une feuille d’arbre, une feuille de papier.",
+ "astuce": "Remplace le mot par un autre dans la phrase.",
+ "paliers": [
+  {
+   "description": "Synonymes",
+   "generateur": "choix",
+   "questions": [
+    "synonyme de rapide|véloce|lent|fort",
+    "synonyme de content|satisfait|triste|calme",
+    "synonyme de drôle|comique|sérieux|bruyant",
+    "synonyme de courageux|brave|peureux|rusé",
+    "synonyme de casser|briser|réparer|coller",
+    "synonyme de énorme|gigantesque|minuscule|lourd",
+    "synonyme de fatigué|épuisé|reposé|malade",
+    "synonyme de commencer|débuter|finir|arrêter",
+    "synonyme de vieux|âgé|neuf|sage",
+    "synonyme de peur|frayeur|courage|colère",
+    "synonyme de habiter|demeurer|partir|visiter"
+   ]
+  },
+  {
+   "description": "Contraires",
+   "generateur": "choix",
+   "questions": [
+    "contraire de généreux|avare|riche|gentil",
+    "contraire de ancien|récent|vieux|usé",
+    "contraire de fragile|solide|léger|cassé",
+    "contraire de avancer|reculer|courir|tourner",
+    "contraire de bruyant|silencieux|sonore|joyeux",
+    "contraire de permettre|interdire|autoriser|demander",
+    "contraire de clair|obscur|lumineux|propre",
+    "contraire de victoire|défaite|succès|match",
+    "contraire de modeste|vaniteux|humble|timide",
+    "contraire de humide|sec|mouillé|froid",
+    "contraire de allumer|éteindre|éclairer|brûler",
+    "contraire de augmenter|diminuer|grandir|ajouter"
+   ]
+  },
+  {
+   "description": "Un mot et ses différents sens",
+   "generateur": "choix",
+   "questions": [
+    "« Il recoud un bouton. »|sur une chemise|sur une plante|sur la peau",
+    "« Le rosier est en boutons. »|sur une plante|sur une chemise|sur la peau",
+    "« Elle a un bouton sur le nez. »|sur la peau|sur une chemise|sur une plante",
+    "« La note est salée. »|le prix à payer|un son|un résultat scolaire",
+    "« Il joue une fausse note. »|un son|le prix à payer|un résultat scolaire",
+    "« J’ai eu une bonne note en maths. »|un résultat scolaire|un son|le prix à payer",
+    "« Le bureau est fermé. »|un lieu de travail|un meuble|un logiciel",
+    "« Il range son bureau en bois. »|un meuble|un lieu de travail|un logiciel",
+    "« La racine du mot »|la partie commune|sous la terre|dans la dent",
+    "« La racine boit l’eau. »|sous la terre|la partie commune|dans la dent",
+    "« Le bras du fleuve »|une partie d’un cours d’eau|une partie du corps|un levier"
+   ]
+  }
+ ]
+}

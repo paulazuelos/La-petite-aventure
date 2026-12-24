@@ -1,0 +1,65 @@
+{
+ "code": "VOC-CE2-2",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CE2",
+ "rang": 16,
+ "notion": "Distinguer sens propre et sens figuré",
+ "jeu": "Pris au mot",
+ "interaction": "Choisir",
+ "consigne": "Que veut dire l’expression ?",
+ "regle": "Au sens propre, il pleut des gouttes. Au sens figuré, il pleut des cordes.",
+ "astuce": "Imagine la scène pour de vrai : si elle est drôle, c’est du sens figuré.",
+ "paliers": [
+  {
+   "description": "Expression illustrée",
+   "generateur": "choix",
+   "questions": [
+    "Il pleut des cordes.|il pleut beaucoup|des cordes tombent",
+    "Avoir un chat dans la gorge|être enroué|avaler un chat",
+    "Donner sa langue au chat|renoncer à deviner|se couper la langue",
+    "Avoir une faim de loup|avoir très faim|manger un loup",
+    "Être dans la lune|être distrait|voyager dans l’espace",
+    "Coûter les yeux de la tête|être très cher|perdre la vue",
+    "Poser un lapin|ne pas venir au rendez-vous|asseoir un lapin",
+    "Tomber dans les pommes|s’évanouir|tomber d’un pommier",
+    "Avoir le cœur sur la main|être généreux|être blessé",
+    "Marcher sur des œufs|être très prudent|casser des œufs"
+   ]
+  },
+  {
+   "description": "Expression dans une phrase",
+   "generateur": "choix",
+   "questions": [
+    "Léa a la tête dans les nuages.|elle est distraite|elle vole",
+    "Tom a un poil dans la main.|il est paresseux|il doit s’épiler",
+    "Mamie a la main verte.|elle sait jardiner|elle s’est tachée",
+    "Ce matin, il s’est levé du pied gauche.|il est de mauvaise humeur|il boite",
+    "Papa a mis les pieds dans le plat.|il a parlé sans tact|il a sali la table",
+    "Les jumeaux se ressemblent comme deux gouttes d’eau.|ils sont pareils|ils sont mouillés",
+    "Zoé a pris ses jambes à son cou.|elle s’est enfuie|elle est souple",
+    "Hugo en a fait tout un plat.|il a exagéré|il a cuisiné",
+    "Il a jeté l’éponge.|il a abandonné|il a fait la vaisselle",
+    "Elle a mangé sur le pouce.|elle a mangé vite|elle s’est mordue"
+   ]
+  },
+  {
+   "description": "Un mot, deux sens à distinguer",
+   "generateur": "choix",
+   "questions": [
+    "J’écris sur une feuille.|du papier|la feuille d’un arbre",
+    "En automne, la feuille jaunit.|la feuille d’un arbre|du papier",
+    "Il mange une glace.|un dessert froid|un miroir",
+    "Elle se regarde dans la glace.|un miroir|un dessert froid",
+    "L’avocat est mûr.|un fruit|un métier",
+    "L’avocat défend son client.|un métier|un fruit",
+    "La souris clique.|d’un ordinateur|un animal",
+    "La souris grignote.|un animal|d’un ordinateur",
+    "Il joue une pièce.|du théâtre|de la monnaie",
+    "Il range sa pièce de 2 euros.|de la monnaie|du théâtre",
+    "Le voleur a pris la fuite.|il s’est sauvé|il y a de l’eau",
+    "La fuite inonde la cuisine.|de l’eau qui coule|un voleur qui se sauve"
+   ]
+  }
+ ]
+}

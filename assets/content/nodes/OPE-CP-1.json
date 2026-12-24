@@ -1,0 +1,42 @@
+{
+ "code": "OPE-CP-1",
+ "archipel": "Calcul",
+ "branche": "Opérations posées",
+ "classe": "CP",
+ "rang": 1,
+ "notion": "Poser une addition",
+ "jeu": "L’atelier des colonnes",
+ "interaction": "Colonnes",
+ "consigne": "Pose et calcule l’addition.",
+ "regle": "On ajoute d’abord les unités, puis les dizaines.",
+ "astuce": "Aligne bien les chiffres. Dix unités font une dizaine à mettre en retenue.",
+ "paliers": [
+  {
+   "description": "Deux nombres, sans retenue",
+   "generateur": "addition-posee",
+   "reglages": {
+    "min": 11,
+    "max": 88,
+    "retenue": "non"
+   }
+  },
+  {
+   "description": "Avec une retenue",
+   "generateur": "addition-posee",
+   "reglages": {
+    "min": 15,
+    "max": 79,
+    "retenue": "oui"
+   }
+  },
+  {
+   "description": "Trois nombres",
+   "generateur": "addition-posee",
+   "reglages": {
+    "min": 11,
+    "max": 40,
+    "nombres": 3
+   }
+  }
+ ]
+}

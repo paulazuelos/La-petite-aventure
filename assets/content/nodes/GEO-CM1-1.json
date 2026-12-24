@@ -1,0 +1,34 @@
+{
+ "code": "GEO-CM1-1",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CM1",
+ "rang": 15,
+ "notion": "Reconnaître perpendiculaires et parallèles",
+ "jeu": "Croise ou longe ?",
+ "interaction": "Choisir",
+ "consigne": "Ces droites sont-elles parallèles ou perpendiculaires ?",
+ "regle": "Deux droites perpendiculaires forment un angle droit, deux parallèles ne se croisent jamais.",
+ "astuce": "Prolonge les droites dans ta tête.",
+ "paliers": [
+  {
+   "description": "Droites tracées droites",
+   "generateur": "droites"
+  },
+  {
+   "description": "Droites penchées",
+   "generateur": "droites",
+   "reglages": {
+    "penche": true
+   }
+  },
+  {
+   "description": "Droites qui se coupent hors du dessin",
+   "generateur": "droites",
+   "reglages": {
+    "penche": true,
+    "hors_dessin": true
+   }
+  }
+ ]
+}

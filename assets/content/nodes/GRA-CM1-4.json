@@ -1,0 +1,63 @@
+{
+ "code": "GRA-CM1-4",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CM1",
+ "rang": 14,
+ "notion": "Remplacer un groupe par un pronom sujet ou complément",
+ "jeu": "Remplace le groupe",
+ "interaction": "Choisir",
+ "consigne": "Remplace le groupe par un pronom.",
+ "regle": "Le pronom remplace un groupe : je vois Léa, je la vois. Je parle à Léa, je lui parle.",
+ "astuce": "S’il y a à devant la personne, pense à lui ou leur.",
+ "paliers": [
+  {
+   "description": "Pronom sujet",
+   "generateur": "choix",
+   "questions": [
+    "*Les filles* jouent.|Elles|Ils|Il",
+    "*Le chien* aboie.|Il|Elle|Ils",
+    "*Ma tante* arrive.|Elle|Il|Elles",
+    "*Tom et Léo* courent.|Ils|Elles|Nous",
+    "*Mia et moi* chantons.|Nous|Elles|Vous",
+    "*Tes amis et toi* venez.|Vous|Ils|Nous",
+    "*La pluie et le vent* cessent.|Ils|Elles|Il",
+    "*Les portes* claquent.|Elles|Ils|Elle",
+    "*Mon frère* dessine.|Il|Elle|Ils",
+    "*Les roses et les tulipes* fanent.|Elles|Ils|Elle"
+   ]
+  },
+  {
+   "description": "le, la, les",
+   "generateur": "choix",
+   "questions": [
+    "Je vois *le train*. Je _ vois.|le|la|lui",
+    "Tu manges *la pomme*. Tu _ manges.|la|le|les",
+    "Il lave *ses mains*. Il _ lave.|les|la|leur",
+    "Nous fermons *la porte*. Nous _ fermons.|la|le|lui",
+    "Elle lit *ces livres*. Elle _ lit.|les|le|leur",
+    "Vous cherchez *le chat*. Vous _ cherchez.|le|la|les",
+    "Papa répare *les vélos*. Papa _ répare.|les|le|leur",
+    "Tu connais *ma cousine*. Tu _ connais.|la|lui|le",
+    "Ils prennent *le bus*. Ils _ prennent.|le|les|lui",
+    "Je range *mes affaires*. Je _ range.|les|la|leur"
+   ]
+  },
+  {
+   "description": "lui, leur",
+   "generateur": "choix",
+   "questions": [
+    "Je parle *à mes amis*. Je _ parle.|leur|lui|les",
+    "Tu écris *à Mamie*. Tu _ écris.|lui|la|leur",
+    "Il répond *au maître*. Il _ répond.|lui|le|leur",
+    "Nous donnons du pain *aux canards*. Nous _ donnons du pain.|leur|les|lui",
+    "Elle téléphone *à sa sœur*. Elle _ téléphone.|lui|la|leur",
+    "Vous souriez *aux passants*. Vous _ souriez.|leur|les|lui",
+    "Mia prête un livre *à Tom*. Mia _ prête un livre.|lui|le|leur",
+    "Je raconte tout *à mes parents*. Je _ raconte tout.|leur|les|lui",
+    "Il ressemble *à son père*. Il _ ressemble.|lui|le|leur",
+    "On obéit *aux règles*. On _ obéit.|leur|les|lui"
+   ]
+  }
+ ]
+}

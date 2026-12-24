@@ -1,0 +1,48 @@
+{
+ "code": "PRB-CM2-1",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "CM2",
+ "rang": 14,
+ "notion": "Problèmes complexes en plusieurs étapes",
+ "jeu": "Problèmes",
+ "interaction": "Pavé",
+ "consigne": "Lis le problème, puis réponds.",
+ "regle": "Un problème long se découpe en petites questions.",
+ "astuce": "Pars de la question finale et remonte : de quoi ai-je besoin ?",
+ "paliers": [
+  {
+   "description": "Trois étapes",
+   "generateur": "probleme",
+   "questions": [
+    "{a} cartons de 24 livres. {24*a-5*b} livres sont abîmés, le reste est partagé entre 5 écoles. Combien par école ?|b|a:8-14,b:30-50|livres|24*a-5*b-5&60-24*a+5*b",
+    "{a} adultes à 12 € et {b} enfants à 7 € ont une remise de 10 €. Combien paient-ils ?|12*a+7*b-10|a:2-5,b:2-6|€",
+    "Un avion de {a} rangées de 6 sièges a {b} sièges vides. {c} passagers descendent. Combien restent ?|6*a-b-c|a:20-30,b:10-30,c:20-60|passagers",
+    "Un maraîcher a {a} cagettes de 15 kg. Il vend {b} kg le matin et {c} kg l’après-midi. Combien reste-t-il ?|15*a-b-c|a:10-20,b:35-75,c:20-60|kg"
+   ]
+  },
+  {
+   "description": "Trois étapes, avec des mesures",
+   "generateur": "probleme",
+   "reglages": {
+    "decimal": true
+   },
+   "questions": [
+    "3 tours de {a} km et {b} m. Combien de mètres en tout ?|3000*a+b|a:11-19*0.1,b:100-800|m",
+    "On verse {a} bouteilles de 1,5 L et {b} L d’eau. Combien de litres ?|1.5*a+b|a:2-8,b:2-6|L",
+    "Un colis de {a} kg contient 4 livres de {100*b} g. Combien pèse le reste, en grammes ?|1000*a-400*b|a:3-6,b:2-7|g",
+    "{a} rubans de 75 cm. Quelle longueur en mètres ?|0.75*a|a:4-20|m"
+   ]
+  },
+  {
+   "description": "Quatre étapes, avec des données à trier",
+   "generateur": "probleme",
+   "questions": [
+    "Entrée : adulte {a} €, enfant {b} €, chien gratuit, parking {c} €. 2 adultes et 3 enfants viennent en voiture. Combien paient-ils ?|2*a+3*b+c|a:9-15,b:5-8,c:3-6|€",
+    "Le train part à 9 h, à 120 km/h. Le billet coûte {a} €, moitié prix pour un enfant. 2 adultes et 2 enfants : combien ?|3*a|a:10-30*2|€",
+    "Une classe de {a} élèves achète 3 lots de {b} cahiers à 8 € le lot, et {c} stylos à 2 €. Combien paie-t-elle ?|24+2*c|a:22-28,b:10-12,c:8-20|€",
+    "Un jardin de {a} m sur {b} m a 4 pommiers. La clôture coûte 5 € le mètre, le portail 60 €. Combien coûte le tout ?|10*(a+b)+60|a:12-25,b:8-15|€"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "code": "VOC-CP-2",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CP",
+ "rang": 8,
+ "notion": "Ranger des mots par ordre alphabétique",
+ "jeu": "Le train des mots",
+ "interaction": "Ordonner",
+ "consigne": "Range les mots dans l’ordre de l’alphabet.",
+ "regle": "On range les mots en regardant leur première lettre.",
+ "astuce": "Si la première lettre est la même, regarde la deuxième.",
+ "paliers": [
+  {
+   "description": "3 mots, premières lettres différentes",
+   "generateur": "ordre",
+   "reglages": {
+    "nombre": 3
+   },
+   "questions": [
+    "bol|lit|sac",
+    "ami|chat|vélo",
+    "dent|lune|robe",
+    "ballon|jupe|moto",
+    "carte|fleur|nez",
+    "école|mer|train",
+    "farine|jardin|tapis",
+    "gâteau|poule|zèbre",
+    "hibou|lampe|roi",
+    "image|nuage|soleil"
+   ]
+  },
+  {
+   "description": "5 mots, premières lettres différentes",
+   "generateur": "ordre",
+   "questions": [
+    "ami|dent|lune|papa|vélo",
+    "balle|carte|fil|mur|sac",
+    "abeille|gomme|jeu|nid|route",
+    "cage|dé|four|main|tasse",
+    "banc|école|hiver|livre|porte",
+    "âne|clé|gare|oiseau|ville",
+    "bateau|domino|île|kiwi|usine",
+    "chaise|feu|herbe|moulin|train"
+   ]
+  },
+  {
+   "description": "Même première lettre",
+   "generateur": "ordre",
+   "questions": [
+    "bal|bec|bol",
+    "car|cerise|clé",
+    "dame|dent|doigt",
+    "fable|fée|film",
+    "lac|lit|loup",
+    "main|mer|mur",
+    "page|peau|poire",
+    "rat|riz|roue",
+    "sac|sel|soupe",
+    "table|tête|tigre",
+    "vache|vélo|ville",
+    "gare|genou|gomme"
+   ]
+  }
+ ]
+}

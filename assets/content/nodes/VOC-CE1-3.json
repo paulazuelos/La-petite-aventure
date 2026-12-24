@@ -1,0 +1,96 @@
+{
+ "code": "VOC-CE1-3",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CE1",
+ "rang": 13,
+ "notion": "Distinguer langage familier, courant et soutenu",
+ "jeu": "Le bon ton",
+ "interaction": "Choisir",
+ "consigne": "Ce mot est-il familier, courant ou soutenu ?",
+ "regle": "Bagnole est familier, voiture est courant, automobile est soutenu.",
+ "astuce": "Demande-toi si tu le dirais à un copain ou dans une lettre.",
+ "paliers": [
+  {
+   "description": "Familier ou courant",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "familier",
+     "courant"
+    ]
+   },
+   "questions": [
+    "bagnole|familier|courant",
+    "voiture|courant|familier",
+    "boulot|familier|courant",
+    "travail|courant|familier",
+    "bouffer|familier|courant",
+    "manger|courant|familier",
+    "fringues|familier|courant",
+    "vêtements|courant|familier",
+    "pote|familier|courant",
+    "ami|courant|familier",
+    "rigoler|familier|courant",
+    "rire|courant|familier",
+    "se marrer|familier|courant",
+    "maison|courant|familier"
+   ]
+  },
+  {
+   "description": "Courant ou soutenu",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "courant",
+     "soutenu"
+    ]
+   },
+   "questions": [
+    "demeure|soutenu|courant",
+    "maison|courant|soutenu",
+    "ouvrage|soutenu|courant",
+    "livre|courant|soutenu",
+    "se vêtir|soutenu|courant",
+    "s’habiller|courant|soutenu",
+    "dérober|soutenu|courant",
+    "voler un objet|courant|soutenu",
+    "tristesse|courant|soutenu",
+    "affliction|soutenu|courant",
+    "se hâter|soutenu|courant",
+    "se dépêcher|courant|soutenu",
+    "un breuvage|soutenu|courant",
+    "une boisson|courant|soutenu"
+   ]
+  },
+  {
+   "description": "Les trois niveaux",
+   "generateur": "choix",
+   "reglages": {
+    "fixe": [
+     "familier",
+     "courant",
+     "soutenu"
+    ]
+   },
+   "questions": [
+    "bouquin|familier|courant|soutenu",
+    "livre|courant|familier|soutenu",
+    "ouvrage|soutenu|familier|courant",
+    "baraque|familier|courant|soutenu",
+    "demeure|soutenu|familier|courant",
+    "gosse|familier|courant|soutenu",
+    "enfant|courant|familier|soutenu",
+    "bosser|familier|courant|soutenu",
+    "travailler|courant|familier|soutenu",
+    "œuvrer|soutenu|familier|courant",
+    "flotte, pour dire eau|familier|courant|soutenu",
+    "eau|courant|familier|soutenu",
+    "onde, pour dire eau|soutenu|familier|courant",
+    "avoir la trouille|familier|courant|soutenu",
+    "avoir peur|courant|familier|soutenu",
+    "redouter|soutenu|familier|courant"
+   ]
+  }
+ ]
+}

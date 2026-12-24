@@ -1,0 +1,65 @@
+{
+ "code": "CON-CP-1",
+ "archipel": "Langue",
+ "branche": "Conjugaison",
+ "classe": "CP",
+ "rang": 1,
+ "notion": "Conjuguer être et avoir au présent",
+ "jeu": "La machine à conjuguer",
+ "interaction": "Choisir",
+ "consigne": "Choisis la bonne forme du verbe.",
+ "regle": "Le verbe change avec la personne : je suis, tu es, il est.",
+ "astuce": "Récite la suite depuis je jusqu’à la bonne personne.",
+ "paliers": [
+  {
+   "description": "je, tu, il ou elle",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "être",
+     "avoir"
+    ],
+    "temps": [
+     "present"
+    ],
+    "personnes": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "description": "nous, vous, ils ou elles",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "être",
+     "avoir"
+    ],
+    "temps": [
+     "present"
+    ],
+    "personnes": [
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "description": "Être et avoir mélangés",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "être",
+     "avoir"
+    ],
+    "temps": [
+     "present"
+    ],
+    "autre_verbe": true
+   }
+  }
+ ]
+}

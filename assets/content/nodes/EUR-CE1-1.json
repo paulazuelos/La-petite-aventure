@@ -1,0 +1,41 @@
+{
+ "code": "EUR-CE1-1",
+ "archipel": "Formes et mesures",
+ "branche": "Monnaie",
+ "classe": "CE1",
+ "rang": 2,
+ "notion": "Payer et rendre la monnaie avec des centimes",
+ "jeu": "Rendre la monnaie",
+ "interaction": "Pièces",
+ "consigne": "Paie, ou rends la monnaie.",
+ "regle": "100 centimes font 1 euro.",
+ "astuce": "Pour rendre la monnaie, avance du prix jusqu’à la somme donnée.",
+ "paliers": [
+  {
+   "description": "Payer avec des centimes",
+   "generateur": "payer",
+   "reglages": {
+    "pieces": [
+     10,
+     20,
+     50,
+     100,
+     200
+    ],
+    "min": 110,
+    "max": 590
+   }
+  },
+  {
+   "description": "Rendre en euros",
+   "generateur": "rendre"
+  },
+  {
+   "description": "Rendre avec des centimes",
+   "generateur": "rendre",
+   "reglages": {
+    "centimes": true
+   }
+  }
+ ]
+}

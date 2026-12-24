@@ -1,0 +1,33 @@
+{
+ "code": "LET-GS-1",
+ "archipel": "Lecture",
+ "branche": "Lettres",
+ "classe": "GS",
+ "rang": 4,
+ "notion": "Connaître l’alphabet dans l’ordre",
+ "jeu": "Le train des lettres",
+ "interaction": "Choisir",
+ "consigne": "Quelle lettre manque dans le train ?",
+ "regle": "Les lettres se rangent toujours dans le même ordre : c’est l’alphabet.",
+ "astuce": "Chante l’alphabet jusqu’à la lettre qui manque.",
+ "paliers": [
+  {
+   "description": "De A à F",
+   "generateur": "train-lettres",
+   "reglages": {
+    "jusqu_a": "F"
+   }
+  },
+  {
+   "description": "De A à J",
+   "generateur": "train-lettres",
+   "reglages": {
+    "jusqu_a": "J"
+   }
+  },
+  {
+   "description": "Tout l’alphabet",
+   "generateur": "train-lettres"
+  }
+ ]
+}

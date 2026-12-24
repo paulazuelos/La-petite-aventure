@@ -1,0 +1,33 @@
+{
+ "code": "DEC-CP-1",
+ "archipel": "Lecture",
+ "branche": "Décoder",
+ "classe": "CP",
+ "rang": 2,
+ "notion": "Lire des syllabes",
+ "jeu": "Lis la syllabe",
+ "interaction": "Choisir",
+ "consigne": "Touche la syllabe que tu entends.",
+ "regle": "La consonne se colle à la voyelle : m et a, ma.",
+ "astuce": "Glisse ton doigt sous les lettres, de gauche à droite.",
+ "paliers": [
+  {
+   "description": "Deux syllabes à comparer",
+   "generateur": "lire-syllabe"
+  },
+  {
+   "description": "Trois syllabes",
+   "generateur": "lire-syllabe",
+   "reglages": {
+    "mode": "inverse"
+   }
+  },
+  {
+   "description": "Syllabes qui se ressemblent, comme bra et bar",
+   "generateur": "lire-syllabe",
+   "reglages": {
+    "mode": "double"
+   }
+  }
+ ]
+}

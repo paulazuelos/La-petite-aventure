@@ -1,0 +1,52 @@
+{
+ "code": "VOC-PS-2",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "PS",
+ "rang": 2,
+ "notion": "Ranger des mots par catégorie",
+ "jeu": "Chacun son panier",
+ "interaction": "Glisser",
+ "consigne": "Range chaque chose dans son panier.",
+ "regle": "On range ensemble ce qui va ensemble : les fruits avec les fruits.",
+ "astuce": "Demande-toi à quoi sert l’objet, ou ce que c’est.",
+ "paliers": [
+  {
+   "description": "2 paniers très différents",
+   "generateur": "ranger-familles",
+   "reglages": {
+    "familles": [
+     "animaux",
+     "fruits",
+     "véhicules",
+     "vêtements"
+    ],
+    "boites": 2
+   }
+  },
+  {
+   "description": "2 paniers proches",
+   "generateur": "ranger-familles",
+   "reglages": {
+    "familles": [
+     "fruits",
+     "légumes"
+    ],
+    "boites": 2
+   }
+  },
+  {
+   "description": "3 paniers",
+   "generateur": "ranger-familles",
+   "reglages": {
+    "familles": [
+     "véhicules",
+     "vêtements",
+     "animaux",
+     "fruits"
+    ],
+    "boites": 3
+   }
+  }
+ ]
+}

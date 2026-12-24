@@ -1,0 +1,45 @@
+{
+ "code": "TEM-CE1-1",
+ "archipel": "Formes et mesures",
+ "branche": "Temps",
+ "classe": "CE1",
+ "rang": 2,
+ "notion": "Lire les demi-heures et les quarts d’heure",
+ "jeu": "Lire l’heure",
+ "interaction": "Horloge",
+ "consigne": "Quelle heure est-il ?",
+ "regle": "Et demie : la grande aiguille est sur 6. Et quart : elle est sur 3.",
+ "astuce": "À moins le quart, la petite aiguille est presque sur l’heure suivante.",
+ "paliers": [
+  {
+   "description": "Et demie",
+   "generateur": "lire-heure",
+   "reglages": {
+    "minutes": [
+     30
+    ]
+   }
+  },
+  {
+   "description": "Et quart",
+   "generateur": "lire-heure",
+   "reglages": {
+    "minutes": [
+     15
+    ]
+   }
+  },
+  {
+   "description": "Moins le quart, puis mélange",
+   "generateur": "lire-heure",
+   "reglages": {
+    "minutes": [
+     45,
+     45,
+     30,
+     15
+    ]
+   }
+  }
+ ]
+}

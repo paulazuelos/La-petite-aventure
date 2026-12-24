@@ -1,0 +1,55 @@
+{
+ "code": "PRB-CM1-2",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "CM1",
+ "rang": 13,
+ "notion": "Reconnaître une situation de proportionnalité",
+ "jeu": "La recette",
+ "interaction": "Pavé",
+ "consigne": "Trouve la bonne quantité.",
+ "regle": "Si 3 pommes coûtent 2 €, 6 pommes coûtent 4 € : deux fois plus, deux fois plus.",
+ "astuce": "Cherche par combien on multiplie la quantité.",
+ "paliers": [
+  {
+   "description": "Doubler ou tripler",
+   "generateur": "probleme",
+   "questions": [
+    "Recette pour 4 : {10*a} g de farine. Combien pour 8 ?|20*a|a:12-40|g",
+    "Recette pour 2 : {a} œufs. Combien pour 6 ?|3*a|a:2-5|œufs",
+    "{a} tickets coûtent {b} €. Combien coûtent {2*a} tickets ?|2*b|a:3-6,b:7-25|€",
+    "Recette pour 5 : {a} pommes. Combien pour 15 ?|3*a|a:3-9|pommes",
+    "{a} L de peinture couvrent {5*b} m². Combien couvrent {3*a} L ?|15*b|a:2-5,b:3-9|m²"
+   ]
+  },
+  {
+   "description": "Passer par la valeur d’un seul",
+   "generateur": "probleme",
+   "questions": [
+    "{a} stylos coûtent {a*b} €. Combien coûtent {c} stylos ?|b*c|a:3-5,b:2-4,c:6-9|€",
+    "{a} cahiers pèsent {100*a*b} g. Combien pèsent {c} cahiers ?|100*b*c|a:3-5,b:1-3,c:6-9|g",
+    "En {a} heures, on parcourt {a*b} km. Combien en {c} heures ?|b*c|a:2-4,b:5-20,c:5-7|km",
+    "{a} kg de cerises coûtent {a*b} €. Combien coûtent {c} kg ?|b*c|a:2-4,b:5-9,c:5-7|€",
+    "{a} paquets contiennent {a*b} gâteaux. Combien dans {c} paquets ?|b*c|a:2-4,b:6-12,c:5-9|gâteaux"
+   ]
+  },
+  {
+   "description": "Reconnaître une situation non proportionnelle",
+   "generateur": "choix",
+   "questions": [
+    "À 5 ans, il mesure 1 m. Combien mesurera-t-il à 10 ans ?|on ne peut pas savoir|2 m|1 m 50",
+    "2 pains coûtent 2 €. Combien coûtent 6 pains ?|6 €|4 €|on ne peut pas savoir",
+    "Un bébé pèse 4 kg à 1 mois. Combien pèsera-t-il à 3 mois ?|on ne peut pas savoir|12 kg|8 kg",
+    "3 tickets coûtent 9 €. Combien coûtent 5 tickets ?|15 €|11 €|on ne peut pas savoir",
+    "Tom a 4 dents tombées à 7 ans. Combien à 14 ans ?|on ne peut pas savoir|8|11",
+    "Une pizza cuit en 12 minutes. Combien de temps pour 2 pizzas, dans le même four ensemble ?|12 minutes|24 minutes|6 minutes",
+    "4 stylos coûtent 6 €. Combien coûtent 8 stylos ?|12 €|10 €|on ne peut pas savoir",
+    "Lina lit 10 pages en 20 minutes, toujours à la même vitesse. Combien en 40 minutes ?|20 pages|30 pages|on ne peut pas savoir",
+    "Il pleut 2 jours cette semaine. Combien de jours de pluie en 4 semaines ?|on ne peut pas savoir|8 jours|6 jours",
+    "6 œufs coûtent 2 €. Combien coûtent 18 œufs ?|6 €|14 €|on ne peut pas savoir",
+    "Un coureur fait 100 m en 15 secondes. Combien de temps pour 10 km ?|on ne peut pas savoir|25 minutes exactement|150 secondes",
+    "5 cahiers pèsent 500 g. Combien pèsent 3 cahiers ?|300 g|498 g|on ne peut pas savoir"
+   ]
+  }
+ ]
+}

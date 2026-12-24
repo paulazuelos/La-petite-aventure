@@ -1,0 +1,62 @@
+{
+ "code": "VOC-CE1-1",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CE1",
+ "rang": 11,
+ "notion": "Former des mots avec préfixes et suffixes",
+ "jeu": "Le labo des mots",
+ "interaction": "Glisser",
+ "consigne": "Construis le mot demandé.",
+ "regle": "Un préfixe se met devant le mot, un suffixe derrière : re-faire, chant-eur.",
+ "astuce": "Trouve le mot simple caché à l’intérieur.",
+ "paliers": [
+  {
+   "description": "Préfixes re- et dé-",
+   "generateur": "pieces-de-mot",
+   "questions": [
+    "faire de nouveau|re+faire|dé,para",
+    "le contraire de boutonner|dé+boutonner|re,anti",
+    "lire de nouveau|re+lire|dé,multi",
+    "le contraire de coiffer|dé+coiffer|re,para",
+    "dire de nouveau|re+dire|dé,anti",
+    "le contraire de monter une tente|dé+monter|re,para",
+    "le contraire de coller|dé+coller|re,in",
+    "venir de nouveau|re+venir|dé,para",
+    "le contraire de plier|dé+plier|re,anti",
+    "partir de nouveau|re+partir|dé,multi"
+   ]
+  },
+  {
+   "description": "Suffixes -eur, -euse",
+   "generateur": "pieces-de-mot",
+   "questions": [
+    "celui qui danse|dans+eur|euse,ette",
+    "celle qui danse|dans+euse|eur,ier",
+    "celle qui chante|chant+euse|eur,ette",
+    "celui qui vend|vend+eur|euse,age",
+    "celui qui joue|jou+eur|euse,et",
+    "celle qui nage|nag+euse|eur,oire",
+    "celui qui court|cour+eur|euse,age",
+    "celle qui coiffe|coiff+euse|eur,ure",
+    "une petite maison|maison+nette|eur,euse",
+    "une petite fille|fill+ette|eur,euse"
+   ]
+  },
+  {
+   "description": "Préfixes para-, multi-, anti-",
+   "generateur": "pieces-de-mot",
+   "questions": [
+    "contre la pluie|para+pluie|multi,re",
+    "contre le soleil|para+sol|anti,dé",
+    "contre le vol|anti+vol|para,re",
+    "contre le brouillard|anti+brouillard|multi,re",
+    "de plusieurs couleurs|multi+colore|para,anti",
+    "contre la chute|para+chute|multi,dé",
+    "qui sert à plusieurs usages|multi+usage|anti,para",
+    "contre les taches|anti+tache|re,multi",
+    "contre la foudre|para+tonnerre|multi,anti"
+   ]
+  }
+ ]
+}

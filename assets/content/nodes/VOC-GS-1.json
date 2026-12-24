@@ -1,0 +1,59 @@
+{
+ "code": "VOC-GS-1",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "GS",
+ "rang": 5,
+ "notion": "Nommer les émotions",
+ "jeu": "Le miroir des émotions",
+ "interaction": "Choisir",
+ "consigne": "Quelle émotion vois-tu ?",
+ "regle": "Une émotion se voit sur le visage et s’entend dans la voix.",
+ "astuce": "Regarde les sourcils et la bouche.",
+ "paliers": [
+  {
+   "description": "Joie, tristesse, colère, peur",
+   "generateur": "choix",
+   "questions": [
+    "[visage:joie]|la joie|la tristesse|la peur",
+    "[visage:tristesse]|la tristesse|la joie|la peur",
+    "[visage:colere]|la colère|la joie|la tristesse",
+    "[visage:peur]|la peur|la joie|la colère",
+    "Elle rit très fort.|la joie|la peur|la colère",
+    "Il pleure tout seul.|la tristesse|la joie|la colère",
+    "Il tape du pied et crie.|la colère|la joie|la peur",
+    "Elle tremble dans le noir.|la peur|la joie|la tristesse"
+   ]
+  },
+  {
+   "description": "Surprise, fierté, honte",
+   "generateur": "choix",
+   "questions": [
+    "[visage:surprise]|la surprise|la honte|la fierté",
+    "[visage:fierte]|la fierté|la honte|la surprise",
+    "[visage:honte]|la honte|la surprise|la fierté",
+    "Oh ! Je ne m’y attendais pas !|la surprise|la honte|la fierté",
+    "J’ai réussi tout seul !|la fierté|la honte|la surprise",
+    "Je baisse les yeux, j’ai fait une bêtise.|la honte|la fierté|la surprise",
+    "Un clown sort d’une boîte !|la surprise|la fierté|la honte",
+    "J’ai gagné une médaille.|la fierté|la surprise|la honte"
+   ]
+  },
+  {
+   "description": "Associer une situation et une émotion",
+   "generateur": "choix",
+   "questions": [
+    "Tu as cassé un vase.|la honte|la joie|la fierté",
+    "Ton chat est perdu.|la tristesse|la fierté|la joie",
+    "On te prend ton jouet.|la colère|la joie|la fierté",
+    "C’est ton anniversaire !|la joie|la peur|la colère",
+    "Il y a un gros orage.|la peur|la fierté|la joie",
+    "Tu sais faire du vélo !|la fierté|la honte|la tristesse",
+    "Un cadeau arrive, sans prévenir.|la surprise|la colère|la honte",
+    "Ton ami déménage.|la tristesse|la joie|la fierté",
+    "Un chien grogne devant toi.|la peur|la joie|la fierté",
+    "Ton frère déchire ton dessin.|la colère|la joie|la fierté"
+   ]
+  }
+ ]
+}

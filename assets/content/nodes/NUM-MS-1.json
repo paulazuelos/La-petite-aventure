@@ -1,0 +1,40 @@
+{
+ "code": "NUM-MS-1",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "MS",
+ "rang": 6,
+ "notion": "Dénombrer jusqu’à 6",
+ "jeu": "Combien ?",
+ "interaction": "Compter",
+ "consigne": "Touche chaque objet, puis dis combien il y en a.",
+ "regle": "Le dernier nombre dit est la quantité, dans n’importe quel ordre.",
+ "astuce": "Commence par un bout et suis un chemin.",
+ "paliers": [
+  {
+   "description": "De 1 à 4, bien rangés",
+   "generateur": "compter",
+   "reglages": {
+    "min": 1,
+    "max": 4
+   }
+  },
+  {
+   "description": "De 1 à 6, bien rangés",
+   "generateur": "compter",
+   "reglages": {
+    "min": 1,
+    "max": 6
+   }
+  },
+  {
+   "description": "De 1 à 6, en désordre",
+   "generateur": "compter",
+   "reglages": {
+    "min": 1,
+    "max": 6,
+    "desordre": true
+   }
+  }
+ ]
+}

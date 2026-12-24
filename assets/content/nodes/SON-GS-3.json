@@ -1,0 +1,39 @@
+{
+ "code": "SON-GS-3",
+ "archipel": "Lecture",
+ "branche": "Sons",
+ "classe": "GS",
+ "rang": 9,
+ "notion": "Fusionner des phonèmes",
+ "jeu": "Colle les sons",
+ "interaction": "Choisir",
+ "consigne": "Colle les sons. Quel mot entends-tu ?",
+ "regle": "En collant les sons, on fabrique un mot : r, i, ri !",
+ "astuce": "Chante les sons sans t’arrêter entre eux.",
+ "paliers": [
+  {
+   "description": "Deux sons, 2 images",
+   "generateur": "coller-sons",
+   "reglages": {
+    "sons": 2,
+    "choix": 2
+   }
+  },
+  {
+   "description": "Trois sons, 3 images",
+   "generateur": "coller-sons",
+   "reglages": {
+    "sons": 3,
+    "choix": 3
+   }
+  },
+  {
+   "description": "Quatre sons, 4 images",
+   "generateur": "coller-sons",
+   "reglages": {
+    "sons": 4,
+    "choix": 4
+   }
+  }
+ ]
+}

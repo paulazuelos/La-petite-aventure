@@ -1,0 +1,60 @@
+{
+ "code": "VOC-CP-3",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CP",
+ "rang": 9,
+ "notion": "Regrouper les mots d’une même famille",
+ "jeu": "Le labo des mots",
+ "interaction": "Glisser",
+ "consigne": "Range chaque mot dans sa famille.",
+ "regle": "Les mots d’une famille partagent un morceau et une idée : chant, chanter, chanteur.",
+ "astuce": "Vérifie le sens : lait et laitier vont ensemble, pas laine.",
+ "paliers": [
+  {
+   "description": "Deux familles très différentes",
+   "generateur": "tri",
+   "questions": [
+    "la dent:dent,dentiste,dentifrice,édenté;le jardin:jardin,jardinier,jardiner,jardinage",
+    "la fleur:fleur,fleuriste,fleurir,fleuri;le lait:lait,laitier,laiterie,laitage",
+    "le chant:chant,chanteur,chanter,chanson;la terre:terre,terrain,terrasse,terrier",
+    "la neige:neige,neiger,enneigé,neigeux;le poisson:poisson,poissonnier,poissonnerie,empoissonner",
+    "le bois:bois,boisé,déboiser,boiserie;le saut:saut,sauter,sauteur,sursauter",
+    "la main:main,manuel,manucure,menotte;le vent:vent,venteux,ventiler,éventail"
+   ]
+  },
+  {
+   "description": "Trois familles",
+   "generateur": "tri",
+   "questions": [
+    "la terre:terre,terrain,terrasse;le chant:chant,chanteur,chanson;le lait:lait,laitier,laitage",
+    "la dent:dent,dentiste,dentifrice;la neige:neige,neiger,enneigé;le vol:vol,voler,envol",
+    "la mer:mer,marin,maritime;la fleur:fleur,fleuriste,fleurir;le jour:jour,journée,journal",
+    "le froid:froid,refroidir,froidement;la danse:danse,danseur,danser;la glace:glace,glaçon,glacial",
+    "le bras:bras,bracelet,brassée;la porte:porte,portail,portier;la nage:nage,nageur,nageoire",
+    "la course:course,coureur,courir;le sable:sable,sablier,sableux;le pain:pain,paner,panification"
+   ]
+  },
+  {
+   "description": "Avec un mot intrus",
+   "generateur": "tri",
+   "reglages": {
+    "objets": 4
+   },
+   "questions": [
+    "la fleur:fleur,fleuriste,fleurir;l’intrus:farine",
+    "la terre:terrain,terrier,terrasse;l’intrus:terrible",
+    "le chant:chanteur,chanson,chanter;l’intrus:chantier",
+    "la dent:dentiste,dentaire,dentifrice;l’intrus:dentelle",
+    "le lait:laitier,laitage,laiterie;l’intrus:laitue",
+    "la mer:marin,maritime,amerrir;l’intrus:merci",
+    "le vent:venteux,ventiler,éventail;l’intrus:ventre",
+    "le jour:journée,journal,ajourner;l’intrus:joue",
+    "la main:manuel,manier,menotte;l’intrus:maintenant",
+    "la course:coureur,courir,accourir;l’intrus:courage",
+    "le bois:boisé,boiserie,déboiser;l’intrus:boisson",
+    "la route:routier,dérouter,autoroute;l’intrus:rouet"
+   ]
+  }
+ ]
+}

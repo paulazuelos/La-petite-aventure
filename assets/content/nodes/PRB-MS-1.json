@@ -1,0 +1,49 @@
+{
+ "code": "PRB-MS-1",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "MS",
+ "rang": 2,
+ "notion": "Trouver le résultat d’un ajout ou d’un retrait",
+ "jeu": "La boîte magique",
+ "interaction": "Choisir",
+ "consigne": "Combien d’animaux dans la boîte ?",
+ "regle": "Il faut écouter ce qui se passe : des objets entrent ou sortent.",
+ "astuce": "Montre les objets avec tes doigts et bouge-les.",
+ "paliers": [
+  {
+   "description": "On ajoute, jusqu’à 4",
+   "generateur": "boite",
+   "reglages": {
+    "modes": [
+     "ajoute"
+    ],
+    "max": 4,
+    "pas_max": 2
+   }
+  },
+  {
+   "description": "On enlève, jusqu’à 5",
+   "generateur": "boite",
+   "reglages": {
+    "modes": [
+     "enleve"
+    ],
+    "max": 5,
+    "pas_max": 3
+   }
+  },
+  {
+   "description": "On ajoute ou on enlève, jusqu’à 6",
+   "generateur": "boite",
+   "reglages": {
+    "modes": [
+     "ajoute",
+     "enleve"
+    ],
+    "max": 6,
+    "pas_max": 3
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "code": "VOC-CE1-2",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CE1",
+ "rang": 12,
+ "notion": "Classer du mot général au mot précis",
+ "jeu": "La valise des mots",
+ "interaction": "Glisser",
+ "consigne": "Range du mot général au mot précis.",
+ "regle": "Oiseau regroupe moineau, merle et pie : c’est le mot général.",
+ "astuce": "Vérifie avec : le merle est une sorte d’oiseau.",
+ "paliers": [
+  {
+   "description": "Un mot général, 3 mots précis",
+   "generateur": "tri",
+   "questions": [
+    "fruit:pomme,poire,cerise;pas un fruit:carotte,chaise,lion",
+    "oiseau:merle,pigeon,aigle;pas un oiseau:chat,requin,abeille",
+    "fleur:rose,tulipe,marguerite;pas une fleur:sapin,herbe,caillou",
+    "couleur:rouge,vert,jaune;pas une couleur:rond,grand,doux",
+    "métier:boulanger,pompier,médecin;pas un métier:voisin,cousin,bébé",
+    "boisson:lait,jus,eau;pas une boisson:pain,riz,sel"
+   ]
+  },
+  {
+   "description": "Deux mots généraux à remplir",
+   "generateur": "tri",
+   "questions": [
+    "vêtements:robe,veste,pull;outils:scie,marteau,pince",
+    "meubles:table,armoire,lit;légumes:carotte,poireau,navet",
+    "insectes:fourmi,mouche,abeille;poissons:truite,thon,requin",
+    "instruments:piano,flûte,violon;sports:judo,tennis,natation",
+    "bâtiments:école,château,immeuble;véhicules:camion,avion,tramway",
+    "jours:lundi,jeudi,samedi;mois:mars,juillet,octobre"
+   ]
+  },
+  {
+   "description": "Trois étages : animal, oiseau, moineau",
+   "generateur": "ordre",
+   "reglages": {
+    "consigne": "Range du mot le plus général au plus précis."
+   },
+   "questions": [
+    "animal|oiseau|moineau",
+    "végétal|arbre|chêne",
+    "aliment|fruit|pomme",
+    "objet|meuble|chaise",
+    "animal|insecte|fourmi",
+    "véhicule|voiture|taxi",
+    "vêtement|chaussure|botte",
+    "être vivant|animal|chien",
+    "végétal|fleur|tulipe",
+    "personne|sportif|nageur",
+    "bâtiment|maison|chalet",
+    "aliment|légume|carotte"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "code": "TEM-CP-1",
+ "archipel": "Formes et mesures",
+ "branche": "Temps",
+ "classe": "CP",
+ "rang": 1,
+ "notion": "Lire les heures entières",
+ "jeu": "Lire l’heure",
+ "interaction": "Horloge",
+ "consigne": "Quelle heure est-il ?",
+ "regle": "Quand la grande aiguille est sur 12, la petite montre l’heure.",
+ "astuce": "La petite aiguille donne les heures, la grande les minutes.",
+ "paliers": [
+  {
+   "description": "Lire l’heure, 3 choix",
+   "generateur": "lire-heure",
+   "reglages": {
+    "minutes": [
+     0
+    ]
+   }
+  },
+  {
+   "description": "Lire toutes les heures entières",
+   "generateur": "lire-heure",
+   "reglages": {
+    "minutes": [
+     0
+    ]
+   }
+  },
+  {
+   "description": "Placer l’aiguille des heures",
+   "generateur": "placer-heure",
+   "reglages": {
+    "heures": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "code": "NUM-CM2-2",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CM2",
+ "rang": 27,
+ "notion": "Trouver des multiples et des diviseurs",
+ "jeu": "Le filet à multiples",
+ "interaction": "Choisir",
+ "consigne": "Attrape les nombres demandés.",
+ "regle": "3 est un diviseur de 12, car 12 = 3 × 4 sans reste.",
+ "astuce": "Cherche les diviseurs par paires : 1 et 12, 2 et 6, 3 et 4.",
+ "paliers": [
+  {
+   "description": "Multiples jusqu’à 60",
+   "generateur": "multiples",
+   "reglages": {
+    "de": [
+     3,
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "max": 60
+   }
+  },
+  {
+   "description": "Tous les diviseurs d’un nombre jusqu’à 30",
+   "generateur": "diviseurs"
+  },
+  {
+   "description": "Diviseurs communs à deux nombres",
+   "generateur": "diviseurs",
+   "reglages": {
+    "communs": true
+   }
+  }
+ ]
+}

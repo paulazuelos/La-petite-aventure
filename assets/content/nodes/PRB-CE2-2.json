@@ -1,0 +1,36 @@
+{
+ "code": "PRB-CE2-2",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "CE2",
+ "rang": 10,
+ "notion": "Comprendre « fois plus » et « fois moins »",
+ "jeu": "Le schéma en barres",
+ "interaction": "Glisser",
+ "consigne": "Place les barres, puis réponds.",
+ "regle": "3 fois plus que 5, c’est 3 × 5. 3 de plus que 5, c’est 5 + 3.",
+ "astuce": "Dessine une petite barre et répète-la.",
+ "paliers": [
+  {
+   "description": "Fois plus",
+   "generateur": "barres",
+   "reglages": {
+    "mode": "plus"
+   }
+  },
+  {
+   "description": "Fois moins",
+   "generateur": "barres",
+   "reglages": {
+    "mode": "moins"
+   }
+  },
+  {
+   "description": "Fois plus ou de plus",
+   "generateur": "barres",
+   "reglages": {
+    "mode": "melange"
+   }
+  }
+ ]
+}

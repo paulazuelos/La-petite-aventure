@@ -1,0 +1,58 @@
+{
+ "code": "MES-CM2-2",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "CM2",
+ "rang": 13,
+ "notion": "Estimer un angle en degrés",
+ "jeu": "Ouvre l’angle",
+ "interaction": "Choisir",
+ "consigne": "Estime l’angle.",
+ "regle": "Un angle droit mesure 90 degrés, un angle plat 180 degrés.",
+ "astuce": "Compare d’abord à l’angle droit.",
+ "paliers": [
+  {
+   "description": "30, 45, 60 et 90 degrés",
+   "generateur": "estimer-angle",
+   "reglages": {
+    "valeurs": [
+     30,
+     45,
+     60,
+     90
+    ],
+    "ecart": 15
+   }
+  },
+  {
+   "description": "Angles de 10 en 10 degrés",
+   "generateur": "estimer-angle",
+   "reglages": {
+    "valeurs": [
+     20,
+     30,
+     40,
+     50,
+     60,
+     70,
+     80
+    ]
+   }
+  },
+  {
+   "description": "Angles obtus",
+   "generateur": "estimer-angle",
+   "reglages": {
+    "valeurs": [
+     100,
+     110,
+     120,
+     130,
+     140,
+     150,
+     160
+    ]
+   }
+  }
+ ]
+}

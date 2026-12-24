@@ -1,0 +1,30 @@
+{
+ "code": "MES-CM1-3",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "CM1",
+ "rang": 11,
+ "notion": "Comparer des angles",
+ "jeu": "Ouvre l’angle",
+ "interaction": "Choisir",
+ "consigne": "Compare les angles.",
+ "regle": "Un angle aigu est plus fermé que l’angle droit, un obtus est plus ouvert.",
+ "astuce": "La longueur des côtés ne change pas l’angle.",
+ "paliers": [
+  {
+   "description": "Angle droit, plus petit ou plus grand",
+   "generateur": "comparer-angle"
+  },
+  {
+   "description": "Ranger 3 angles",
+   "generateur": "ranger-angles"
+  },
+  {
+   "description": "Aigu, obtus, côtés de longueurs différentes",
+   "generateur": "comparer-angle",
+   "reglages": {
+    "noms": true
+   }
+  }
+ ]
+}

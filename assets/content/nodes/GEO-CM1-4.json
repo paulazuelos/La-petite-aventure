@@ -1,0 +1,51 @@
+{
+ "code": "GEO-CM1-4",
+ "archipel": "Formes et mesures",
+ "branche": "Géométrie",
+ "classe": "CM1",
+ "rang": 18,
+ "notion": "Reconnaître solides et patrons",
+ "jeu": "Plie la boîte",
+ "interaction": "Choisir",
+ "consigne": "Quel est ce solide ? Quel est son patron ?",
+ "regle": "On décrit un solide par ses faces, ses arêtes et ses sommets.",
+ "astuce": "Compte les faces du patron : il doit y en avoir autant que sur le solide.",
+ "paliers": [
+  {
+   "description": "Cube et pavé",
+   "generateur": "patron-solide",
+   "reglages": {
+    "solides": [
+     "cube",
+     "pave",
+     "pyramide"
+    ]
+   }
+  },
+  {
+   "description": "Pyramide, cylindre, prisme",
+   "generateur": "patron-solide",
+   "reglages": {
+    "solides": [
+     "pyramide",
+     "cylindre",
+     "prisme"
+    ]
+   }
+  },
+  {
+   "description": "Associer un solide à son patron",
+   "generateur": "patron-solide",
+   "reglages": {
+    "solides": [
+     "cube",
+     "pave",
+     "pyramide",
+     "cylindre",
+     "prisme"
+    ],
+    "associer": true
+   }
+  }
+ ]
+}

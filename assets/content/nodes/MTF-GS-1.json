@@ -1,0 +1,54 @@
+{
+ "code": "MTF-GS-1",
+ "archipel": "Nombres",
+ "branche": "Motifs et suites",
+ "classe": "GS",
+ "rang": 3,
+ "notion": "Trouver la structure d’un motif",
+ "jeu": "Les suites de motifs",
+ "interaction": "Choisir",
+ "consigne": "Trouve le morceau qui se répète.",
+ "regle": "Rouge, rouge, bleu suit la même règle que chat, chat, chien.",
+ "astuce": "Remplace chaque image par un son : ta, ta, boum.",
+ "paliers": [
+  {
+   "description": "Trouver le morceau qui se répète",
+   "generateur": "motif",
+   "reglages": {
+    "motifs": [
+     "ABB",
+     "AAB",
+     "ABC"
+    ],
+    "elements": "formes",
+    "morceau": true
+   }
+  },
+  {
+   "description": "Même motif avec d’autres objets",
+   "generateur": "motif",
+   "reglages": {
+    "motifs": [
+     "AAB",
+     "ABB",
+     "ABC"
+    ],
+    "elements": "couleurs",
+    "meme_motif": true
+   }
+  },
+  {
+   "description": "Motifs de quatre éléments",
+   "generateur": "motif",
+   "reglages": {
+    "motifs": [
+     "ABCC",
+     "AABC",
+     "ABBC"
+    ],
+    "elements": "images",
+    "dernier": true
+   }
+  }
+ ]
+}

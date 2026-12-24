@@ -1,0 +1,36 @@
+{
+ "code": "MTF-CE2-2",
+ "archipel": "Nombres",
+ "branche": "Motifs et suites",
+ "classe": "CE2",
+ "rang": 7,
+ "notion": "Compléter un carré aux sommes égales",
+ "jeu": "Carré magique",
+ "interaction": "Pavé",
+ "consigne": "Complète le carré magique.",
+ "regle": "Dans un carré magique, chaque ligne, colonne et diagonale a la même somme.",
+ "astuce": "Commence par la ligne où il ne manque qu’un nombre.",
+ "paliers": [
+  {
+   "description": "Un nombre manquant par ligne",
+   "generateur": "carre-magique",
+   "reglages": {
+    "trous": 1
+   }
+  },
+  {
+   "description": "Deux nombres manquants par ligne",
+   "generateur": "carre-magique",
+   "reglages": {
+    "trous": 2
+   }
+  },
+  {
+   "description": "Seulement trois nombres donnés",
+   "generateur": "carre-magique",
+   "reglages": {
+    "trous": 3
+   }
+  }
+ ]
+}

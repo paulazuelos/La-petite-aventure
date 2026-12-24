@@ -1,0 +1,33 @@
+{
+ "code": "MOT-GS-1",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "GS",
+ "rang": 2,
+ "notion": "Écrire son prénom sans modèle",
+ "jeu": "Mon prénom",
+ "interaction": "Lettres mobiles",
+ "consigne": "Écris ton prénom sans modèle.",
+ "regle": "Ton prénom s’écrit toujours de la même façon.",
+ "astuce": "Dis les lettres de ton prénom avant de les poser.",
+ "paliers": [
+  {
+   "description": "Le modèle se cache",
+   "generateur": "prenom",
+   "reglages": {
+    "modele": "bref"
+   }
+  },
+  {
+   "description": "Sans modèle",
+   "generateur": "prenom"
+  },
+  {
+   "description": "Sans modèle, avec des lettres en trop",
+   "generateur": "prenom",
+   "reglages": {
+    "en_trop": 4
+   }
+  }
+ ]
+}

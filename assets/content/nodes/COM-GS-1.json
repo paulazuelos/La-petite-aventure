@@ -1,0 +1,62 @@
+{
+ "code": "COM-GS-1",
+ "archipel": "Lecture",
+ "branche": "Comprendre",
+ "classe": "GS",
+ "rang": 3,
+ "notion": "Comprendre les émotions et les intentions d’un personnage",
+ "jeu": "Dans la tête du héros",
+ "interaction": "Choisir",
+ "consigne": "Écoute. Que ressent le personnage ?",
+ "regle": "Un personnage ressent des choses, et cela explique ce qu’il fait.",
+ "astuce": "Mets-toi à sa place : que ferais-tu ?",
+ "paliers": [
+  {
+   "description": "Joie, tristesse, peur, colère",
+   "generateur": "choix",
+   "questions": [
+    "Léa a perdu son doudou. Que ressent-elle ?|visage:tristesse|visage:joie|visage:colere",
+    "Tom reçoit un cadeau. Que ressent-il ?|visage:joie|visage:tristesse|visage:peur",
+    "Un gros chien grogne devant Nino. Que ressent-il ?|visage:peur|visage:joie|visage:colere",
+    "Zoé a cassé la tour de Hugo exprès. Que ressent Hugo ?|visage:colere|visage:joie|visage:peur",
+    "Mamie arrive pour les vacances. Que ressent Mia ?|visage:joie|visage:colere|visage:peur",
+    "Le poisson de Léo est mort. Que ressent-il ?|visage:tristesse|visage:joie|visage:colere",
+    "Il fait noir et la porte grince. Que ressent Lina ?|visage:peur|visage:joie|visage:tristesse",
+    "On a pris le vélo de Tom sans demander. Que ressent-il ?|visage:colere|visage:joie|visage:peur",
+    "Mia part à la plage. Que ressent-elle ?|visage:joie|visage:peur|visage:tristesse",
+    "L’ami d’Hugo déménage loin. Que ressent Hugo ?|visage:tristesse|visage:joie|visage:colere"
+   ]
+  },
+  {
+   "description": "Pourquoi se sent-il comme cela ?",
+   "generateur": "choix",
+   "questions": [
+    "Tom sourit. Pourquoi ?|il a reçu un cadeau|il est tombé|il a perdu son jouet",
+    "Léa pleure. Pourquoi ?|elle s’est fait mal|elle a gagné|elle mange une glace",
+    "Hugo se cache sous le lit. Pourquoi ?|il a peur de l’orage|il a faim|il est content",
+    "Zoé crie très fort. Pourquoi ?|on a cassé son jouet|elle dort|elle lit",
+    "Nino saute de joie. Pourquoi ?|c’est son anniversaire|il est malade|il est puni",
+    "Mia baisse la tête. Pourquoi ?|elle a fait une bêtise|elle a gagné|elle a chaud",
+    "Papi rit. Pourquoi ?|on lui raconte une blague|il a mal aux dents|il a perdu sa clé",
+    "Lina bâille. Pourquoi ?|elle a sommeil|elle a soif|elle a peur",
+    "Léo tremble. Pourquoi ?|il a froid|il a gagné|il mange"
+   ]
+  },
+  {
+   "description": "Que veut faire le personnage ?",
+   "generateur": "choix",
+   "questions": [
+    "Mia prend son parapluie. Que veut-elle faire ?|sortir sous la pluie|dormir|manger",
+    "Tom prend son maillot de bain. Que veut-il faire ?|nager|lire|dormir",
+    "Léa ouvre un livre. Que veut-elle faire ?|lire|courir|manger",
+    "Papa sort la farine et les œufs. Que veut-il faire ?|un gâteau|un bain|une course",
+    "Hugo met son casque. Que veut-il faire ?|du vélo|la sieste|un dessin",
+    "Zoé prend ses crayons. Que veut-elle faire ?|dessiner|nager|dormir",
+    "Nino met son pyjama. Que veut-il faire ?|aller au lit|aller à l’école|faire du ski",
+    "Maman prend l’arrosoir. Que veut-elle faire ?|arroser les fleurs|laver la voiture|cuisiner",
+    "Le chat s’approche de la souris sans bruit. Que veut-il faire ?|l’attraper|chanter|nager",
+    "Lina prend de l’argent et un panier. Que veut-elle faire ?|des courses|la vaisselle|du ski"
+   ]
+  }
+ ]
+}

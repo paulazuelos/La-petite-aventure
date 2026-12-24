@@ -1,0 +1,50 @@
+{
+ "code": "MTF-MS-1",
+ "archipel": "Nombres",
+ "branche": "Motifs et suites",
+ "classe": "MS",
+ "rang": 2,
+ "notion": "Prolonger un motif répétitif",
+ "jeu": "Les suites de motifs",
+ "interaction": "Choisir",
+ "consigne": "Qu’est-ce qui vient après ?",
+ "regle": "On cherche le morceau qui recommence.",
+ "astuce": "Entoure le premier morceau dans ta tête.",
+ "paliers": [
+  {
+   "description": "Deux images, dont une double",
+   "generateur": "motif",
+   "reglages": {
+    "motifs": [
+     "AAB",
+     "ABB"
+    ],
+    "elements": "images",
+    "choix": 2,
+    "dernier": true
+   }
+  },
+  {
+   "description": "Trois images",
+   "generateur": "motif",
+   "reglages": {
+    "motifs": [
+     "ABC"
+    ],
+    "elements": "images",
+    "dernier": true
+   }
+  },
+  {
+   "description": "L’image qui manque",
+   "generateur": "motif",
+   "reglages": {
+    "motifs": [
+     "ABC"
+    ],
+    "elements": "images",
+    "milieu": true
+   }
+  }
+ ]
+}

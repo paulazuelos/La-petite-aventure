@@ -1,0 +1,37 @@
+{
+ "code": "MOT-MS-1",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "MS",
+ "rang": 1,
+ "notion": "Copier son prénom",
+ "jeu": "Mon prénom",
+ "interaction": "Lettres mobiles",
+ "consigne": "Écris ton prénom avec les lettres.",
+ "regle": "Pour écrire ton prénom, les lettres doivent être dans le bon ordre.",
+ "astuce": "Compare chaque lettre avec le modèle, de gauche à droite.",
+ "paliers": [
+  {
+   "description": "Avec le modèle",
+   "generateur": "prenom",
+   "reglages": {
+    "modele": "visible"
+   }
+  },
+  {
+   "description": "Le modèle se cache au bout de 5 secondes",
+   "generateur": "prenom",
+   "reglages": {
+    "modele": "bref"
+   }
+  },
+  {
+   "description": "Avec des lettres en trop",
+   "generateur": "prenom",
+   "reglages": {
+    "modele": "visible",
+    "en_trop": 3
+   }
+  }
+ ]
+}

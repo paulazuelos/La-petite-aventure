@@ -1,0 +1,40 @@
+{
+ "code": "NUM-GS-2",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "GS",
+ "rang": 12,
+ "notion": "Comparer des nombres écrits",
+ "jeu": "Plus ou moins",
+ "interaction": "Choisir",
+ "consigne": "Touche le plus grand nombre.",
+ "regle": "Le plus grand nombre est celui qu’on dit après l’autre en comptant.",
+ "astuce": "Imagine le chemin des nombres : le plus loin est le plus grand.",
+ "paliers": [
+  {
+   "description": "Écart de 3 ou plus",
+   "generateur": "plus-grand",
+   "reglages": {
+    "max": 10,
+    "ecart": 3
+   }
+  },
+  {
+   "description": "Nombres qui se suivent",
+   "generateur": "plus-grand",
+   "reglages": {
+    "max": 10,
+    "ecart": 1
+   }
+  },
+  {
+   "description": "Trouver le moins grand, jusqu’à 10",
+   "generateur": "plus-grand",
+   "reglages": {
+    "max": 10,
+    "nombre": 3,
+    "petit": true
+   }
+  }
+ ]
+}

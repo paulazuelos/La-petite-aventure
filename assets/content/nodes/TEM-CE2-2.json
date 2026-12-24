@@ -1,0 +1,36 @@
+{
+ "code": "TEM-CE2-2",
+ "archipel": "Formes et mesures",
+ "branche": "Temps",
+ "classe": "CE2",
+ "rang": 6,
+ "notion": "Résoudre des problèmes de durée",
+ "jeu": "Durées",
+ "interaction": "Horloge",
+ "consigne": "Trouve la durée ou l’heure.",
+ "regle": "Une durée est le temps entre le début et la fin.",
+ "astuce": "Va d’abord jusqu’à l’heure entière, puis continue.",
+ "paliers": [
+  {
+   "description": "Durée sans changer d’heure",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "meme-heure"
+   }
+  },
+  {
+   "description": "Durée en passant une heure",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "passer-heure"
+   }
+  },
+  {
+   "description": "Trouver l’heure de début ou de fin",
+   "generateur": "duree",
+   "reglages": {
+    "mode": "debut-fin"
+   }
+  }
+ ]
+}

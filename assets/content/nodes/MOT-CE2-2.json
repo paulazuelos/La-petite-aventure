@@ -1,0 +1,86 @@
+{
+ "code": "MOT-CE2-2",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CE2",
+ "rang": 11,
+ "notion": "Écrire des mots irréguliers",
+ "jeu": "Dictée éclair",
+ "interaction": "Lettres mobiles",
+ "consigne": "Écoute le mot, puis écris-le.",
+ "regle": "Un mot irrégulier s’apprend par cœur : femme, monsieur.",
+ "astuce": "Invente une petite histoire sur la lettre bizarre.",
+ "paliers": [
+  {
+   "description": "Mots de 5 lettres",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "temps",
+    "corps",
+    "chant",
+    "droit",
+    "blanc",
+    "fruit",
+    "mieux",
+    "moins",
+    "champ",
+    "voici",
+    "tapis",
+    "gants",
+    "alors",
+    "tante",
+    "chaud"
+   ]
+  },
+  {
+   "description": "Mots de 6 ou 7 lettres",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 2
+   },
+   "questions": [
+    "automne",
+    "village",
+    "fenêtre",
+    "lumière",
+    "château",
+    "cheveux",
+    "travail",
+    "soleil",
+    "hiver",
+    "chemin",
+    "famille",
+    "musique",
+    "voyage",
+    "poisson"
+   ]
+  },
+  {
+   "description": "Mots à lettre double ou muette",
+   "generateur": "lettres",
+   "reglages": {
+    "en_trop": 3
+   },
+   "questions": [
+    "pomme",
+    "tapis",
+    "assiette",
+    "chocolat",
+    "allumette",
+    "belle",
+    "nappe",
+    "foulard",
+    "tonnerre",
+    "bonnet",
+    "renard",
+    "terrain",
+    "carotte",
+    "souris",
+    "homme"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "code": "CAL-CM1-2",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CM1",
+ "rang": 18,
+ "notion": "Choisir une stratégie de calcul",
+ "jeu": "Le compte est bon",
+ "interaction": "Choisir",
+ "consigne": "Choisis la meilleure façon de calculer.",
+ "regle": "On peut changer l’ordre d’une addition : 17 + 25 + 3 = 20 + 25.",
+ "astuce": "Cherche les nombres qui vont bien ensemble avant de calculer.",
+ "paliers": [
+  {
+   "description": "Regrouper pour faire des dizaines",
+   "generateur": "methode",
+   "reglages": {
+    "mode": "regrouper"
+   }
+  },
+  {
+   "description": "Décomposer une multiplication",
+   "generateur": "methode",
+   "reglages": {
+    "mode": "decomposer"
+   }
+  },
+  {
+   "description": "Choisir la méthode la plus courte",
+   "generateur": "methode",
+   "reglages": {
+    "mode": "courte"
+   }
+  }
+ ]
+}

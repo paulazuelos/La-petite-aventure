@@ -1,0 +1,36 @@
+{
+ "code": "MES-CM1-2",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "CM1",
+ "rang": 10,
+ "notion": "Trouver périmètres et aires en cm²",
+ "jeu": "Le tour du jardin",
+ "interaction": "Quadrillage",
+ "consigne": "Trouve le périmètre ou l’aire.",
+ "regle": "Le périmètre est le tour, l’aire est la surface à l’intérieur.",
+ "astuce": "Pense à un jardin : la clôture, puis la pelouse.",
+ "paliers": [
+  {
+   "description": "Aire en comptant les carreaux",
+   "generateur": "aire",
+   "reglages": {
+    "mode": "compter"
+   }
+  },
+  {
+   "description": "Périmètre ou aire",
+   "generateur": "aire",
+   "reglages": {
+    "mode": "choisir"
+   }
+  },
+  {
+   "description": "Même aire, périmètres différents",
+   "generateur": "aire",
+   "reglages": {
+    "mode": "meme-aire"
+   }
+  }
+ ]
+}

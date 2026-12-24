@@ -1,0 +1,66 @@
+{
+ "code": "MOT-CE1-3",
+ "archipel": "Écriture",
+ "branche": "Écrire les mots",
+ "classe": "CE1",
+ "rang": 9,
+ "notion": "Copier une phrase sans erreur",
+ "jeu": "La copie fantôme",
+ "interaction": "Ordonner",
+ "consigne": "Lis la phrase. Elle se cache, puis refais-la.",
+ "regle": "Copier, c’est retenir un groupe de mots, puis l’écrire en entier.",
+ "astuce": "Retiens deux ou trois mots à la fois, pas un seul.",
+ "paliers": [
+  {
+   "description": "Phrase de 4 mots",
+   "generateur": "phrase",
+   "reglages": {
+    "fantome": true
+   },
+   "questions": [
+    "Le chat/dort/ici/bien.",
+    "Papa/lit/un/livre.",
+    "Mon vélo/est/tout/neuf.",
+    "La lune/brille/ce/soir.",
+    "Léo/mange/une/pomme.",
+    "Le train/part/à/midi.",
+    "Nina/joue/au/ballon.",
+    "Le chien/court/très/vite."
+   ]
+  },
+  {
+   "description": "Phrase de 6 mots",
+   "generateur": "phrase",
+   "reglages": {
+    "fantome": true
+   },
+   "questions": [
+    "Ma sœur/mange/une/grosse/pomme/rouge.",
+    "Le petit/lapin/saute/dans/le/jardin.",
+    "Papi/raconte/une/belle/histoire/drôle.",
+    "Les enfants/jouent/dans/la/cour/ensoleillée.",
+    "Mon ami/habite/près/de/la/gare.",
+    "Le facteur/apporte/une/lettre/à/Mamie.",
+    "Dimanche/nous/allons/à/la/mer.",
+    "Le chat/noir/grimpe/sur/le/toit."
+   ]
+  },
+  {
+   "description": "Phrase de 8 mots, avec des mots pièges",
+   "generateur": "phrase",
+   "reglages": {
+    "fantome": true
+   },
+   "questions": [
+    "Le petit/garçon/a/une/balle/verte/à/pois.",
+    "Ma cousine/et/moi/allons/à/la/piscine/samedi.",
+    "Les oiseaux/sont/partis/vers/les/pays/très/chauds.",
+    "Mon frère/range/ses/chaussures/dans/son/placard/bleu.",
+    "Il/faut/finir/les/devoirs/avant/le/goûter.",
+    "La maîtresse/écrit/la/date/au/tableau/ce/matin.",
+    "Le vent/a/emporté/mon/chapeau/dans/la/rivière.",
+    "Tu/dois/mettre/ton/manteau/car/il/neige."
+   ]
+  }
+ ]
+}

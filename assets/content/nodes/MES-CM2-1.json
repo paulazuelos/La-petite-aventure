@@ -1,0 +1,39 @@
+{
+ "code": "MES-CM2-1",
+ "archipel": "Formes et mesures",
+ "branche": "Mesures",
+ "classe": "CM2",
+ "rang": 12,
+ "notion": "Calculer l’aire du carré et du rectangle",
+ "jeu": "Le tour du jardin",
+ "interaction": "Quadrillage",
+ "consigne": "Calcule l’aire.",
+ "regle": "Aire du rectangle = longueur × largeur, en cm² ou en m².",
+ "astuce": "Coupe une figure compliquée en rectangles.",
+ "paliers": [
+  {
+   "description": "Rectangle, nombres entiers",
+   "generateur": "aire"
+  },
+  {
+   "description": "Carré et rectangle, unités à convertir",
+   "generateur": "probleme",
+   "reglages": {
+    "decimal": true
+   },
+   "questions": [
+    "Rectangle de {a} m sur {100*b} cm. Quelle est l’aire en m² ?|a*b|a:3-12,b:2-9|m²",
+    "Carré de {10*a} cm de côté. Quelle est l’aire en m² ?|a*a/100|a:2-9|m²",
+    "Carré de {a} m de côté. Quelle est l’aire en m² ?|a*a|a:3-12|m²",
+    "Rectangle de {10*a} mm sur {b} cm. Quelle est l’aire en cm² ?|a*b|a:3-12,b:2-9|cm²"
+   ]
+  },
+  {
+   "description": "Figure faite de deux rectangles",
+   "generateur": "aire",
+   "reglages": {
+    "mode": "deux-rectangles"
+   }
+  }
+ ]
+}

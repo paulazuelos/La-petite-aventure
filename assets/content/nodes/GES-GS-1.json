@@ -1,0 +1,64 @@
+{
+ "code": "GES-GS-1",
+ "archipel": "Écriture",
+ "branche": "Geste",
+ "classe": "GS",
+ "rang": 4,
+ "notion": "Tracer et lier des lettres cursives",
+ "jeu": "Trace en attaché",
+ "interaction": "Tracer",
+ "consigne": "Trace la lettre attachée.",
+ "regle": "En attaché, les lettres se donnent la main.",
+ "astuce": "Ne lève pas ton doigt avant la fin de la lettre.",
+ "paliers": [
+  {
+   "description": "Lettres rondes et boucles : e, l, i, u",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "e",
+     "l",
+     "i",
+     "u"
+    ],
+    "attache": true,
+    "couloir": 40
+   }
+  },
+  {
+   "description": "a, o, c, d, m, n",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "a",
+     "o",
+     "c",
+     "d",
+     "m",
+     "n"
+    ],
+    "attache": true,
+    "couloir": 40
+   }
+  },
+  {
+   "description": "Deux lettres liées",
+   "generateur": "tracer",
+   "reglages": {
+    "signes": [
+     "le",
+     "la",
+     "il",
+     "lu",
+     "me",
+     "un",
+     "ma",
+     "do",
+     "ni"
+    ],
+    "attache": true,
+    "couloir": 40
+   }
+  }
+ ]
+}

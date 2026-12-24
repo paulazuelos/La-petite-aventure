@@ -1,0 +1,37 @@
+{
+ "code": "MTF-CE2-1",
+ "archipel": "Nombres",
+ "branche": "Motifs et suites",
+ "classe": "CE2",
+ "rang": 6,
+ "notion": "Trouver le nombre manquant",
+ "jeu": "Pyramide",
+ "interaction": "Pavé",
+ "consigne": "Complète la pyramide.",
+ "regle": "Chaque brique est la somme des deux briques posées dessous.",
+ "astuce": "Pour trouver une brique du bas, fais une soustraction.",
+ "paliers": [
+  {
+   "description": "Pyramide à 2 étages",
+   "generateur": "pyramide",
+   "reglages": {
+    "etages": 2
+   }
+  },
+  {
+   "description": "Pyramide à 3 étages",
+   "generateur": "pyramide",
+   "reglages": {
+    "etages": 3
+   }
+  },
+  {
+   "description": "Nombres manquants en bas",
+   "generateur": "pyramide",
+   "reglages": {
+    "etages": 2,
+    "bas": true
+   }
+  }
+ ]
+}

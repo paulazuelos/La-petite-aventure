@@ -1,0 +1,39 @@
+{
+ "code": "NUM-CP-3",
+ "archipel": "Nombres",
+ "branche": "Numération",
+ "classe": "CP",
+ "rang": 17,
+ "notion": "Placer un nombre sur une ligne graduée",
+ "jeu": "La grenouille sur la ligne",
+ "interaction": "Droite graduée",
+ "consigne": "Place le nombre sur la ligne.",
+ "regle": "Sur la ligne, les nombres grandissent de gauche à droite.",
+ "astuce": "Trouve la dizaine juste avant, puis avance trait par trait.",
+ "paliers": [
+  {
+   "description": "De 0 à 20, tous les traits numérotés",
+   "generateur": "droite",
+   "reglages": {
+    "max": 20,
+    "numeros": 1
+   }
+  },
+  {
+   "description": "De 0 à 50, dizaines numérotées",
+   "generateur": "droite",
+   "reglages": {
+    "max": 50,
+    "numeros": 10
+   }
+  },
+  {
+   "description": "De 0 à 100, dizaines numérotées",
+   "generateur": "droite",
+   "reglages": {
+    "max": 100,
+    "numeros": 10
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "code": "GRA-CM1-2",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CM1",
+ "rang": 12,
+ "notion": "Distinguer nature et fonction, repérer l’épithète",
+ "jeu": "Le tri des mots",
+ "interaction": "Glisser",
+ "consigne": "Nature ou fonction ? Range les étiquettes.",
+ "regle": "La nature dit ce qu’est le mot, la fonction dit son rôle dans la phrase.",
+ "astuce": "La nature est dans le dictionnaire, la fonction change selon la phrase.",
+ "paliers": [
+  {
+   "description": "Nature des mots",
+   "generateur": "tri",
+   "reglages": {
+    "consigne": "Range chaque mot selon sa nature."
+   },
+   "questions": [
+    "adverbe:souvent,hier,lentement;adjectif:heureux,rond,vide;pronom:elles,nous,tu",
+    "nom:courage,tempête,bois;verbe:grandir,suivre,peindre;adverbe:ici,bientôt,peu",
+    "déterminant:ces,leur,plusieurs;pronom:ils,je,vous;adjectif:sombre,neuf,amer",
+    "nom:lenteur,joie,voyage;adjectif:lent,joyeux,lointain;adverbe:loin,joyeusement,trop"
+   ]
+  },
+  {
+   "description": "Nature ou fonction",
+   "generateur": "tri",
+   "reglages": {
+    "consigne": "Nature ou fonction ? Range les étiquettes."
+   },
+   "questions": [
+    "nature:nom,verbe,adjectif,adverbe;fonction:sujet,COD,COI,épithète",
+    "nature:pronom,déterminant,adjectif;fonction:sujet,attribut du sujet,complément circonstanciel",
+    "nature:nom propre,adverbe,verbe;fonction:COD,épithète,complément du nom",
+    "nature:nom commun,pronom,préposition;fonction:COI,sujet,attribut du sujet",
+    "nature:déterminant,adverbe,nom;fonction:COD,complément circonstanciel,épithète"
+   ]
+  },
+  {
+   "description": "Épithète dans le groupe nominal",
+   "generateur": "choix",
+   "questions": [
+    "une robe rouge : *rouge*|épithète de robe|sujet|COD",
+    "le petit chat : *petit*|épithète de chat|sujet|COD",
+    "*Le chat noir* dort.|sujet|épithète|COD",
+    "Je vois *le chat noir*.|COD|sujet|épithète",
+    "un livre passionnant : *passionnant*|épithète de livre|COD|sujet",
+    "Une vieille maison : *vieille*|épithète de maison|sujet|COD",
+    "Mia lit *un livre passionnant*.|COD|épithète|sujet",
+    "*Une énorme vague* arrive.|sujet|COD|épithète",
+    "des yeux verts : *verts*|épithète de yeux|sujet|COD",
+    "Il porte *des bottes neuves*.|COD|sujet|épithète"
+   ]
+  }
+ ]
+}

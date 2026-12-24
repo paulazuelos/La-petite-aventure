@@ -1,0 +1,66 @@
+{
+ "code": "CAL-CE1-5",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CE1",
+ "rang": 12,
+ "notion": "Calculer vite : 12 résultats en 3 minutes",
+ "jeu": "Contre la montre",
+ "interaction": "Pavé",
+ "consigne": "Calcule à ton rythme, le sablier tourne.",
+ "regle": "On gagne du temps avec les tables sues par cœur.",
+ "astuce": "Fais d’abord les calculs que tu connais.",
+ "paliers": [
+  {
+   "description": "4 calculs en une minute, additions",
+   "generateur": "probleme",
+   "reglages": {
+    "serie": 4,
+    "chrono": 60
+   },
+   "questions": [
+    "{a} + {b}|a+b|a:12-60,b:3-9",
+    "{a} + {10*b}|a+10*b|a:12-49,b:1-5"
+   ]
+  },
+  {
+   "description": "4 calculs en une minute, tables",
+   "generateur": "probleme",
+   "reglages": {
+    "serie": 4,
+    "chrono": 60
+   },
+   "questions": [
+    "2 × {b}|2*b|b:2-10",
+    "3 × {b}|3*b|b:2-10",
+    "4 × {b}|4*b|b:2-10",
+    "5 × {b}|5*b|b:2-10",
+    "{b} × 2|2*b|b:2-10",
+    "{b} × 3|3*b|b:2-10",
+    "{b} × 4|4*b|b:2-10",
+    "{b} × 5|5*b|b:2-10"
+   ]
+  },
+  {
+   "description": "12 calculs en trois minutes, mélangés",
+   "generateur": "probleme",
+   "reglages": {
+    "serie": 12,
+    "chrono": 180,
+    "reussite": 9
+   },
+   "questions": [
+    "{a} + {b}|a+b|a:12-60,b:3-9",
+    "{a} − {b}|a-b|a:15-60,b:2-9",
+    "2 × {b}|2*b|b:2-10",
+    "3 × {b}|3*b|b:2-10",
+    "4 × {b}|4*b|b:2-10",
+    "5 × {b}|5*b|b:2-10",
+    "{b} × 2|2*b|b:2-10",
+    "{b} × 3|3*b|b:2-10",
+    "{b} × 4|4*b|b:2-10",
+    "{b} × 5|5*b|b:2-10"
+   ]
+  }
+ ]
+}

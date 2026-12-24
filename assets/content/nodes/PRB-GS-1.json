@@ -1,0 +1,47 @@
+{
+ "code": "PRB-GS-1",
+ "archipel": "Calcul",
+ "branche": "Problèmes",
+ "classe": "GS",
+ "rang": 3,
+ "notion": "Résoudre un ajout ou un retrait jusqu’à 10",
+ "jeu": "La boîte magique",
+ "interaction": "Choisir",
+ "consigne": "Combien d’animaux dans la boîte ?",
+ "regle": "On cherche combien il y en a à la fin, ou ce qui a changé.",
+ "astuce": "Fais un petit dessin avec des ronds.",
+ "paliers": [
+  {
+   "description": "On ajoute, jusqu’à 8",
+   "generateur": "boite",
+   "reglages": {
+    "modes": [
+     "ajoute"
+    ],
+    "max": 8,
+    "pas_max": 4
+   }
+  },
+  {
+   "description": "On enlève, jusqu’à 8",
+   "generateur": "boite",
+   "reglages": {
+    "modes": [
+     "enleve"
+    ],
+    "max": 8,
+    "pas_max": 4
+   }
+  },
+  {
+   "description": "Trouver ce qui a été ajouté, jusqu’à 10",
+   "generateur": "boite",
+   "reglages": {
+    "modes": [
+     "trouve"
+    ],
+    "max": 10
+   }
+  }
+ ]
+}

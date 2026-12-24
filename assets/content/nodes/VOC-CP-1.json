@@ -1,0 +1,113 @@
+{
+ "code": "VOC-CP-1",
+ "archipel": "Langue",
+ "branche": "Vocabulaire",
+ "classe": "CP",
+ "rang": 7,
+ "notion": "Trouver des contraires et des synonymes",
+ "jeu": "Mémory des mots",
+ "interaction": "Relier",
+ "consigne": "Retrouve les paires.",
+ "regle": "Un contraire veut dire l’inverse : grand, petit. Un synonyme veut dire presque pareil.",
+ "astuce": "Mets le mot dans une phrase, puis change-le.",
+ "paliers": [
+  {
+   "description": "Contraires, 3 paires",
+   "generateur": "paires",
+   "reglages": {
+    "nombre": 3
+   },
+   "questions": [
+    "grand=petit",
+    "chaud=froid",
+    "jour=nuit",
+    "haut=bas",
+    "ouvert=fermé",
+    "plein=vide",
+    "gentil=méchant",
+    "rapide=lent",
+    "fort=faible",
+    "propre=sale",
+    "vieux=jeune",
+    "long=court",
+    "monter=descendre",
+    "entrer=sortir",
+    "dur=mou",
+    "noir=blanc",
+    "lourd=léger",
+    "triste=gai"
+   ]
+  },
+  {
+   "description": "Synonymes, 3 paires",
+   "generateur": "paires",
+   "reglages": {
+    "nombre": 3
+   },
+   "questions": [
+    "content=joyeux",
+    "maison=logement",
+    "auto=voiture",
+    "beau=joli",
+    "vélo=bicyclette",
+    "bateau=navire",
+    "chemin=sentier",
+    "copain=ami",
+    "crier=hurler",
+    "finir=terminer",
+    "drôle=amusant",
+    "docteur=médecin",
+    "maître=professeur",
+    "manger=se nourrir",
+    "casser=briser",
+    "peur=crainte",
+    "regarder=observer",
+    "bavarder=discuter"
+   ]
+  },
+  {
+   "description": "Contraires et synonymes, 5 paires",
+   "generateur": "paires",
+   "reglages": {
+    "nombre": 5,
+    "memory": true
+   },
+   "questions": [
+    "grand=petit",
+    "chaud=froid",
+    "jour=nuit",
+    "haut=bas",
+    "ouvert=fermé",
+    "plein=vide",
+    "gentil=méchant",
+    "rapide=lent",
+    "fort=faible",
+    "propre=sale",
+    "vieux=jeune",
+    "long=court",
+    "monter=descendre",
+    "entrer=sortir",
+    "dur=mou",
+    "noir=blanc",
+    "lourd=léger",
+    "maison=logement",
+    "auto=voiture",
+    "beau=joli",
+    "vélo=bicyclette",
+    "bateau=navire",
+    "chemin=sentier",
+    "copain=ami",
+    "crier=hurler",
+    "finir=terminer",
+    "drôle=amusant",
+    "docteur=médecin",
+    "maître=professeur",
+    "manger=se nourrir",
+    "casser=briser",
+    "peur=crainte",
+    "regarder=observer",
+    "bavarder=discuter"
+   ]
+  }
+ ]
+}

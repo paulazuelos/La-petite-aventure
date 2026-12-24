@@ -1,0 +1,73 @@
+{
+ "code": "CON-CM2-2",
+ "archipel": "Langue",
+ "branche": "Conjugaison",
+ "classe": "CM2",
+ "rang": 9,
+ "notion": "Plus-que-parfait",
+ "jeu": "La machine à conjuguer",
+ "interaction": "Choisir",
+ "consigne": "Choisis la bonne forme du verbe.",
+ "regle": "C’est être ou avoir à l’imparfait, suivi du participe passé : j’avais fini.",
+ "astuce": "Il raconte ce qui s’est passé avant une autre action passée.",
+ "paliers": [
+  {
+   "description": "Avec avoir",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "manger",
+     "finir",
+     "prendre",
+     "voir",
+     "faire",
+     "dire",
+     "chanter",
+     "jouer"
+    ],
+    "temps": [
+     "plusQueParfait",
+     "imparfait"
+    ],
+    "fautes": true
+   }
+  },
+  {
+   "description": "Avec être",
+   "generateur": "conjuguer",
+   "reglages": {
+    "verbes": [
+     "partir",
+     "venir",
+     "aller",
+     "arriver",
+     "tomber",
+     "rentrer",
+     "rester"
+    ],
+    "temps": [
+     "plusQueParfait",
+     "passeCompose"
+    ],
+    "fautes": true,
+    "groupes": true
+   }
+  },
+  {
+   "description": "Plus-que-parfait ou passé composé",
+   "generateur": "choix",
+   "questions": [
+    "Quand il est arrivé, le train _.|était parti|est parti|partira",
+    "Elle a mangé le gâteau que j’_.|avais préparé|ai préparé|préparerai",
+    "Hier, nous _ au cinéma.|sommes allés|étions allés|irons",
+    "Il a retrouvé la clé qu’il _ la veille.|avait perdue|a perdue|perdra",
+    "Ce matin, Tom _ son lait.|a renversé|avait renversé|renversera",
+    "Quand je suis entré, ils _ déjà.|avaient fini|ont fini|finiront",
+    "J’ai compris qu’on m’_.|avait menti|a menti|mentira",
+    "Avant-hier, la neige _ toute la nuit.|est tombée|était tombée|tombera",
+    "Le maître a rendu les cahiers qu’il _.|avait corrigés|a corrigés|corrigera",
+    "Comme il _, le sol était mouillé.|avait plu|a plu|pleuvra"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "code": "FRA-CE1-1",
+ "archipel": "Nombres",
+ "branche": "Fractions et décimaux",
+ "classe": "CE1",
+ "rang": 1,
+ "notion": "Représenter une fraction d’un tout",
+ "jeu": "La pizzeria",
+ "interaction": "Glisser",
+ "consigne": "Sers la bonne part de pizza.",
+ "regle": "Le nombre du bas dit en combien de parts égales on coupe, celui du haut combien on en prend.",
+ "astuce": "Vérifie que toutes les parts ont la même taille.",
+ "paliers": [
+  {
+   "description": "Moitié et quart",
+   "generateur": "pizza",
+   "reglages": {
+    "denominateurs": [
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "description": "Tiers, cinquième, dixième",
+   "generateur": "pizza",
+   "reglages": {
+    "denominateurs": [
+     3,
+     5,
+     10
+    ]
+   }
+  },
+  {
+   "description": "Plusieurs parts : trois quarts",
+   "generateur": "pizza",
+   "reglages": {
+    "denominateurs": [
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "plusieurs": true
+   }
+  }
+ ]
+}

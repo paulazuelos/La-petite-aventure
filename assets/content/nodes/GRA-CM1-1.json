@@ -1,0 +1,72 @@
+{
+ "code": "GRA-CM1-1",
+ "archipel": "Langue",
+ "branche": "Grammaire",
+ "classe": "CM1",
+ "rang": 11,
+ "notion": "Distinguer COD, COI et complément circonstanciel",
+ "jeu": "La phrase découpée",
+ "interaction": "Texte",
+ "consigne": "Quelle est la fonction du groupe souligné ?",
+ "regle": "Le COD suit le verbe directement, le COI passe par à ou de.",
+ "astuce": "Demande qui ou quoi, à qui ou à quoi. Le circonstanciel, lui, se déplace.",
+ "paliers": [
+  {
+   "description": "COD ou complément circonstanciel",
+   "generateur": "choix",
+   "reglages": {
+    "consigne": "Quelle est la fonction du groupe en couleur ?"
+   },
+   "questions": [
+    "Il lit *un livre*.|COD|complément circonstanciel",
+    "Il lit *le soir*.|complément circonstanciel|COD",
+    "Nous mangeons *des crêpes*.|COD|complément circonstanciel",
+    "Nous mangeons *dans le jardin*.|complément circonstanciel|COD",
+    "Le chat attrape *une souris*.|COD|complément circonstanciel",
+    "Le chat dort *sur le canapé*.|complément circonstanciel|COD",
+    "Mia dessine *un château*.|COD|complément circonstanciel",
+    "*Hier matin*, il a plu.|complément circonstanciel|COD",
+    "Tu fermes *la fenêtre*.|COD|complément circonstanciel",
+    "Ils partent *à midi*.|complément circonstanciel|COD"
+   ]
+  },
+  {
+   "description": "COD ou COI",
+   "generateur": "choix",
+   "reglages": {
+    "consigne": "Quelle est la fonction du groupe en couleur ?"
+   },
+   "questions": [
+    "Il parle *à son ami*.|COI|COD",
+    "Il appelle *son ami*.|COD|COI",
+    "Zoé pense *à ses vacances*.|COI|COD",
+    "Zoé prépare *ses vacances*.|COD|COI",
+    "Le chien obéit *à son maître*.|COI|COD",
+    "Le chien suit *son maître*.|COD|COI",
+    "Nous jouons *aux cartes*.|COI|COD",
+    "Tu ranges *les cartes*.|COD|COI",
+    "Elle se souvient *de son école*.|COI|COD",
+    "Elle retrouve *son école*.|COD|COI"
+   ]
+  },
+  {
+   "description": "Les trois mélangés",
+   "generateur": "choix",
+   "reglages": {
+    "consigne": "Quelle est la fonction du groupe en couleur ?"
+   },
+   "questions": [
+    "*Le matin*, elle court.|complément circonstanciel|COD|COI",
+    "Elle écrit *une lettre*.|COD|COI|complément circonstanciel",
+    "Elle écrit *à sa tante*.|COI|COD|complément circonstanciel",
+    "Le train arrive *en gare*.|complément circonstanciel|COD|COI",
+    "Tom ressemble *à son père*.|COI|COD|complément circonstanciel",
+    "Tom imite *son père*.|COD|COI|complément circonstanciel",
+    "Les loups hurlent *dans la nuit*.|complément circonstanciel|COD|COI",
+    "Je téléphone *à Mamie*.|COI|COD|complément circonstanciel",
+    "Nous visitons *le musée*.|COD|COI|complément circonstanciel",
+    "*Pendant l’orage*, le chien se cache.|complément circonstanciel|COD|COI"
+   ]
+  }
+ ]
+}

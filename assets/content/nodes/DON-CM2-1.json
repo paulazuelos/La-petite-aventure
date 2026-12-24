@@ -1,0 +1,45 @@
+{
+ "code": "DON-CM2-1",
+ "archipel": "Formes et mesures",
+ "branche": "Données et hasard",
+ "classe": "CM2",
+ "rang": 6,
+ "notion": "Résoudre un problème à partir de données",
+ "jeu": "Les barres à lire",
+ "interaction": "Choisir",
+ "consigne": "Résous le problème avec les données.",
+ "regle": "On choisit seulement les données utiles à la question.",
+ "astuce": "Écris la question avec tes mots avant de regarder le graphique.",
+ "paliers": [
+  {
+   "description": "Une étape",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "ventes-total"
+    ],
+    "graduation": 5
+   }
+  },
+  {
+   "description": "Deux étapes",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "ventes-ecart"
+    ],
+    "graduation": 5
+   }
+  },
+  {
+   "description": "Tableau et graphique à croiser",
+   "generateur": "graphique",
+   "reglages": {
+    "modes": [
+     "ventes-prix"
+    ],
+    "graduation": 5
+   }
+  }
+ ]
+}

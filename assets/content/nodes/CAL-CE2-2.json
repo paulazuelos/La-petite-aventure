@@ -1,0 +1,37 @@
+{
+ "code": "CAL-CE2-2",
+ "archipel": "Calcul",
+ "branche": "Calcul mental",
+ "classe": "CE2",
+ "rang": 14,
+ "notion": "Multiplier par 10, 100, 4 ou 8",
+ "jeu": "× 10, × 100",
+ "interaction": "Pavé",
+ "consigne": "Calcule.",
+ "regle": "Multiplier par 10 donne à chaque chiffre une valeur dix fois plus grande : 34 devient 340.",
+ "astuce": "Multiplier par 4, c’est doubler deux fois.",
+ "paliers": [
+  {
+   "description": "Multiplier par 10",
+   "generateur": "probleme",
+   "questions": [
+    "{a} × 10|a*10|a:12-990"
+   ]
+  },
+  {
+   "description": "Multiplier par 100",
+   "generateur": "probleme",
+   "questions": [
+    "{a} × 100|a*100|a:3-99"
+   ]
+  },
+  {
+   "description": "Multiplier par 4 ou par 8",
+   "generateur": "probleme",
+   "questions": [
+    "{a} × 4|a*4|a:11-50",
+    "{a} × 8|a*8|a:11-25"
+   ]
+  }
+ ]
+}

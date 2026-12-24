@@ -1,0 +1,44 @@
+{
+ "code": "OPE-CM1-1",
+ "archipel": "Calcul",
+ "branche": "Opérations posées",
+ "classe": "CM1",
+ "rang": 5,
+ "notion": "Poser des opérations avec des décimaux",
+ "jeu": "L’atelier des colonnes",
+ "interaction": "Colonnes",
+ "consigne": "Pose et calcule. Aligne les virgules.",
+ "regle": "On aligne les virgules les unes sous les autres.",
+ "astuce": "Complète avec des zéros : 4,5 devient 4,50.",
+ "paliers": [
+  {
+   "description": "Addition, même nombre de décimales",
+   "generateur": "addition-posee",
+   "reglages": {
+    "min": 101,
+    "max": 899,
+    "decimales": 1
+   }
+  },
+  {
+   "description": "Soustraction, même nombre de décimales",
+   "generateur": "soustraction-posee",
+   "reglages": {
+    "min": 2001,
+    "max": 8999,
+    "decimales": 2
+   }
+  },
+  {
+   "description": "Nombres de décimales différents",
+   "generateur": "addition-posee",
+   "reglages": {
+    "min": 101,
+    "max": 2999,
+    "decimales": 2,
+    "nombres": 3,
+    "melange": true
+   }
+  }
+ ]
+}
